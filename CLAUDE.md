@@ -21,7 +21,7 @@ einem Video, Pin, Shop- oder Podcast-Thema dort den passenden Abschnitt lesen (g
 - Nie umbenennen (Pins/Animation hängen daran): Sprungmarken `#briefe`, `#wichtelname`, `#sticker`, `#streiche`; Gruppe `class="lid"`.
 - Fredoka ist selbst gehostet – auf der Website nie Google Fonts (Datenschutz). Kein Tracking/Analyse ohne Datenschutz + Banner.
 - Werbung nie im Kindertext/Onni-Video (UWG), nur „Für die Großen“. Alkohol-Ideen nur „ab 18“, nie auf Kinder-/Schulseiten.
-- Onni = WichtelLos-Wichtel: klein, Mütze über den Augen, „läuft“ (tapst nie), nie „Taschentuch“ (→ „weißes Tuch“).
+- Onni = WichtelLos-Wichtel: klein, Mütze über den Augen (keine sichtbaren Augen, nie „große Augen“), „läuft“ (tapst nie), nie „Taschentuch“ (→ „weißes Tuch“).
 - `marketing/` = Pins, Reels, Videos, Merch, Podcast (Skripte `render-*.js`); Pins immer mit Themen, Alt-Text, KI-Label.
   Podcast-Regeln: `marketing/podcast/SCHREIBREGELN.md`.
 - Schwesterprojekt `G:\wichtellos-content` (kein Git, nicht öffentlich) – nie ins Website-Repo kopieren.
