@@ -25,7 +25,8 @@ PUBLISHED = '2026-10-30'
 ORG = {'@type': 'Organization', 'name': 'KOLL Commerce UG (haftungsbeschränkt)', 'url': DOMAIN + '/',
        'logo': DOMAIN + '/apple-touch-icon.png', 'email': 'wichtellos@mailbox.org',
        'sameAs': ['https://www.instagram.com/wichtellos/', 'https://www.pinterest.com/wichtellos/',
-                  'https://www.tiktok.com/@wichtellos', 'https://www.youtube.com/@WichtelLos']}
+                  'https://www.tiktok.com/@wichtellos', 'https://www.youtube.com/@WichtelLos',
+                  'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z']}
 
 
 def ld(*objs):
@@ -133,7 +134,8 @@ SOCIAL = [('instagram', 'Instagram', 'https://www.instagram.com/wichtellos/'),
           ('pinterest', 'Pinterest', 'https://www.pinterest.com/wichtellos/'),
           ('tiktok', 'TikTok', 'https://www.tiktok.com/@wichtellos'),
           ('youtube', 'YouTube', 'https://www.youtube.com/@WichtelLos'),
-          ('spotify', 'Spotify', 'https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE')]
+          ('spotify', 'Spotify', 'https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE'),
+          ('whatsapp', 'WhatsApp', 'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z')]
 
 
 def social_links(nur=None):
@@ -2699,7 +2701,8 @@ def onni_kalender_page():
 <p class="ak-gratis-knoepfe"><a class="btn-primary" href="/fotos/onni/folge-01.mp4" download="Onni-Folge-01-Onni-zieht-ein.mp4">⬇️ Video herunterladen (MP4)</a>
 <a class="btn-primary" href="/fotos/onni/onni-folge-01.mp3" download="Onni-Folge-01-Onni-zieht-ein.mp3">🎧 Hörfassung herunterladen (MP3, 6 Min.)</a></p>
 <p><b>Mehr hören?</b> Abonniert Onni – dann verpasst ihr ab 1. Dezember kein Türchen:</p>
-<p class="ak-folgen-knoepfe"><a class="btn-secondary" href="https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE" rel="noopener" target="_blank">{ICONS["spotify"]} Auf Spotify folgen</a>
+<p class="ak-folgen-knoepfe"><a class="btn-secondary" href="https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z" rel="noopener" target="_blank">{ICONS["whatsapp"]} WhatsApp-Kanal folgen</a>
+<a class="btn-secondary" href="https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE" rel="noopener" target="_blank">{ICONS["spotify"]} Auf Spotify folgen</a>
 <a class="btn-secondary" href="https://www.youtube.com/@WichtelLos?sub_confirmation=1" rel="noopener" target="_blank">{ICONS["youtube"]} YouTube abonnieren</a>
 <a class="btn-secondary" href="https://www.instagram.com/wichtellos/" rel="noopener" target="_blank">{ICONS["instagram"]} Instagram folgen</a></p>
 <p class="hint">Video und Stimmen sind mit KI erstellt. Für zu Hause, Kita und Schule kostenlos.</p>
@@ -2708,7 +2711,8 @@ def onni_kalender_page():
 
 <details class="ak-folgen"><summary class="btn-primary">🔔 Keine Folge verpassen</summary>
 <p>Folge Onni – dann bekommst du jede neue Geschichte mit:</p>
-<p class="ak-folgen-knoepfe"><a class="btn-secondary" href="https://www.instagram.com/wichtellos/" rel="noopener" target="_blank">{ICONS["instagram"]} Instagram folgen</a>
+<p class="ak-folgen-knoepfe"><a class="btn-secondary" href="https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z" rel="noopener" target="_blank">{ICONS["whatsapp"]} WhatsApp-Kanal folgen</a>
+<a class="btn-secondary" href="https://www.instagram.com/wichtellos/" rel="noopener" target="_blank">{ICONS["instagram"]} Instagram folgen</a>
 <a class="btn-secondary" href="https://www.tiktok.com/@wichtellos" rel="noopener" target="_blank">{ICONS["tiktok"]} TikTok folgen</a>
 <a class="btn-secondary" href="https://www.youtube.com/@WichtelLos?sub_confirmation=1" rel="noopener" target="_blank">{ICONS["youtube"]} YouTube abonnieren</a>
 <a class="btn-secondary" href="https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE" rel="noopener" target="_blank">{ICONS["spotify"]} Auf Spotify folgen</a>
@@ -3588,6 +3592,7 @@ ONNI_GESCHENK_TEXTE = [  # Texte von Toni 28.11.
 ]
 ONNI_KANAELE = [  # (Symbol, Titel, Untertitel, Link)
     ('📺', 'Direkt hier ansehen', 'Im Browser, ohne App und ohne Anmeldung', '/onni-adventskalender/'),
+    ('whatsapp', 'WhatsApp-Kanal', 'Jede neue Folge aufs Handy', 'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z'),
     ('spotify', 'Spotify', 'Gute-Nacht-Geschichte zum Hören', 'https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE'),
     ('🎧', 'Amazon Music', 'Gute-Nacht-Geschichte zum Hören', 'https://music.amazon.de/podcasts/cad99cfb-d856-4dfc-ac25-3b03c2c006ab'),
     ('youtube', 'YouTube', 'Alle Videos abonnieren', 'https://www.youtube.com/@WichtelLos?sub_confirmation=1'),
@@ -3928,7 +3933,7 @@ def extras():
              'Ausschlüssen, Tipps pro Person, Losen zum Ausdrucken (auch ohne Handy für Kinder)', '', '## Seiten', '']
     lines += [f"- [{info[u]['t']}]({DOMAIN}{u}): {info[u]['d']}" for u in urls if u in info]
     lines += ['', '## Social', '', '- Instagram: https://www.instagram.com/wichtellos/',
-              '- Pinterest: https://www.pinterest.com/wichtellos/', '- TikTok: https://www.tiktok.com/@wichtellos', '- YouTube: https://www.youtube.com/@WichtelLos', '']
+              '- Pinterest: https://www.pinterest.com/wichtellos/', '- TikTok: https://www.tiktok.com/@wichtellos', '- YouTube: https://www.youtube.com/@WichtelLos', '- WhatsApp-Kanal: https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z', '']
     (OUT / 'llms.txt').write_text('\n'.join(lines), encoding='utf-8')
     # IONOS liefert http und www sonst parallel aus (Duplicate Content) – www immer weg, http nur mit FORCE_HTTPS
     host = DOMAIN.split('://')[1]
