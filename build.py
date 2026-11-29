@@ -4429,6 +4429,7 @@ def abschied_page():
 # noindex, nicht in Sitemap/Fuß. Oben LINKS_AKTUELL = Seiten zu den aktuellen Videos (bei neuen Reels hier ergänzen).
 LINKS_AKTUELL = [
     ('🌙', 'Onnis Adventskalender: 24 Türchen ab 1.12.', '/onni-adventskalender/'),
+    ('📲', 'WhatsApp-Kanal: keine Folge verpassen', 'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z'),
     ('🏷️', 'Black Friday: Wichtelgeschenke im Angebot', '/black-friday-wichtelgeschenke/'),
     ('😂', 'Lustige Wichtelgeschenke', '/lustige-wichtelgeschenke/'),
     ('🔤', 'Wichteln mit Buchstaben', '/wichtelgeschenke-mit-buchstaben/'),
