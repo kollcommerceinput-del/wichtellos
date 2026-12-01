@@ -528,3 +528,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - **Follower: Instagram 6.148 (6.000 geknackt), TikTok 1.709.**
 
 - 01.12. ~18:10 **Pinterest-Pin Mitmach-Heft** veröffentlicht (Bild Video-Bauen, Toni freigegeben): https://de.pinterest.com/pin/1146095805211445986/ – Pinnwand „Wichteln: Ideen & Reels“, Link /onni-adventskalender/#ausdrucken, Themen Wichteln/Adventskalender/Ausmalbild/Weihnachten/Kindergarten, Alt-Text, KI-Label. Story-Bild liegt bereit: G:\Video bauen Projekte\Pinterest Mitmach-Heft\mitmach-heft-story.png (Insta-Story + YouTube-Community-Beitrag warten auf Tonis Okay).
+
+### Kommentar-Runde 81 (01.12., 18:12)
+- Instagram: Türchen 1 (annette_rd2003 – Krümel, stier.corinna – Omi von 4 Enkeln, faus.t5957, susr.in Markierung), Nicht schlafen (weidnerbeulakker, meschedehermanowski ❄️). Alle Herz + Antwort.
+- TikTok: 0 offen. YouTube: ungerade Runde, nächste 82.
+- Neuer Name: Krümel.
+- Follower: Instagram 6.260, TikTok 1.711.
