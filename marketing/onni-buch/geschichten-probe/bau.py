@@ -123,6 +123,27 @@ def mitmach(nr):
 CSS += '''.luecke{display:inline-block;width:20mm;border-bottom:.45mm solid #111;margin:0 .8mm;vertical-align:-.6mm}
 .kopf h1 .luecke{width:30mm}.mm .text{font-size:4.25mm;line-height:1.5}.mm .text p{margin:0 0 2.1mm}'''
 
+def titelblatt(von, bis):
+    return (f'<section class="s titel">{LOCH}<p class="t1">Wichtel-Geschichten zum Mitmachen</p>'
+            f'<h1>Türchen {von} bis {bis}</h1><img src="../probe/ausmal-cover-druck.png" alt="">'
+            f'<p class="name">Unser Wichtel heißt: <span class="luecke"></span></p>'
+            f'<p class="tipp">Tipp: Den Namen eures Wichtels in jede Lücke schreiben – dann ist es seine Geschichte!</p>'
+            f'{fuss("")}</section>')
+
+
+CSS += '''.titel{align-items:center;text-align:center;font-family:Fredoka,sans-serif}.titel .t1{font-size:7mm;margin:4mm 0 0}
+.titel h1{font-size:14mm;margin:2mm 0 4mm}.titel>img{width:100%;height:165mm;object-fit:contain;margin-top:-6mm}
+.titel .name{font-size:8mm;margin:6mm 0 2mm}.titel .name .luecke{width:70mm}.titel .tipp{font-size:4.5mm;color:#444;margin:0}'''
+
+if __name__ == '__main__' and len(sys.argv) > 3 and sys.argv[1] == 'woche':
+    von, bis = int(sys.argv[2]), int(sys.argv[3])
+    body = titelblatt(von, bis) + ''.join(mitmach(n) for n in range(von, bis + 1))
+    doc = (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><style>{CSS}</style></head>'
+           f'<body>{body}</body></html>')
+    (HIER / 'probe.html').write_text(doc, encoding='utf-8')
+    print('Wochenheft Türchen', von, 'bis', bis)
+    sys.exit()
+
 if __name__ == '__main__' and len(sys.argv) > 2 and sys.argv[2] == 'mitmach':
     nr = int(sys.argv[1])
     doc = (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><style>{CSS}</style></head>'
