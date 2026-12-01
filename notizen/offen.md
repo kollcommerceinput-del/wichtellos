@@ -591,3 +591,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade, nächste 90.
 - Neue Namen: „Merry Christmas“ (Schulwichtel), Grummel.
 - Follower: Instagram 7.536, TikTok 1.739.
+
+### Kommentar-Runde 90 (01.12., 20:36)
+- Instagram (16): Türchen 1 (margot_ebert_zwo – bei den Enkeln Emil & Lotta wohnt auch ein „Onni“, schon zum 7. Mal; rittalerwilfried, annette.theisejans, laudieben, maritaspikkerkosters, wirbelwind111), Schneeflocke (inagronert – Wichtelfrau Lily), Video 29.11. (h.brgfd in Angelikas Buch-Thread), Kommentare gelesen (iris_kr09 Rückantwort), Grüße Teil 3 (christelfriedri – Tilly), Nicht schlafen (_sonnenschein123_, bkazmierczak54). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: soclfkx (Herz + Antwort, sichtbar). TikTok Studio lud dreimal leer, erst beim 4. Mal. YouTube: nichts offen.
+- Neue Namen: Lily, Tilly, „Onni“ (Namensvetter bei Margots Enkeln).
+- Follower: Instagram 7.732, TikTok 1.742.
