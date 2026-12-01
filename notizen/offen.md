@@ -554,3 +554,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - Follower: Instagram 6.551, TikTok 1.717.
 - **TikTok-Danke-Video 2.000 bereit** (Video-Bauen 01.12.): G:\Video bauen Projekte\TikTok Danke 2000usgabe\TikTok Danke 2000 Wichtelfreunde.mp4 (24,6 s). Posten sobald TikTok 2.000 Follower (Stand 18:45: 1.717). Text wie Insta-3.000-Post, aber 2.000, ohne „heute Nacht Türchen 2“; „Link im Profil“; KI-Label in TikTok setzen.
   - Toni 01.12. 18:50: Video ist abgenommen → bei 2.000 TikTok-Followern **ohne Rückfrage** posten.
+
+### Kommentar-Runde 84 (01.12., 19:00)
+- Instagram Türchen 1 (12): biggipatschok, mamijo25082000 (Wanda & Lasse), schill.verena (Yula), gerdaniesel (Knut, 3 Enkel), mamz.i1982, claudiwawa (Tomte), gitaliston, muttli, inaburst, koehti (Gustl & Ida aus Bayern, seit 8 Jahren), paldiers.ohne.r (Familien-Wichtel HUTZLEPUTZ für Kinder + Enkel), fransenfeder (Feete). Dazu heikelinew 3× (Onni packt: Wuscheline – Zahnbürste vergessen; Wunschzettel: Bücher; Ulla-Spuren: Elfenland). Alle Herz + Antwort, alle über Element-Ref „Antworten“ (sicherer als Koordinaten).
+- TikTok: 0 offen. YouTube: nichts offen.
+- Neue Namen: Wanda & Lasse, Yula, Knut, Tomte, Gustl & Ida, HUTZLEPUTZ, Feete.
+- Follower: Instagram 6.702, TikTok 1.721.
