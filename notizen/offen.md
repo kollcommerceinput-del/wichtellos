@@ -526,3 +526,5 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: nichts offen.
 - WhatsApp-Kanal: Heft-Post hat Toni selbst gemacht. Pinterest-Pin + Insta-Story fürs Mitmach-Heft: Bild bei Video-Bauen beauftragt (erst Toni zeigen), Hochladen danach PC.
 - **Follower: Instagram 6.148 (6.000 geknackt), TikTok 1.709.**
+
+- 01.12. ~18:10 **Pinterest-Pin Mitmach-Heft** veröffentlicht (Bild Video-Bauen, Toni freigegeben): https://de.pinterest.com/pin/1146095805211445986/ – Pinnwand „Wichteln: Ideen & Reels“, Link /onni-adventskalender/#ausdrucken, Themen Wichteln/Adventskalender/Ausmalbild/Weihnachten/Kindergarten, Alt-Text, KI-Label. Story-Bild liegt bereit: G:\Video bauen Projekte\Pinterest Mitmach-Heft\mitmach-heft-story.png (Insta-Story + YouTube-Community-Beitrag warten auf Tonis Okay).
