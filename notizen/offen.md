@@ -597,3 +597,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: soclfkx (Herz + Antwort, sichtbar). TikTok Studio lud dreimal leer, erst beim 4. Mal. YouTube: nichts offen.
 - Neue Namen: Lily, Tilly, „Onni“ (Namensvetter bei Margots Enkeln).
 - Follower: Instagram 7.732, TikTok 1.742.
+
+### Kommentar-Runde 91 (01.12., 20:47)
+- Instagram (9 + 1 Herz): Nicht schlafen (dagmarecks), Türchen 1 (korneliaskoda – 69, Wichteline Luna bei der Enkelin; strobeljacqueline 2× – Luni & Mux; margot_ebert_zwo Rückantwort), Ulla-Spuren (susannekaiser961 – Nils, Tomte, Waldemar), 3.000 (rampel07), Guten Morgen (wei_sselilie – OGS-Wichteldame TILDA). h.brgfd Emoji-Rückantwort nur Herz. Alle per Textsuche geprüft.
+- TikTok: Antwort an soclfkx aus R90 war NICHT gespeichert (nur kurz angezeigt) → neu gesendet, nach Neuladen „1 Antwort anzeigen“ bestätigt. **Lehre: TikTok-Antwort erst nach Neuladen der Studio-Seite als erledigt werten.** YouTube: ungerade, nächste 92.
+- Neue Namen: Luna, Luni & Mux, Waldemar, Tilda (OGS).
+- Follower: Instagram 7.866, TikTok 1.747.
