@@ -572,3 +572,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: nichts offen.
 - Neue Namen: Knödel, Tomte (2.).
 - Follower: Instagram 6.981, TikTok 1.727.
+
+### Kommentar-Runde 87 (01.12., 19:45)
+- Instagram (10): Türchen 1 (beatelehnis_b_a_t – Theo, diana.butschies – Nisse & Dröm, mojo.lotta, iris_kr09 – hat 22 Wichtel, andrea_maria_s – Snorre & Lumi), Nicht schlafen (dorisboetsch, diana.kalisch ❄️), Video 29.11. (ireneschwartz9). Alle Herz + Antwort, per Textsuche geprüft. Business Suite lud zweimal leer/hing → neu geladen.
+- TikTok: 0 offen. YouTube: ungerade, nächste 88.
+- Neue Namen: Theo, Dröm (+ Nisse), Lumi (+ Snorre).
+- **Follower: Instagram 7.148 (7.000 geknackt), TikTok 1.728.**
