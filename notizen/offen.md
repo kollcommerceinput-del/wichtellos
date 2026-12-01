@@ -625,3 +625,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade, nächste 96.
 - Neue Namen: Wurmi, Pelle, Emil (+ Nisse & Tomte).
 - Follower: Instagram 8.196, TikTok 1.756.
+
+### Kommentar-Runde 96 (01.12., 21:43)
+- Instagram (5): Türchen 1 (diba23.02 – Wichtelfamilie Firi, Milli, Elvi; nicolaus3048 – Lino), Video 29.11. (ursulaseuberth), Nicht schlafen (jeaniiimoe), Schneeflocke (schuster.ansbach – Bibo). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: nichts offen.
+- Neue Namen: Firi/Milli/Elvi, Lino, Bibo.
+- Follower: Instagram 8.308, TikTok 1.758.
