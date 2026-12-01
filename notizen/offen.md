@@ -656,3 +656,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - Neue Namen: Giesbert & Grisela Glöckchen.
 - **WhatsApp-Kanal:** PC ist seit 01.12. 22:40 Admin (WhatsApp Web, Business-Konto in Edge). Türchen 2 postet PC um 0:00 (Titelblatt + /onni-adventskalender/#tag-2), danach KI-Label über das Menü der Meldung setzen (Toni: „KI dann auch immer mit angeben“).
 - Follower: Instagram 8.848, TikTok 1.769.
+- 02.12. 00:01 **WhatsApp-Kanal Türchen 2 gepostet** (PC): Titelblatt titelblatt-02-A.jpg + Text „🌙 Türchen 2 ist offen! … https://wichtellos.de/onni-adventskalender/#tag-2 … Gute Nacht“ + „(Mit Hilfe von KI erstellt)“ (nachträglich bearbeitet). KI-Label-Schalter gibt es nur in der Handy-App → Toni setzt das Label beim Titelblatt + Text in der App (Rechtsklick-Menü im Web hat keins).
