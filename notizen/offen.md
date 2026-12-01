@@ -585,3 +585,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: nichts offen.
 - Neue Namen: Floki, Fritz.
 - Follower: Instagram 7.337, TikTok 1.732.
+
+### Kommentar-Runde 89 (01.12., 20:14)
+- Instagram (10): Türchen 1 (wunderkind68, vemon305, antje.schroeder.5 – Schulwichtel heißt „Merry Christmas“ wie die Fußmatte, instabaerbel_156 Rückantwort „57 und voll aufgeregt“, Link an Tochter), 1. Advent (lizunovae56), Schneeflocke (bbeg143), 3.000 (bbeg143), Kommentare gelesen (iris_kr09 – Grummel wartet auf Collin bei Opa & Oma), 100k-Reel (lady_sherania). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: ungerade, nächste 90.
+- Neue Namen: „Merry Christmas“ (Schulwichtel), Grummel.
+- Follower: Instagram 7.536, TikTok 1.739.
