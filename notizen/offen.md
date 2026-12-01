@@ -552,3 +552,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade, nächste 84.
 - Neue Namen: Jonte, Wuscheline, Emil (Bella & Lilli = Kinder).
 - Follower: Instagram 6.551, TikTok 1.717.
+- **TikTok-Danke-Video 2.000 bereit** (Video-Bauen 01.12.): G:\Video bauen Projekte\TikTok Danke 2000usgabe\TikTok Danke 2000 Wichtelfreunde.mp4 (24,6 s). Posten sobald TikTok 2.000 Follower (Stand 18:45: 1.717). Text wie Insta-3.000-Post, aber 2.000, ohne „heute Nacht Türchen 2“; „Link im Profil“; KI-Label in TikTok setzen.
