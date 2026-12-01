@@ -643,3 +643,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: nichts offen.
 - Neue Namen: Alva & Svante.
 - Follower: Instagram 8.529, TikTok 1.763.
+
+### Kommentar-Runde 99 (01.12., 22:30)
+- Instagram (11): Türchen 1 (bienking3, jaqueline.8360, elisabeth.schmieder, kleine6566; himmelsspyr „super“ nur Herz), „Das war noch längst nicht alles“ + Video 22.11. (sillenewyork – braucht Wichteltür → Hinweis wichtellos.de), 3.000-Post (enibas254 – Allgäu, mk_birgit – Glückwunsch 8.000), Nicht schlafen (twistetangel, hornchen_44). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: ungerade, nächste 100.
+- Für Toni (01.12. abends): WhatsApp-Kanal-Link je Türchen = https://wichtellos.de/onni-adventskalender/#tag-N (öffnet Video direkt, erst ab 0 Uhr des Tages).
+- Follower: Instagram 8.685, TikTok 1.765.
