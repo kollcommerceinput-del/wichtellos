@@ -545,3 +545,10 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 01.12. ~18:40 **Heft Teil 2 (Türchen 8–14) von Toni abgenommen**, inkl. Rückwärts-Lücke Türchen 8 → Sa 05.12. auf Website + Posts. Datei: marketing/onni-buch/geschichten-probe/wichtel-geschichten-8-14.pdf (vor Upload nach fotos/onni/ kopieren, Box auf /onni-adventskalender/ ergänzen).
 - **Letzte Hefte warten:** Videos/Folgen 20–24 sind noch nicht aufgenommen (Geschichten gibt es schon). Texte können sich beim Video-Bau noch ändern → Hefte mit diesen Türchen erst bauen, wenn die Folgen fertig sind.
 - **02.12. Ziel (Toni):** alles bis Türchen 8 fertig machen (Folgen 5–8 einplanen).
+
+### Kommentar-Runde 83 (01.12., 18:45)
+- Instagram: Türchen 1 (frieseliane – Bella & Lilli, wood.y1813 – Jonte, liladelphin8, africa_33), Grüße Teil 3 (heikelinew – Wichteldame Wuscheline), Schneeflocke (silvi_tigger – Emil), 3.000 (marionfeldner). Alle Herz + Antwort. FRANZISKA im Türchen-1-Kopf, aber kein sichtbarer Kommentar (evtl. gelöscht).
+- **Stolperfalle bestätigt:** nach dem Herz rutscht „Antworten“ von x≈654 nach x≈737 („Gefällt 1 Mal“ erscheint) → immer erst Herz, dann Antworten bei 737–744 und VOR dem Senden auf „Antwort an @…“ prüfen (heikelinew: Text landete im Hauptfeld, nicht gesendet, gelöscht, neu).
+- TikTok: 0 offen. YouTube: ungerade, nächste 84.
+- Neue Namen: Jonte, Wuscheline, Emil (Bella & Lilli = Kinder).
+- Follower: Instagram 6.551, TikTok 1.717.
