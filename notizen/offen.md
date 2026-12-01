@@ -649,3 +649,10 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade, nächste 100.
 - Für Toni (01.12. abends): WhatsApp-Kanal-Link je Türchen = https://wichtellos.de/onni-adventskalender/#tag-N (öffnet Video direkt, erst ab 0 Uhr des Tages).
 - Follower: Instagram 8.685, TikTok 1.765.
+
+### Kommentar-Runde 100 (01.12., 23:05)
+- Instagram (5, Business Suite): Schneeflocke (linchencleo – Giesbert & Grisela Glöckchen), Grüße Teil 1 (claudia.neumann.148 – Peterson im Haus am Wald), Türchen 1 (heike.bullmann, inga.patrick), Nicht schlafen (rudidudi14 ❄️). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: nichts offen.
+- Neue Namen: Giesbert & Grisela Glöckchen.
+- **WhatsApp-Kanal:** PC ist seit 01.12. 22:40 Admin (WhatsApp Web, Business-Konto in Edge). Türchen 2 postet PC um 0:00 (Titelblatt + /onni-adventskalender/#tag-2), danach KI-Label über das Menü der Meldung setzen (Toni: „KI dann auch immer mit angeben“).
+- Follower: Instagram 8.848, TikTok 1.769.
