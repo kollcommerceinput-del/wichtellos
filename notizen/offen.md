@@ -619,3 +619,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 ### Kommentar-Runde 94 (01.12., 21:10)
 - Instagram: keine neuen Kommentare. TikTok: 0 offen. YouTube: nichts offen.
 - Follower: Instagram 8.053, TikTok 1.755.
+
+### Kommentar-Runde 95 (01.12., 21:28)
+- Instagram (8): Türchen 1 (m.a.n.d.y.100921 – Wichtel Wurmi kam zurück, durfte ein Jahr nicht zaubern; petra3192 – Pelle; nrpkatey – Nisse & Tomte; maritaliedtke15 – Emil strich Wichteltür; sydowheike), Guten Morgen Onni (paldiers.ohne.r – Weihnachtsmaus), Nicht schlafen (uschi082018, iris_kr09). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: ungerade, nächste 96.
+- Neue Namen: Wurmi, Pelle, Emil (+ Nisse & Tomte).
+- Follower: Instagram 8.196, TikTok 1.756.
