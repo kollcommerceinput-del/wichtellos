@@ -560,3 +560,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: nichts offen.
 - Neue Namen: Wanda & Lasse, Yula, Knut, Tomte, Gustl & Ida, HUTZLEPUTZ, Feete.
 - Follower: Instagram 6.702, TikTok 1.721.
+
+### Kommentar-Runde 85 (01.12., 19:17)
+- Instagram (17): Türchen 1 (freihoffjenniffer, renatematis – erst nicht angekommen wegen Fensterwechsel 698→651, neu gesendet –, ati.l.ie, petrakaltenbrunner – Brunhilde vom Enkerl, silkpassions), Guten Morgen (bettinavandencruysen – Beppo, z.alessandra.m Rückantwort Mümmel), Wunschzettel (bettina.2810), 3.000 (pedi.h1964, bettinavandencruysen), Grüße Teil 2 (anjaminusch – Karl bei der Enkelin, schnattchen57 – Familienliste), Nicht schlafen (dagmarkoerfer, sylkefrischkebuss_, bettinavandencruysen ❄️), Video 29.11. (bettinavandencruysen). Alle Herz + Antwort; jede Antwort per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: ungerade, nächste 86.
+- Neue Namen: Brunhilde, Beppo, Karl.
+- Follower: Instagram 6.870, TikTok 1.725.
