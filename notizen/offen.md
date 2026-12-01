@@ -615,3 +615,7 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade, nächste 94.
 - Neue Namen: Mikko.
 - **Follower: Instagram 8.014 (8.000 geknackt), TikTok 1.754.** Insta-Notiz-Vorschlag an Toni: „Danke für 8.000 Wichtelfreunde! 🥹 Jede Nacht ein Türchen 🌙“ (nur App).
+
+### Kommentar-Runde 94 (01.12., 21:10)
+- Instagram: keine neuen Kommentare. TikTok: 0 offen. YouTube: nichts offen.
+- Follower: Instagram 8.053, TikTok 1.755.
