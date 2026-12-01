@@ -513,3 +513,10 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: user5237430781819 (Herz + Antwort, Toast geprüft). YouTube: nichts offen.
 - Neue Namen: Alva, Peterson, Sami, Wilbur, Bert.
 - Follower: Instagram 5.896, TikTok 1.705.
+
+### Kommentar-Runde 79 (01.12., 17:43)
+- Instagram: Türchen 1 (karinkleiser – Snorre, fichnasabine), Guten Morgen (z.alessandra.m – Herr Mümmel), Nicht schlafen (susanneknue ❄️). Alle Herz + Antwort.
+- TikTok: Antwort an user5237430781819 („Kiki“) war in R78 NICHT angekommen (Toast-Text stand noch alt im DOM) → neu gesendet, jetzt sichtbar. Dazu nyala2024 (👍👍👍, 16 Std. offen) Herz + Antwort. **Lehre: nach TikTok-Senden prüfen, dass die Antwort unter dem Kommentar steht („1 Antwort anzeigen“/Antwort sichtbar), Toast allein reicht nicht.** Geladene Liste danach: 0 ohne Antwort.
+- YouTube: ungerade Runde, nächste 80.
+- Neue Namen: Herr Mümmel, Snorre (3.).
+- Follower: Instagram 5.982, TikTok 1.705.
