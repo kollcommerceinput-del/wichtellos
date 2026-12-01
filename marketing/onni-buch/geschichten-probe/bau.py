@@ -104,16 +104,30 @@ def luecke(t):
     return t.replace('Onni', '<span class="luecke"></span>')
 
 
+# Türchen 8: Spiegel-Pointe „INNO“ passt nur zu Onni – im Heft schreiben die Kinder den Namen ihres Wichtels rückwärts (§R§ = Rückwärts-Lücke)
+HEFT_ERSATZ = {8: [
+    ('Im Spiegel stand: INNO!', 'Im Spiegel stand sein Name – aber verkehrt herum: §R§!'),
+    ('„Inno?“, kicherte er.', '„§R§?“, kicherte er.'),
+    ('„Hallo, ich bin INNO!', '„Hallo, ich bin §R§!'),
+]}
+HEFT_TIPP = {8: '✏️ Tipp: In die gestrichelten Lücken schreibt ihr den Namen eures Wichtels rückwärts – wie im Spiegel!'}
+
+
 def kurztext(nr):
     roh = QUELLE.read_text(encoding='utf-8')
-    teil = re.split(r'^## Folge ', roh, flags=re.M)[nr]
-    return [z.strip() for z in teil.split('\n', 1)[1].split('\n\n') if z.strip()]
+    teil = re.split(r'^## Folge ', roh, flags=re.M)[nr].split('\n', 1)[1]
+    for a, b in HEFT_ERSATZ.get(nr, []):
+        assert a in teil, a
+        teil = teil.replace(a, b)
+    return [z.strip() for z in teil.split('\n\n') if z.strip()]
 
 
 def mitmach(nr):
     k = (f'<div class="kopf"><div class="nr">{nr}</div><div><small>Türchen {nr}</small>'
          f'<h1>{luecke(TITEL_BUCH[nr - 1])}</h1></div></div>')
-    txt = ''.join(f'<p>{luecke(a)}</p>' for a in kurztext(nr))
+    txt = ''.join(f'<p>{luecke(a)}</p>' for a in kurztext(nr)).replace('§R§', '<span class="luecke rueck"></span>')
+    if nr in HEFT_TIPP:
+        txt += f'<p class="tipp">{html.escape(HEFT_TIPP[nr])}</p>'
     s1 = f'<section class="s mm">{LOCH}{k}<div class="text">{txt}</div>{fuss("")}</section>'
     s2 = (f'<section class="s bild">{LOCH}{k}<img src="../probe/ausmal-{nr:02d}-druck.png" alt="">'
           f'<p class="satz">Male das Bild aus!</p>{fuss("")}</section>')
@@ -121,7 +135,7 @@ def mitmach(nr):
 
 
 CSS += '''.luecke{display:inline-block;width:20mm;border-bottom:.45mm solid #111;margin:0 .8mm;vertical-align:-.6mm}
-.kopf h1 .luecke{width:30mm}.mm .text{font-size:4.25mm;line-height:1.5}.mm .text p{margin:0 0 2.1mm}'''
+.kopf h1 .luecke{width:30mm}.luecke.rueck{width:26mm;border-bottom-style:dashed}.mm .text p.tipp{margin-top:4mm;font-family:Fredoka,sans-serif;font-size:4.2mm;color:#333}.mm .text{font-size:4.25mm;line-height:1.5}.mm .text p{margin:0 0 2.1mm}'''
 
 def titelblatt(von, bis):
     return (f'<section class="s titel">{LOCH}<p class="t1">Wichtel-Geschichten zum Mitmachen</p>'
