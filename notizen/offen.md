@@ -520,3 +520,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - YouTube: ungerade Runde, nächste 80.
 - Neue Namen: Herr Mümmel, Snorre (3.).
 - Follower: Instagram 5.982, TikTok 1.705.
+
+### Kommentar-Runde 80 (01.12., 17:59)
+- Instagram: Türchen 1 (luccarli, margareteklumpp, schweden_leder), neues Reel 17:32 „Danke 100.000“ (magic_photos_27 – erste Antwort ging versehentlich als abgeschnittener Eigen-Kommentar raus → selbst gelöscht, richtig neu beantwortet), Guten Morgen/Spuren (conny_gerhartz – Weihnachtsmaus-Idee), 3.000 (sillenewyork), Video 29.11. (harlanodrick_45 – Enkel, sillenewyork). Alle Herz + Antwort.
+- TikTok: 0 offen. YouTube: nichts offen.
+- WhatsApp-Kanal: Heft-Post hat Toni selbst gemacht. Pinterest-Pin + Insta-Story fürs Mitmach-Heft: Bild bei Video-Bauen beauftragt (erst Toni zeigen), Hochladen danach PC.
+- **Follower: Instagram 6.148 (6.000 geknackt), TikTok 1.709.**
