@@ -609,3 +609,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen (soclfkx-Antwort bleibt). YouTube: nichts offen.
 - Neue Namen: Lyra.
 - Follower: Instagram 7.953, TikTok 1.754.
+
+### Kommentar-Runde 93 (01.12., 21:05)
+- Instagram (3): Türchen 1 (ulrikeahlert – Wichtel hieß Mikko, zottelein), Nicht schlafen (bbeg143). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: ungerade, nächste 94.
+- Neue Namen: Mikko.
+- **Follower: Instagram 8.014 (8.000 geknackt), TikTok 1.754.** Insta-Notiz-Vorschlag an Toni: „Danke für 8.000 Wichtelfreunde! 🥹 Jede Nacht ein Türchen 🌙“ (nur App).
