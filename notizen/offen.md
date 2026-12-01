@@ -637,3 +637,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade, nächste 98.
 - Neue Namen: Püppi, Tilly.
 - Follower: Instagram 8.418, TikTok 1.761.
+
+### Kommentar-Runde 98 (01.12., 22:11)
+- Instagram (2): Türchen 1 (ani_983 – Alva & Svante, himmelsspyr). Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: nichts offen.
+- Neue Namen: Alva & Svante.
+- Follower: Instagram 8.529, TikTok 1.763.
