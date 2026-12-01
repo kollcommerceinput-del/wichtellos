@@ -1768,7 +1768,7 @@ def ausmalbuch_page():
 
 <h2>Mehr zum Ausmalen und Basteln</h2>
 <p><a href="/wichtel-ausmalbilder/">6 einzelne Wichtel-Ausmalbilder und WhatsApp-Sticker</a> · <a href="/wichteltuer/">Wichteltür mit 24 Streichen</a> · <a href="/wichteltuer-selber-bauen/">Wichteltür selber bauen</a> · <a href="/wunschzettel/">Wunschzettel zum Ausdrucken</a></p>
-<p class="hint">Das Ausmalbuch ist für zu Hause, Kita und Schule kostenlos. Die Bilder wurden mit KI erstellt (Google Gemini/Flow).</p>
+<p class="hint">Das Ausmalbuch ist für zu Hause, Kita und Schule kostenlos. Die Bilder wurden mit Hilfe von KI erstellt.</p>
 </article>"""
     page('/wichtel-ausmalbuch/', 'Wichtel-Ausmalbuch kostenlos: 24 Wichtelgeschichten als PDF zum Ausmalen',
          'Kostenloses Wichtel-Ausmalbuch für den Advent: 28 Seiten als PDF, für jedes Türchen vom 1. bis 24. Dezember eine Ausmalseite plus Weihnachtsbild zum Verschenken – zum Mitmachen mit eigenem Wichtelnamen.', body,
@@ -1816,7 +1816,7 @@ Noch keinen Namen für euren Wichtel? Der <a href="/wichteltuer/#wichtelname">Wi
 <p>Für Familie, Klasse oder Kita: Namen eintragen, auslosen, jeder bekommt seinen geheimen Link. Für Kinder ohne Handy gibt es Lose zum Ausdrucken, bei denen der Name innen steht.</p>
 {CTA}
 <p>Mehr für Kinder: <a href="/wichteltuer/">Wichteltür mit 24 Streichen</a> · <a href="/wichtel-zubehoer/">Wichtel-Zubehör</a> · <a href="/wichteln-schule-kita/">Wichteln in Schule und Kita</a> · <a href="/wichtelgeschenke-fuer-kinder/">Wichtelgeschenke für Kinder</a></p>
-<p class="hint">Ausmalbilder und Sticker sind für zu Hause, Kita und Schule kostenlos. Sie wurden mit KI erstellt (Google Gemini/Flow).</p>
+<p class="hint">Ausmalbilder und Sticker sind für zu Hause, Kita und Schule kostenlos. Sie wurden mit Hilfe von KI erstellt.</p>
 </article>"""
     # 20.11.: Bing 233 Aufrufe/Woche, Platz 6, 1 Klick → „kostenlos“ + „sofort ausdrucken“ nach vorn
     page('/wichtel-ausmalbilder/', 'Wichtel-Ausmalbilder kostenlos: 6 Vorlagen als PDF zum Ausdrucken',
