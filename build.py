@@ -2705,7 +2705,7 @@ def onni_kalender_page():
 <a class="btn-secondary" href="https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE" rel="noopener" target="_blank">{ICONS["spotify"]} Auf Spotify folgen</a>
 <a class="btn-secondary" href="https://www.youtube.com/@WichtelLos?sub_confirmation=1" rel="noopener" target="_blank">{ICONS["youtube"]} YouTube abonnieren</a>
 <a class="btn-secondary" href="https://www.instagram.com/wichtellos/" rel="noopener" target="_blank">{ICONS["instagram"]} Instagram folgen</a></p>
-<p class="hint">Video und Stimmen sind mit KI erstellt. Für zu Hause, Kita und Schule kostenlos.</p>
+<p class="hint">Video und Stimmen sind mit Hilfe von KI erstellt. Für zu Hause, Kita und Schule kostenlos.</p>
 </div>
 <p class="tip">📅 Pünktlich wie ein Türchen: Jedes Video erscheint genau an seinem Tag um Mitternacht – Folge 1 gibt es schon jetzt als Kostprobe, Folge 24 an Heiligabend.<br>📖 <b>Ende November</b> kommen alle 24 Geschichten zusätzlich zum Vorlesen. Bis dahin kannst du schon alles vorbereiten – die Wichteltür, die Briefe und die Ausmalbilder findest du unten.</p>
 
@@ -3635,7 +3635,7 @@ def onni_geschenk_page():
 {karten}
 </div>
 <p class="tip">🎄 Du kennst noch jemanden, der sich über Onni freut? <a href="/onni-verschenken/">Onni weiterverschenken →</a></p>
-<p class="hint">Video und Stimmen sind mit KI erstellt. Für zu Hause, Kita und Schule kostenlos.</p>
+<p class="hint">Video und Stimmen sind mit Hilfe von KI erstellt. Für zu Hause, Kita und Schule kostenlos.</p>
 </article>'''
     page('/onni/', 'Ein Adventsgeschenk für dich: Onnis Adventskalender',
          'Der kleine Wichtel Onni erlebt im Advent jeden Abend ein neues Abenteuer – kostenlos als Video und Gute-Nacht-Geschichte. Wähle einfach, wo du Onni sehen oder hören möchtest.',
