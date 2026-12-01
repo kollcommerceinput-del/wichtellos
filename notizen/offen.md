@@ -500,3 +500,8 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: susanne.koeppe (Herz + Antwort, Toast geprüft). YouTube: ungerade Runde, nächste 78.
 - Neue Namen: Mirxi, Nisse (Nicole).
 - Follower: Instagram 5.726, TikTok 1.702.
+
+### Mitmach-Geschichten zum Ausdrucken (01.12., Toni abgenommen)
+- Heft Türchen 1–7 live: /fotos/onni/wichtel-geschichten-1-7.pdf, Box „Neu: Geschichten zum Ausdrucken“ auf /onni-adventskalender/#ausdrucken. Bau: `py marketing/onni-buch/geschichten-probe/bau.py woche 1 7` → `node render.js` → PDF nach fotos/onni/ kopieren.
+- **Fahrplan „zu jedem Advent ein neues Heft“, immer Samstag davor:** Sa 05.12. Türchen 8–14, Sa 12.12. 15–21, Sa 19.12. 22–24 (danach ganzes Buch mit Titelblatt). Je Heft: Box auf Website ergänzen + Post „neue Seiten zum Ausdrucken“.
+- Kommentare: ilskensgeka (Buch-Frage) beantwortet, eigener Kommentar unter Türchen 1 mit Hinweis. lorek.sabine (Buch-Frage, Türchen 1) noch persönlich antworten (älterer Kommentar, nicht geladen).
