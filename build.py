@@ -2713,7 +2713,7 @@ def onni_kalender_page():
 <h2>🖨️ Neu: Geschichten zum Ausdrucken und Mitmachen</h2>
 <p>Die Geschichten gibt es jetzt auch zum Ausdrucken – als <b>Mitmach-Heft</b>: Statt „Onni“ steht im Text eine Lücke. Dort schreibt ihr den Namen <b>eures eigenen Wichtels</b> hinein – dann ist es seine Geschichte! Zu jedem Türchen gibt es eine Seite zum Vorlesen und ein Bild zum Ausmalen, mit Lochrand für den Ordner.</p>
 <p class="ak-gratis-knoepfe"><a class="btn-primary" href="/fotos/onni/wichtel-geschichten-1-7.pdf" target="_blank" rel="noopener">🖨️ Türchen 1–7 herunterladen (PDF, 15 Seiten)</a></p>
-<p>Damit ihr in Ruhe vorbereiten könnt, kommt jede Woche das nächste Heft schon vorher: <b>Türchen 8–14 am 5. Dezember</b>, 15–21 am 12. Dezember, 22–24 am 19. Dezember.</p>
+<p>🕯️ <b>Zu jedem Advent ein neues Heft</b> – immer schon am Samstag davor, damit ihr in Ruhe ausdrucken könnt: <b>Türchen 8–14 am 5. Dezember</b> (2. Advent), 15–21 am 12. Dezember (3. Advent), 22–24 am 19. Dezember (4. Advent).</p>
 <p class="hint">Text und Bilder sind mit Hilfe von KI erstellt. Für zu Hause, Kita und Schule kostenlos.</p>
 </div>
 
