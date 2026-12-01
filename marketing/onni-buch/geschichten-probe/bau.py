@@ -1,0 +1,100 @@
+# Probe „Onni-Geschichten zum Ausdrucken“ (Toni 01.12.): je Türchen Geschichtenseite + Ausmalseite, A4 mit Lochrand.
+# Text 1:1 aus marketing/podcast/folge-NN/sprecherfassung.md (nur Sprecher-Kürzel und Geräusch-Hinweise entfernt).
+# Aufruf: python bau.py 2  → probe.html ; danach node render.js
+import html
+import re
+import sys
+from pathlib import Path
+
+HIER = Path(__file__).parent
+ROOT = HIER.parents[2]
+TITEL = ['Onni zieht ein', 'Onni und das Kuscheltier', 'Onni und der Keks', 'Onnis Waschtag', 'Onni im Sockenkorb',
+         'Onni und der Nikolaus', 'Ein Lied für Onni', 'Onni und der Spiegel-Wichtel', 'Onni, der Baumeister',
+         'Onni und die Mandarinen-Gesichter', 'Onni und das Licht im Kühlschrank', 'Onni und der Nordstern',
+         'Onni und das Lichterfest', 'Onni im Schuhchaos', 'Onni und der Wunschzettel', 'Onni hat Schnupfen',
+         'Onni und die Klopapier-Girlande', 'Onni hält sein Versprechen', 'Onni und die Mehlwolke',
+         'Onni packt ein Geschenk ein', 'Eine Feder von Ulla', 'Onni und der Kakao-Bart', 'Onni sagt allen Gute Nacht',
+         'Onni fliegt nach Hause']
+
+CSS = '''@font-face{font-family:Fredoka;src:url(../../../assets/fonts/fredoka-latin-600-normal.woff2)}
+@page{size:A4;margin:0}*{box-sizing:border-box}body{margin:0;color:#111}
+.s{width:210mm;height:297mm;padding:14mm 16mm 16mm 28mm;position:relative;page-break-after:always;display:flex;flex-direction:column;overflow:hidden}
+.loch{position:absolute;left:8mm;width:6mm;height:6mm;border:.4mm dashed #999;border-radius:50%}.l1{top:90mm}.l2{top:170mm}
+.rand{position:absolute;left:19mm;top:10mm;bottom:10mm;border-left:.3mm dotted #bbb}
+.kopf{display:flex;align-items:center;gap:6mm;font-family:Fredoka,sans-serif;margin-bottom:5mm}
+.nr{font-size:16mm;width:24mm;height:24mm;border:.8mm solid #111;border-radius:50%;display:flex;align-items:center;justify-content:center;flex:none}
+.kopf small{font-size:5mm;color:#555}.kopf h1{font-size:9mm;margin:1mm 0 0;line-height:1.1}
+.text{font-family:Georgia,"Times New Roman",serif;font-size:4.05mm;line-height:1.5;text-align:left;hyphens:auto}
+.text p{margin:0 0 2.2mm}.text p.o{padding-left:5mm;font-style:italic}
+.text p.ende{margin-top:4mm;font-family:Fredoka,sans-serif;font-style:normal;font-size:4.6mm;padding-left:0}
+.bild img{display:block;margin:4mm auto 0;width:100%;height:215mm;object-fit:contain}
+.bild .satz{margin:4mm 0 0;font-family:Fredoka,sans-serif;font-size:5.2mm;text-align:center}
+.fuss{position:absolute;bottom:6mm;left:28mm;right:16mm;display:flex;justify-content:space-between;align-items:center;font-family:Fredoka,sans-serif;font-size:3.2mm;color:#777}
+.fuss .fr{display:flex;align-items:center;gap:3mm;font-size:4mm;color:#333}.fuss img{width:10mm;height:10mm}'''
+
+LOCH = '<div class="rand"></div><div class="loch l1"></div><div class="loch l2"></div>'
+
+
+def text_absaetze(nr):
+    roh = (ROOT / 'marketing' / 'podcast' / f'folge-{nr:02d}' / 'sprecherfassung.md').read_text(encoding='utf-8')
+    teil = roh.split('## Geschichte', 1)[1]
+    out = []
+    for z in teil.splitlines():
+        z = z.strip()
+        if not z or z.startswith('['):
+            continue
+        m = re.match(r'^([EO]):\s*(.*)$', z)
+        if not m:
+            continue
+        wer, satz = m.groups()
+        if wer == 'E' and satz.lower().startswith('türchen'):
+            continue  # Titelzeile steht schon im Kopf
+        out.append((wer, satz))
+    return out
+
+
+def fuss(seite):
+    return (f'<div class="fuss"><span>Text mit Hilfe von KI erstellt · Alle Folgen zum Hören: <b>wichtellos.de</b></span>'
+            f'<span class="fr">{seite}<img src="../probe/qr-onni.svg" alt=""></span></div>')
+
+
+def kopf(nr):
+    return (f'<div class="kopf"><div class="nr">{nr}</div><div><small>Türchen {nr}</small>'
+            f'<h1>{html.escape(TITEL[nr - 1])}</h1></div></div>')
+
+
+def geschichte(nr):
+    abs_ = text_absaetze(nr)
+    ps = []
+    for wer, satz in abs_:
+        s = html.escape(satz)
+        if wer == 'O':
+            ps.append(f'<p class="o">„{s}“</p>')
+        elif satz.startswith('Dann schlief Onni ein'):
+            ps.append(f'<p class="ende">{s} 🌙</p>')
+        else:
+            ps.append(f'<p>{s}</p>')
+    # Text auf zwei Seiten verteilen: Seite 1 hat den Kopf, darum etwas weniger Text (ca. 45 %)
+    ges = sum(len(s) for _, s in abs_)
+    lauf, cut = 0, len(ps)
+    for i, (_, s) in enumerate(abs_):
+        lauf += len(s)
+        if lauf > ges * 0.47:
+            cut = i + 1
+            break
+    s1 = f'<section class="s">{LOCH}{kopf(nr)}<div class="text">{"".join(ps[:cut])}</div>{fuss("1/2")}</section>'
+    s2 = f'<section class="s">{LOCH}<div class="text">{"".join(ps[cut:])}</div>{fuss("2/2")}</section>'
+    return s1 + s2
+
+
+def ausmal(nr):
+    return (f'<section class="s bild">{LOCH}{kopf(nr)}<img src="../probe/ausmal-{nr:02d}-druck.png" alt="">'
+            f'<p class="satz">Male das Bild aus!</p>{fuss("")}</section>')
+
+
+if __name__ == '__main__':
+    nr = int(sys.argv[1]) if len(sys.argv) > 1 else 2
+    doc = (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><style>{CSS}</style></head>'
+           f'<body>{geschichte(nr)}{ausmal(nr)}</body></html>')
+    (HIER / 'probe.html').write_text(doc, encoding='utf-8')
+    print('probe.html geschrieben, Türchen', nr, '–', len(text_absaetze(nr)), 'Absätze')
