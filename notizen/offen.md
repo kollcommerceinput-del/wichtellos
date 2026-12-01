@@ -507,3 +507,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - Kommentare: ilskensgeka (Buch-Frage) beantwortet, eigener Kommentar unter Türchen 1 mit Hinweis. lorek.sabine (Buch-Frage, Türchen 1) noch persönlich antworten (älterer Kommentar, nicht geladen).
 
 - 01.12. 17:31: Indexierung /onni-adventskalender/ beantragt (Ausdruck-Box).
+
+### Kommentar-Runde 78 (01.12., 17:35)
+- Instagram: Türchen 1 (ingrid.zischgl – Alva, marum2704, cacocajo „sieht nichts?“ → Nase/Ohren, sonja_elke – Mausi, gajo.1947 Fortsetzung, tigopcab, ulrikenassler – Moritz, heidigrundmann83 Unter-Antwort), 1. Advent (claudia.neumann.148 – Peterson), Guten Morgen (marinaeichbauer – Sami, schneckspetra – Wilbur), 3.000 (sibyllemuriset, Schweiz), Schneeflocke (daggi0704 – Bert). Alle Herz + Antwort.
+- TikTok: user5237430781819 (Herz + Antwort, Toast geprüft). YouTube: nichts offen.
+- Neue Namen: Alva, Peterson, Sami, Wilbur, Bert.
+- Follower: Instagram 5.896, TikTok 1.705.
