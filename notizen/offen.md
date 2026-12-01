@@ -542,3 +542,6 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: nichts offen.
 - Neue Namen: Frode, Elvin (Snorre wieder).
 - Follower: Instagram 6.390, TikTok 1.715.
+- 01.12. ~18:40 **Heft Teil 2 (Türchen 8–14) von Toni abgenommen**, inkl. Rückwärts-Lücke Türchen 8 → Sa 05.12. auf Website + Posts. Datei: marketing/onni-buch/geschichten-probe/wichtel-geschichten-8-14.pdf (vor Upload nach fotos/onni/ kopieren, Box auf /onni-adventskalender/ ergänzen).
+- **Letzte Hefte warten:** Videos/Folgen 20–24 sind noch nicht aufgenommen (Geschichten gibt es schon). Texte können sich beim Video-Bau noch ändern → Hefte mit diesen Türchen erst bauen, wenn die Folgen fertig sind.
+- **02.12. Ziel (Toni):** alles bis Türchen 8 fertig machen (Folgen 5–8 einplanen).
