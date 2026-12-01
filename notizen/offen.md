@@ -631,3 +631,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: nichts offen.
 - Neue Namen: Firi/Milli/Elvi, Lino, Bibo.
 - Follower: Instagram 8.308, TikTok 1.758.
+
+### Kommentar-Runde 97 (01.12., 21:57)
+- Instagram (5): Türchen 1 (rola_ca1, sabine_schmidt69 – Püppi, anecsa61 – freut sich auf Tür 2), 3.000-Post (christelfriedri – Wichtel Tilly wohnt ganzjährig bei ihr, braucht gerade Halt → behutsam geantwortet), Nicht schlafen (schmetter_ling1953). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen. YouTube: ungerade, nächste 98.
+- Neue Namen: Püppi, Tilly.
+- Follower: Instagram 8.418, TikTok 1.761.
