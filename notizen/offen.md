@@ -494,3 +494,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 01.12. 16:55 Video-Bauen: alle 24 Geschichtentexte stehen in marketing/reel/onni-neu/Onnis-Adventskalender-Folgen-01-24.md (Stand 24.11.); F1 neu = Text wie folge-01-v2/sprecherfassung.md (nur Intro/Abschiedszeilen anders, Abschied in G:\Video bauen Projekte\Podcast mit Bildern\folge-01\ton\szene.json). Quelle für den Druck damit geklärt.
 - 01.12. 17:00 **Kommentar-Runde 76:** Follower: **Insta 5.553**, TikTok 1.697. Insta Türchen 1: Herz+Antwort heidigrundmann83, jpschubi (2×, fragt „Teil2“ → heute Nacht 0 Uhr), hunger.ulrike, dolfenalexandrou (2.), evamariakrahl. „Erste Schneeflocke“: schmetter_ling1953 (vierbeiniger Wichtel), daarlerkatz, hedwigkatharina_ (Hubsi). Danke-Reel: anitastegemann1. FB, TikTok, YouTube nichts Neues.
 - 01.12. 17:00 Video-Bauen: Toni will die Geschichten INS vorhandene Ausmalbuch (je Türchen Text + ausmal-NN.jpg). Texte: marketing/reel/onni-neu/Onnis-Adventskalender-Folgen-01-24.md, Bilder G:\Video bauen Projekte\Ausmalbuch\ (nicht alt\). Offen: Ausmalbuch hat Namenslücke statt „Onni“ – Geschichten nennen Onni.
+
+### Kommentar-Runde 77 (01.12., 17:16)
+- Instagram: Türchen 1 (berg_sabine, hannah.lindemann.71, muko1949, flohranita1, angelika.beckmann.33 „Onni“, wolfsilvia72), Guten Morgen (schm168.js – Wichtel Mirxi), Erste Schneeflocke (hedwigkatharina_ ❤️ → nur Herz), Nicht schlafen (marion52330, katrineinspanner), Instagram-Video (sylkefrischkebuss_), Noch 1x schlafen (doris_steibl), Grüße Teil 2 (nicole.schutz.3154 – Nisse). Alle Herz + Antwort.
+- TikTok: susanne.koeppe (Herz + Antwort, Toast geprüft). YouTube: ungerade Runde, nächste 78.
+- Neue Namen: Mirxi, Nisse (Nicole).
+- Follower: Instagram 5.726, TikTok 1.702.
