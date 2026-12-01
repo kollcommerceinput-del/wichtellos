@@ -534,3 +534,5 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade Runde, nächste 82.
 - Neuer Name: Krümel.
 - Follower: Instagram 6.260, TikTok 1.711.
+- 01.12. ~18:25 **Insta-+FB-Story Mitmach-Heft** geteilt (Business Suite, FB mit Swipe-Link /onni-adventskalender/#ausdrucken; Insta-Link-Sticker ging im Browser nur mittig auf Onni und ließ sich nicht verschieben → weggelassen, „wichtellos.de“ steht im Bild). **YouTube-Community-Beitrag** Mitmach-Heft mit Pin-Bild gepostet („Link im Kanal“). Planer bestätigt: Türchen 2–4 je 00:00 eingeplant.
+- **Plan Toni 01.12.:** 02.12. Türchen 5–8 einplanen + Heft Teil 2 (Türchen 8–14) fertig bauen (Veröffentlichung Sa 05.12.).
