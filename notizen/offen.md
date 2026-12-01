@@ -578,3 +578,10 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade, nächste 88.
 - Neue Namen: Theo, Dröm (+ Nisse), Lumi (+ Snorre).
 - **Follower: Instagram 7.148 (7.000 geknackt), TikTok 1.728.**
+
+### Kommentar-Runde 88 (01.12., 19:58)
+- Neuer Browser-Tab nötig (Tab-Gruppe war weg): Tab 432908321.
+- Instagram (8): Türchen 1 (instabaerbel_156, st.ine705, schueringanja_ – Floki, haus_schuchter – Fritz, renatebender2 „Bitte Teil 2“ → heute 0 Uhr, marionschneider2011 – Snorre der Enkel), Guten Morgen (andrea_730301, harzhexe26.crs – Link an Enkelin weitergeleitet). Alle Herz + Antwort, per Textsuche geprüft. Senden-Position = innerHeight − 80 (per JS vor jedem Senden).
+- TikTok: 0 offen. YouTube: nichts offen.
+- Neue Namen: Floki, Fritz.
+- Follower: Instagram 7.337, TikTok 1.732.
