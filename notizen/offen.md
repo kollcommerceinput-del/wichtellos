@@ -566,3 +566,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: 0 offen. YouTube: ungerade, nächste 86.
 - Neue Namen: Brunhilde, Beppo, Karl.
 - Follower: Instagram 6.870, TikTok 1.725.
+
+### Kommentar-Runde 86 (01.12., 19:28)
+- Instagram (9): Türchen 1 (1000berlin31, dorotheadahmen – Tomte, liest dem Enkel vor, waechti_ – Wichtel Knödel nach Leibspeise, oestemanuela, frau.jela), Noch 1x schlafen (1000berlin31), 3.000 (1000berlin31 aus Berlin). Alle Herz + Antwort, per Textsuche geprüft. Türchen 1 jetzt 6.007 Likes.
+- TikTok: 0 offen. YouTube: nichts offen.
+- Neue Namen: Knödel, Tomte (2.).
+- Follower: Instagram 6.981, TikTok 1.727.
