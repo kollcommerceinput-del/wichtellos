@@ -92,6 +92,45 @@ def ausmal(nr):
             f'<p class="satz">Male das Bild aus!</p>{fuss("")}</section>')
 
 
+QUELLE = ROOT / 'marketing' / 'reel' / 'onni-neu' / 'Onnis-Adventskalender-Folgen-01-24.md'
+TITEL_BUCH = list(TITEL)
+TITEL_BUCH[3] = 'Waschtag bei Onni'  # wie Ausmalbuch (Toni 22.11.: kein „____s Waschtag“)
+
+
+def luecke(t):
+    # Mitmach-Buch (Toni 01.12.): überall Namenslücke statt „Onni“ – die Eltern setzen den Namen ihres Wichtels ein
+    t = html.escape(t)
+    t = re.sub(r'Onnis\b', '<span class="luecke"></span>s', t)
+    return t.replace('Onni', '<span class="luecke"></span>')
+
+
+def kurztext(nr):
+    roh = QUELLE.read_text(encoding='utf-8')
+    teil = re.split(r'^## Folge ', roh, flags=re.M)[nr]
+    return [z.strip() for z in teil.split('\n', 1)[1].split('\n\n') if z.strip()]
+
+
+def mitmach(nr):
+    k = (f'<div class="kopf"><div class="nr">{nr}</div><div><small>Türchen {nr}</small>'
+         f'<h1>{luecke(TITEL_BUCH[nr - 1])}</h1></div></div>')
+    txt = ''.join(f'<p>{luecke(a)}</p>' for a in kurztext(nr))
+    s1 = f'<section class="s mm">{LOCH}{k}<div class="text">{txt}</div>{fuss("")}</section>'
+    s2 = (f'<section class="s bild">{LOCH}{k}<img src="../probe/ausmal-{nr:02d}-druck.png" alt="">'
+          f'<p class="satz">Male das Bild aus!</p>{fuss("")}</section>')
+    return s1 + s2
+
+
+CSS += '''.luecke{display:inline-block;width:20mm;border-bottom:.45mm solid #111;margin:0 .8mm;vertical-align:-.6mm}
+.kopf h1 .luecke{width:30mm}.mm .text{font-size:4.25mm;line-height:1.5}.mm .text p{margin:0 0 2.1mm}'''
+
+if __name__ == '__main__' and len(sys.argv) > 2 and sys.argv[2] == 'mitmach':
+    nr = int(sys.argv[1])
+    doc = (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><style>{CSS}</style></head>'
+           f'<body>{mitmach(nr)}</body></html>')
+    (HIER / 'probe.html').write_text(doc, encoding='utf-8')
+    print('Mitmach-Probe Türchen', nr)
+    sys.exit()
+
 if __name__ == '__main__':
     nr = int(sys.argv[1]) if len(sys.argv) > 1 else 2
     doc = (f'<!doctype html><html lang="de"><head><meta charset="utf-8"><style>{CSS}</style></head>'
