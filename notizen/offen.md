@@ -603,3 +603,9 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: Antwort an soclfkx aus R90 war NICHT gespeichert (nur kurz angezeigt) → neu gesendet, nach Neuladen „1 Antwort anzeigen“ bestätigt. **Lehre: TikTok-Antwort erst nach Neuladen der Studio-Seite als erledigt werten.** YouTube: ungerade, nächste 92.
 - Neue Namen: Luna, Luni & Mux, Waldemar, Tilda (OGS).
 - Follower: Instagram 7.866, TikTok 1.747.
+
+### Kommentar-Runde 92 (01.12., 20:59)
+- Instagram (8): Türchen 1 (schnana04 – Lyra, nordstern_26, kieksschu – Wilhelm-Busch-Zitat), 100k-Reel (omanetty57), alter Türchen-1-Post 22.11. (susanna.steindl), Video 29.11. (kuster2976), Schneeflocke (inagronert Rückantwort – Lily hat den Schalk im Nacken). Alle Herz + Antwort, per Textsuche geprüft.
+- TikTok: 0 offen (soclfkx-Antwort bleibt). YouTube: nichts offen.
+- Neue Namen: Lyra.
+- Follower: Instagram 7.953, TikTok 1.754.
