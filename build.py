@@ -2643,7 +2643,7 @@ def tassen_page():
 
 # Onnis Adventskalender (05.11., Toni): 24 Video-Geschichten ab 1.12. – Seite vorab live, damit Google sie bis Dezember kennt.
 # Videos/Texte: marketing/reel/adventskalender/folge-NN/, Geschichten im Content-Projekt. Neue Folge = Titel hier eintragen.
-ONNI_FOLGEN = ['Onni zieht ein', 'Onni und das Kuscheltier', 'Onni und der Keks', 'Onnis Waschtag', 'Onni im Sockenkorb', 'Onni und der Nikolaus', 'Ein Lied für Onni']
+ONNI_FOLGEN = ['Onni zieht ein', 'Onni und das Kuscheltier', 'Onni und der Keks', 'Onnis Waschtag', 'Onni im Sockenkorb', 'Onni und der Nikolaus', 'Ein Lied für Onni', 'Onni und der Spiegel-Wichtel']
 # YouTube-Links je Folge (Tag: URL), sobald der Kanal steht – Knopf „Auf YouTube ansehen“ erscheint dann automatisch
 ONNI_YT = {}
 # Türchen, die schon vor ihrem Tag offen sind (Toni 22.11.: Folge 1 als Kostprobe zum Anlocken)
