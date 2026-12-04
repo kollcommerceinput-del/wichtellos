@@ -26,7 +26,9 @@ ORG = {'@type': 'Organization', 'name': 'KOLL Commerce UG (haftungsbeschränkt)'
        'logo': DOMAIN + '/apple-touch-icon.png', 'email': 'wichtellos@mailbox.org',
        'sameAs': ['https://www.instagram.com/wichtellos/', 'https://www.pinterest.com/wichtellos/',
                   'https://www.tiktok.com/@wichtellos', 'https://www.youtube.com/@WichtelLos',
-                  'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z']}
+                  'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z', 'https://www.facebook.com/profile.php?id=61596539466842',
+                  'https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE', 'https://wichtellos.myspreadshop.de',
+                  'https://ko-fi.com/wichtellos']}
 
 
 def ld(*objs):
@@ -128,10 +130,12 @@ ICONS = {
     'whatsapp': _SV + '<path d="M4 20l1.3-3.8A8.5 8.5 0 1 1 8 19z"/></svg>',
     'mail': _SV + '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>',
     'spotify': _SV + '<circle cx="12" cy="12" r="9.5"/><path d="M7 9.5c3.5-1 7-.6 10 1"/><path d="M7.8 12.6c2.8-.7 5.6-.4 8 .9"/><path d="M8.6 15.5c2-.5 4-.3 5.8.6"/></svg>',
+    'facebook': _SV + '<circle cx="12" cy="12" r="9.5"/><path d="M13.2 21.4V13.5h2.6l.4-3h-3V8.8c0-.9.3-1.5 1.5-1.5h1.6V4.6a20 20 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2h-2.6v3h2.6v7.9"/></svg>',
     'link': _SV + '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
 }
 SOCIAL = [('instagram', 'Instagram', 'https://www.instagram.com/wichtellos/'),
           ('pinterest', 'Pinterest', 'https://www.pinterest.com/wichtellos/'),
+          ('facebook', 'Facebook', 'https://www.facebook.com/profile.php?id=61596539466842'),
           ('tiktok', 'TikTok', 'https://www.tiktok.com/@wichtellos'),
           ('youtube', 'YouTube', 'https://www.youtube.com/@WichtelLos'),
           ('spotify', 'Spotify', 'https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE'),
