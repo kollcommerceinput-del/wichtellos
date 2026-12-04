@@ -3,6 +3,16 @@
 Alle offenen und erledigten Punkte mit Verlauf. Kurzliste steht in der CLAUDE.md.
 
 
+## Instagram-Abstimmung mit Sternen (04.12., PC)
+Insta hat >10.000 Follower → im Reel-Editor der Business Suite (Schritt „Teilen“) gibt es „Abstimmung hinzufügen“:
+Fans können Antworten mit Geschenken boosten, wir bekommen Sterne (0,01 USD je Stern, Auszahlung ab 25 USD).
+Nachträglich nicht einbaubar („Reel bearbeiten“ hat keine Abstimmung) → Insta-Türchen 4–12 am 04.12. neu geplant
+(nur Instagram, 18:00, je mit Abstimmung), alte Insta-Termine gelöscht; FB-Termine unverändert.
+- Regel: JEDES neue Insta-Reel mit Abstimmung (Frage passend zur Folge, 2 Antworten mit Emoji).
+- [ ] Toni in der Insta-App: Professional Dashboard → Monetarisierung → Geschenke einschalten; Abos einrichten (nur App).
+- [ ] KI-Label je Reel nach Veröffentlichung (instagram.com → Bearbeiten → „KI-Label hinzufügen“), ab T4 heute 18 Uhr.
+- TikTok (1,9k) noch nicht berechtigt (Creator Rewards ab 10k).
+
 ## Ab 25.12.2026: Advents-Bezug auf „Wichtelabenteuer“ umstellen (Toni 23.11.)
 Nach Weihnachten alle Texte mit „Adventskalender“, „ab 1. Dezember“, „jeden Abend ein Türchen“ auf ganzjährig umstellen
 (z. B. „Onnis Wichtelabenteuer“, Geschichten zum Nachhören). Neue Texte möglichst gleich zeitlos schreiben (Muster: FB-Beitrag 23.11.
