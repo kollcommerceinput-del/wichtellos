@@ -3,7 +3,12 @@
 Alle offenen und erledigten Punkte mit Verlauf. Kurzliste steht in der CLAUDE.md.
 
 
-## Insta-Geldquellen (Recherche 04.12. abends, PC)- „Produkte hinzufügen“ im Reel (Meta, seit 24.03.2026, DE dabei): nur Produkte aus einem **Meta-Commerce-Katalog**, keine beliebige URL. Amazon-Anbindung bisher nur USA.- Weg für uns: Spreadshop-Partnerbereich → Marketing → Meta-Produktfeed → Business Suite/Commerce Manager Katalog anlegen → dann Tassen im Reel markierbar (mit „Werbung“). Quelle https://www.spreadshop.com/blog/?p=27450- Geschenke/Sterne + Abos: in der App (Profi-Dashboard); Achtung Ausschluss „kinderorientierter Konten“. Creator Marketplace (Markenkooperationen) in DE verfügbar.- FB-Seite (Business Suite → Monetarisierung): keine Verstöße; Abos ab 5.000 FB-Follower, Sterne ab 500.
+## Insta-Geldquellen (Recherche 04.12. abends, PC)
+- „Produkte hinzufügen“ im Reel (Meta, seit 24.03.2026, DE dabei): nur Produkte aus einem **Meta-Commerce-Katalog**, keine beliebige URL. Amazon-Anbindung bisher nur USA.
+- Weg für uns: Spreadshop-Partnerbereich → Marketing → Meta-Produktfeed → Business Suite/Commerce Manager Katalog anlegen → dann Tassen im Reel markierbar (mit „Werbung“). Quelle https://www.spreadshop.com/blog/?p=27450
+- Geschenke/Sterne + Abos: in der App (Profi-Dashboard); Achtung Ausschluss „kinderorientierter Konten“. Creator Marketplace (Markenkooperationen) in DE verfügbar.
+- FB-Seite (Business Suite → Monetarisierung): keine Verstöße; Abos ab 5.000 FB-Follower, Sterne ab 500.
+- **04.12. abends erledigt (PC, Tonis Ja „mein ja zu spread“):** Commerce Manager → Katalog „Spreadshop WichtelLos“ (ID 3897046940434554) mit Spreadshop-Meta-Feed (Partnerbereich → Shop wichtellos → Marketing → Meta → Produkt-Feed „Standard“), Währung EUR, stündlich aktualisiert; Feed hat 2.491 Produkte (alle Motive × Produktarten). Shop „WichtelLos“ (Commerce-Konto 1211022954837476) für FB-Seite + @wichtellos angelegt, Verkäufervereinbarung angenommen, Geschäfts-Mail auf wichtellos@mailbox.org geändert (Toni). Kanäle stehen auf „Inaktiv“ = Meta-Prüfung läuft. Offen: Prüfung abwarten, dann Tasse im Reel markieren testen; Domain-Bestätigung (Brand Safety) war per Business-Suite-Einstellungen gesperrt („Anfrage abgelehnt“) – nur nötig, falls Meta sie verlangt. Hinweis im Commerce Manager: Versandprofil ergänzen.
 ## Instagram-Abstimmung mit Sternen (04.12., PC)
 Insta hat >10.000 Follower → im Reel-Editor der Business Suite (Schritt „Teilen“) gibt es „Abstimmung hinzufügen“:
 Fans können Antworten mit Geschenken boosten, wir bekommen Sterne (0,01 USD je Stern, Auszahlung ab 25 USD).
