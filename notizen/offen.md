@@ -3,6 +3,7 @@
 Alle offenen und erledigten Punkte mit Verlauf. Kurzliste steht in der CLAUDE.md.
 
 
+## Insta-Geldquellen (Recherche 04.12. abends, PC)- „Produkte hinzufügen“ im Reel (Meta, seit 24.03.2026, DE dabei): nur Produkte aus einem **Meta-Commerce-Katalog**, keine beliebige URL. Amazon-Anbindung bisher nur USA.- Weg für uns: Spreadshop-Partnerbereich → Marketing → Meta-Produktfeed → Business Suite/Commerce Manager Katalog anlegen → dann Tassen im Reel markierbar (mit „Werbung“). Quelle https://www.spreadshop.com/blog/?p=27450- Geschenke/Sterne + Abos: in der App (Profi-Dashboard); Achtung Ausschluss „kinderorientierter Konten“. Creator Marketplace (Markenkooperationen) in DE verfügbar.- FB-Seite (Business Suite → Monetarisierung): keine Verstöße; Abos ab 5.000 FB-Follower, Sterne ab 500.
 ## Instagram-Abstimmung mit Sternen (04.12., PC)
 Insta hat >10.000 Follower → im Reel-Editor der Business Suite (Schritt „Teilen“) gibt es „Abstimmung hinzufügen“:
 Fans können Antworten mit Geschenken boosten, wir bekommen Sterne (0,01 USD je Stern, Auszahlung ab 25 USD).
