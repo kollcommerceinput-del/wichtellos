@@ -788,6 +788,7 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 05.12. ~01:25 Kommentar-Runde 178: überall nichts Neues (Insta nichts fett, TikTok Antwortzahlen gleich, YouTube alles beantwortet, Spotify leer). Tab geschlossen.
 - 05.12. ~01:55 Kommentar-Runde 179: überall nichts Neues (Insta nichts fett, TikTok gleich, YouTube beantwortet, Spotify leer). Tab geschlossen.
 - 05.12. ~02:25 Kommentar-Runde 180: überall nichts Neues. Tab geschlossen.
+- 05.12. ~02:55 Kommentar-Runde 181: überall nichts Neues. Tab geschlossen.
 - 04.12. ~10:15 Podcast 9 geändert (Toni: „Geräusche weg bei Klotzbauen“): Klopfen Teil 13+24, Plumps Teil 19 raus, keine Neuaufnahme. Gültig: Podcast mit Bildernolge-09	onpodcast-ohne-glocke.mp3 (336,3 s), alt in tonlt.
 - 04.12. Podcast 10–12 geändert (Toni): alle Lauf-/Rennschritte raus (F10 Teil 4/25/30, F11 Teil 9/16/23/31, F12 Teil 11/35), keine Neuaufnahme. Gültig: Podcast mit Bildernolge-10..12	onpodcast-ohne-glocke.mp3, alt in tonlt. Regel für 13 ff.: keine Schritt-Geräusche.
 - 03.12. ~23:00 **Insta-Bio-Links neu (Toni):** Onnis Adventskalender, Geschenkfinder: 112 Ideen, Merchandising Shop (wichtellos.myspreadshop.de), Geschenke für Oma & Opa, Onnis Bastel Vorlagen & mehr (ko-fi.com/wichtellos). Raus: Wichtel auslosen, Facebook-Seite. Offen: Ko-fi-Produkt mit festem Preis (bisher alles gratis/PWYW), Shop-/Ko-fi-Zeile in T4-Texte (Toni entscheidet).
