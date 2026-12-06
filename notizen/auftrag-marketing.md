@@ -1,6 +1,6 @@
-# Auftrag Marketing-Sitzung (Stand 06.12.2026)
+# Auftrag Analyse- & Vermarktungs-Sitzung (Stand 06.12.2026)
 
-Toni 06.12.: drei getrennte Sitzungen – **Video bauen** | **PC = nur Posten + Kommentare** | **Marketing = misst, schlägt vor, kümmert sich um den Hintergrund**.
+Toni 06.12.: drei getrennte Sitzungen – **wichtellos (PC) = nur Posten + Kommentare** | **Video bauen** | **Analyse & Vermarktung = ALLES, was mit Vermarktung zu tun hat**: Zahlen/Analyse, Hashtags, Uhrzeiten, Strategie, Website/SEO/Indexierung, Pinterest, Shop/Merch-Ideen, Kooperationen, Amazon-Links.
 Marketing postet nicht selbst und baut keine Videos; Ergebnisse als kurze Empfehlung mit Zahlen + Quelle an Toni, freigegebene Punkte gibt Toni an PC/Video bauen weiter.
 
 ## Offene Aufgaben (Reihenfolge)
