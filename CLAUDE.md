@@ -20,7 +20,7 @@ einem Video, Pin, Shop- oder Podcast-Thema dort den passenden Abschnitt lesen (g
 - Neue Seite = Sitemap + og-Bild (`marketing/render-og.js`) + Fuß-Link; Suche (`/suche.json`) und `/llms.txt` füllen sich selbst.
 - Nie umbenennen (Pins/Animation hängen daran): Sprungmarken `#briefe`, `#wichtelname`, `#sticker`, `#streiche`; Gruppe `class="lid"`.
 - Fredoka ist selbst gehostet – auf der Website nie Google Fonts (Datenschutz). Kein Tracking/Analyse ohne Datenschutz + Banner.
-- Onni-Videos: **Hinweis-Blatt vorne und hinten mit Hinweis auf wichtellos.de, Tassen und Geschenke ist Pflicht** (Toni 06.12., Befehl: „wir brauchen Geld“); bei eigenen Produkten im Video „Werbung“ in die Beschreibung. Kinder-Textseiten der Website weiter ohne Werbung. Alkohol-Ideen nur „ab 18“, nie auf Kinder-/Schulseiten.
+- Onni-Videos: **Hinweis-Blatt nur am ENDE (wichtellos.de, Tassen, Geschenke) ist Pflicht – vorne KEIN Blatt, Video startet direkt mit der Geschichte, Cover reicht** (Toni 06.12., Befehl: „wir brauchen Geld“); bei eigenen Produkten im Video „Werbung“ in die Beschreibung. Kinder-Textseiten der Website weiter ohne Werbung. Alkohol-Ideen nur „ab 18“, nie auf Kinder-/Schulseiten.
 - Onni = WichtelLos-Wichtel: klein, Mütze über den Augen (keine sichtbaren Augen, nie „große Augen“), „läuft“ (tapst nie), nie „Taschentuch“ (→ „weißes Tuch“).
 - `marketing/` = Pins, Reels, Videos, Merch, Podcast (Skripte `render-*.js`); Pins immer mit Themen, Alt-Text, KI-Label.
   Podcast-Regeln: `marketing/podcast/SCHREIBREGELN.md`.
