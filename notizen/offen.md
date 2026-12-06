@@ -827,3 +827,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 
 - 06.12. ~12:30 Kommentar-Runde 202: Insta 2. Advent bettinavandencruysen, 1000berlin31, blindie042 (je Herz + Antwort). TikTok nichts neu (loni1754 zeigt jetzt 1 Antwort ✔). YT Steffi2 Unterfrage „wie lange braucht ihr“ beantwortet. Spotify leer.
 - 06.12. ~12:20 **FB-Seite „WichtelLos“: Meta-Meldung „hat gegen die Regeln verstoßen, wird niemandem vorgeschlagen“** (Empfehlungs-Richtlinien; Mail an Toni). PC kann Details nicht sehen (Business Suite nur per Insta-Login, Kontoqualität → „Werbekonto nötig“). Toni muss „Details ansehen“ öffnen.
+- 06.12. ~12:45 FB-Meldung „nicht für Empfehlungen qualifiziert“: Details nur mit Seiten-Admin sichtbar (Link führt in Profil-Einstellungen). **Toni: kein Handlungsbedarf jetzt – im Januar 2027 mit der Admin-Anfechtung (03.12.) klären**, danach Seitenstatus prüfen + Überprüfung beantragen. Bis dahin auf FB keine „schreibt 1/2 in die Kommentare“-Aufrufe.
