@@ -10,6 +10,9 @@ Geprüft im eigenen Konto am 05.12. abends; Recherche-Quellen unten. Gilt für P
 - Commerce Manager: Shop „WichtelLos“ **aktiv** für @wichtellos + FB-Seite, 4.719 Produkte genehmigt (Katalog 3897046940434554).
 
 ## Bei jedem Reel (PC)
+0. **Abschlussbild (Befehl Toni 06.12.):** letzte Szene oben im Himmel „Alle Türchen, Wichtel-Tassen & Geschenkideen“ + „wichtellos.de 🎄“ (kein „Link in Bio“ im Video – geht auch an TikTok/YT). Mit Produkten → „Werbung“ in die Beschreibung.
+0b. **Beschreibung 3-teilig:** Zeile 1 warmer Hook · Zeile 2 offene Frage (nie „schreibt 1/2“) · Zeile 3 wichtellos.de (Link in Bio) mit Mehrwert: alle Türchen gratis, Wichtel-Tassen, Geschenkideen.
+0c. **Story-Bild 9:16** mit freiem Platz für Link-Sticker zu jedem Post; erster Kommentar mit Gruß + Link-in-Bio-Hinweis (anpinnen, falls am PC möglich).
 1. KI-Label (nach Veröffentlichen auf instagram.com → Bearbeiten → „KI-Label hinzufügen“).
 2. **Abstimmung hinzufügen** (Sterne) – immer.
 3. Untertitel an, Titelbild, Stichwörter/Hashtags laut Regel.
