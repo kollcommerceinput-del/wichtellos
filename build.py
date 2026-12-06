@@ -4439,8 +4439,14 @@ def abschied_page():
 
 # /links/ = „Link in Bio“ für Instagram, TikTok, YouTube, Pinterest (Toni 18.11.: Leute von Social Media zu Kaufseiten).
 # noindex, nicht in Sitemap/Fuß. Oben LINKS_AKTUELL = Seiten zu den aktuellen Videos (bei neuen Reels hier ergänzen).
+# Die 4 Haupt-Knöpfe ganz oben (Toni 06.12.: „wir brauchen Geld“ – ein Wegweiser statt vieler Links)
+LINKS_HAUPT = [
+    ('🎄', 'Alle Türchen kostenlos ansehen', '/onni-adventskalender/'),
+    ('☕', 'Onnis Tassen & Geschenke (Shop)', 'https://wichtellos.myspreadshop.de'),
+    ('🎁', 'Onnis Geschenkideen bei Amazon*', 'https://www.amazon.de/shop/wichtellos'),
+    ('💛', 'Onni unterstützen (Ko-fi)', 'https://ko-fi.com/wichtellos'),
+]
 LINKS_AKTUELL = [
-    ('🌙', 'Onnis Adventskalender: 24 Türchen ab 1.12.', '/onni-adventskalender/'),
     ('📲', 'WhatsApp-Kanal: keine Folge verpassen', 'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z'),
     ('👵', 'Geschenke für Oma & Opa', '/geschenke-fuer-oma-und-opa/'),
     ('😂', 'Lustige Wichtelgeschenke', '/lustige-wichtelgeschenke/'),
@@ -4459,6 +4465,10 @@ LINKS_FEST = [
 
 def links_page():
     btn = lambda i, t, h: f'<a class="lb-btn" href="{esc(h)}"><span class="lb-ico" aria-hidden="true">{i}</span><span class="lb-txt">{esc(t)}</span></a>'
+    def hbtn(i, t, h):
+        rel = ' rel="sponsored nofollow noopener"' if 'amazon.' in h else (' rel="noopener"' if h.startswith('http') else '')
+        return f'<a class="lb-btn lb-haupt" href="{esc(h)}"{rel}><span class="lb-ico" aria-hidden="true">{i}</span><span class="lb-txt">{esc(t)}</span></a>'
+    haupt = '\n'.join(hbtn(*x) for x in LINKS_HAUPT)
     akt = '\n'.join(btn(*x) for x in LINKS_AKTUELL)
     fest = '\n'.join(btn(*x) for x in LINKS_FEST)
     body = f"""<article class="links-seite">
@@ -4469,8 +4479,12 @@ def links_page():
 <p>Schön, dass du hier bist!</p>
 </div>
 </div>
-<h2>👉 Hier geht's zu …</h2>
 <div class="lb-liste">
+{haupt}
+</div>
+<p class="disclosure">* Werbelink: Bestellt ihr darüber, kostet es euch keinen Cent mehr – aber Onni bekommt eine kleine Unterstützung 💛 Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
+<h2>👉 Außerdem …</h2>
+<div class="lb-liste lb-hell">
 {akt}
 </div>
 <h2>Außerdem beliebt</h2>

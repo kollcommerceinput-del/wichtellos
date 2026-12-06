@@ -1041,6 +1041,7 @@ article .ms-hero h1, .ms-hero h1 { color: #fff; margin: 0; font-size: clamp(30px
 .lb-ico { flex: none; width: 36px; height: 36px; border-radius: 50%; background: rgba(255,255,255,.22); display: grid; place-items: center; font-size: 18px; }
 .lb-txt { flex: 1; }
 .lb-btn::after { content: '›'; font-size: 26px; line-height: 1; opacity: .8; }
+.lb-btn.lb-haupt { padding: 16px 16px; font-size: 1.12em; font-weight: 600; }
 .lb-liste.lb-hell .lb-btn { background: #fff; color: var(--text); box-shadow: 0 2px 8px rgba(43,27,23,.08); }
 .lb-liste.lb-hell .lb-btn:hover { background: #fff5f3; }
 .lb-liste.lb-hell .lb-ico { background: var(--soft); }
