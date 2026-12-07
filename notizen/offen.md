@@ -853,3 +853,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 07.12. ~04:16 Kommentar-Runde 214: TikTok, IG, FB, YT nichts Neues (letzte Kommentare schon beantwortet). Spotify keine Kommentare (vor 2 Std. geprüft).
 - 07.12. ~04:46 Kommentar-Runde 215: IG Türchen 7 (live 4:17) catalexresi/Katrin (Wichtel Willi + Fridolin) Herz + Antwort. TikTok, FB, YT nichts Neues.
 - 07.12. ~05:17 Kommentar-Runde 216: IG Türchen 7 catalexresi/Katrin (Fridolin nascht am Plätzchenteller) Herz + Antwort; Luciafest kerstinmeyhoefer (Lichter, Punsch, Kekse) Herz + Antwort ohne Verraten. TikTok nichts Neues, YT/FB beim letzten Blick leer.
+- 07.12. ~05:47 Kommentar-Runde 217: IG catalexresi „das mache ich sehr gerne“ → nur Herz (Gespräch rund). TikTok nichts Neues.
