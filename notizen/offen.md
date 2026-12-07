@@ -852,3 +852,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 07.12. ~02:15 Kommentar-Runde 213: TikTok (nachgeholt) jule34096 + _snoopy_s.i.g.i_ („Plus geklaut“-Faden) beantwortet, loni-Faden ohne Neues. FB Edith Zbinden Rey (Türchen 6) Like + Antwort. IG keine fetten Beiträge, YT nichts neu, Spotify 365 Wiedergaben/48 Follower, keine Kommentare.
 - 07.12. ~04:16 Kommentar-Runde 214: TikTok, IG, FB, YT nichts Neues (letzte Kommentare schon beantwortet). Spotify keine Kommentare (vor 2 Std. geprüft).
 - 07.12. ~04:46 Kommentar-Runde 215: IG Türchen 7 (live 4:17) catalexresi/Katrin (Wichtel Willi + Fridolin) Herz + Antwort. TikTok, FB, YT nichts Neues.
+- 07.12. ~05:17 Kommentar-Runde 216: IG Türchen 7 catalexresi/Katrin (Fridolin nascht am Plätzchenteller) Herz + Antwort; Luciafest kerstinmeyhoefer (Lichter, Punsch, Kekse) Herz + Antwort ohne Verraten. TikTok nichts Neues, YT/FB beim letzten Blick leer.
