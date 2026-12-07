@@ -851,3 +851,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 07.12. ~00:45 Kommentar-Runde 212: IG diana_fin_und_suvi („was mach ich nach Weihnachten?“ → Onni bleibt) Herz + Antwort, sonst nichts offen. YT nichts neu. TikTok Studio + Spotify luden nicht (Dauer-Ladekreis) → nächste Runde. Takt jetzt: nachts 0:13/2:13, ab 4 Uhr :07/:37.
 - 07.12. ~02:15 Kommentar-Runde 213: TikTok (nachgeholt) jule34096 + _snoopy_s.i.g.i_ („Plus geklaut“-Faden) beantwortet, loni-Faden ohne Neues. FB Edith Zbinden Rey (Türchen 6) Like + Antwort. IG keine fetten Beiträge, YT nichts neu, Spotify 365 Wiedergaben/48 Follower, keine Kommentare.
 - 07.12. ~04:16 Kommentar-Runde 214: TikTok, IG, FB, YT nichts Neues (letzte Kommentare schon beantwortet). Spotify keine Kommentare (vor 2 Std. geprüft).
+- 07.12. ~04:46 Kommentar-Runde 215: IG Türchen 7 (live 4:17) catalexresi/Katrin (Wichtel Willi + Fridolin) Herz + Antwort. TikTok, FB, YT nichts Neues.
