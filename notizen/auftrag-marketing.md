@@ -94,3 +94,10 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 
 ### Amazon-Produktkarten LIVE (08.12. abends, Toni „ja live“, Commit 8090252)
 - 897 Karten auf 33 Seiten, live-check 0 Fehler. Täglich 02:00 automatisch neu (Toni „2 Uhr“, PC läuft nachts): Aufgabe „WichtelLos Amazon-Preise“ → tools/amazon_nacht.py, Protokoll G:\wichtellos-amazon-nacht.log. Jeden Morgen Protokoll prüfen.
+
+### ÜBERGABE an neue Marketing-Sitzung (08.12. abends)
+- Fertig + live: Spreadshop Look A (siehe oben), Amazon-Produktkarten + nächtliche Aktualisierung 02:00 (Protokoll G:\wichtellos-amazon-nacht.log jeden Morgen prüfen).
+- Spreadshop-Bilder fielen 08.12. abends kurz aus (Bildserver Spreadshirt, nach Minuten wieder da). Falls wieder: neu laden, sonst Spreadshirt-Support.
+- NÄCHSTE AUFGABE (Toni): „die Reels ordentlicher machen“ – noch NICHT geklärt, was genau (Verkauf/Produkte im Reel, einheitlicher Look/Cover, Videoqualität, Texte/Hashtags). Zuerst Toni fragen.
+- Offen bei Toni: Standardfarbe Weiß auf allen 63 alten Designs? Ulla + Keks in den Shop? Antwort an korli mi (gehäkelte Wichtel, Text liegt bei Toni) → an wichtellos-08.
+- Arbeitsweise (Toni 08.12.): eine Aufgabe = eine frische Sitzung; erst live prüfen, dann melden.
