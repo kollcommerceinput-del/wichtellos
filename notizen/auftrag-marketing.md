@@ -103,3 +103,8 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - Arbeitsweise (Toni 08.12.): eine Aufgabe = eine frische Sitzung; erst live prüfen, dann melden.
 - NACHTRAG 08.12. spät: Spreadshop-Bildserver gab unserer Leitung 403 (Bot-Schutz nach vielen Aufrufen) → Fotos fehlten am PC; Handy zeigte sie später. Nicht unnötig oft neu laden.
 - ERSTE AUFGABE nächste Sitzung: Weiß-Filter im Shop-CSS (`@supports … li:has(... A1D)`) blendet die alten Motive fast komplett aus (deren Standardfarbe ist bunt) → bei allen 63 alten Designs Standardfarbe Weiß setzen (Vorschlag liegt bei Toni, noch kein Ja), danach Filter-Regel entfernen. Toni: alte Motive sollen sichtbar bleiben.
+- Übergabe wichtellos-08 (08.12. abends, Commit afd2c0b), für Marketing wichtig:
+  - FRIST Sa 12.12.: Heft Türchen 15–21 ist auf der Website angekündigt, aber NICHT gebaut (Bau: py marketing/onni-buch/geschichten-probe/bau.py woche 15 21, dann node render.js). Sa 19.12.: Heft 22–24. Toni muss festlegen, wer baut und wann er abnimmt. Heft 8–14 kam verspätet, Toni war sehr verärgert → überwachen!
+  - Prüfen, ob irgendwo ein kaputter Link verteilt wurde (Lenchen: „Links gehen nicht“, bekam /onni-adventskalender/).
+  - Neue Regeln: IG-DMs gehören zu jeder Kommentar-Runde; in Antworten kurzer Hinweis auf wichtellos.de; bei späten Antworten entschuldigen.
+  - wichtellos-08 meint, der Shop-Umbau warte noch: falsch, Look A ist live. Offen sind nur die Motive Ulla und Keks und die Standardfarbe Weiß.
