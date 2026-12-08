@@ -893,3 +893,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 08.12. ~00:44 **Kommentar-Runde:** IG, FB, TikTok, YouTube, Spotify: nichts Neues.
 - 08.12. ~02:46 **Kommentar-Runde:** IG Luciafest bella_b.77 (Kerze ans Fenster) Herz + Antwort (22 → 23); IG „Ab morgen jeden Morgen“ bella_b.77 (Tochter) Herz + Antwort (50 → 51); TikTok onni-angestellt loni1754 („nachtaktiv“) Herz + Antwort (sichtbar); FB, YouTube, Spotify nichts Neues.
 - 08.12. ~04:48 **Kommentar-Runde:** IG Türchen 7 roswitha.petri (❤️) Herz + Antwort (19 → 20); YouTube Türchen-8-Short (seit 0 Uhr live) @Steffi2 (Grüße aus Rostock) Herz + Antwort; FB, TikTok, Spotify nichts Neues.
+- 08.12. ~05:49 **Kommentar-Runde:** IG Türchen 8 (seit 4:00 live): heikelinew (Spiegelschrift-Wichtel „Ekieh und Enilehcsuw“), katrinapel8 (Moin Onni), sillenewyork (Morgen Onni) je Herz + Antwort (3 → 6); TikTok Türchen 8 sabine.fichnamopp („so knuffig“) Herz + Antwort (sichtbar); FB, YouTube, Spotify nichts Neues.
