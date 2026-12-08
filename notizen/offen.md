@@ -892,3 +892,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 08.12. ~00:08 **Kommentar-Runde:** IG (65 Kommentare, nichts fett), FB, TikTok (auch onni-angestellt), YouTube, Spotify: nichts Neues. Türchen 8 geprüft: IG/FB/TikTok 08.12. 4:00 mit Cover, YT-Short 08.12. geplant; **Spotify Folge 8 fehlt** (keine Folge geplant), Frage an Toni offen.
 - 08.12. ~00:44 **Kommentar-Runde:** IG, FB, TikTok, YouTube, Spotify: nichts Neues.
 - 08.12. ~02:46 **Kommentar-Runde:** IG Luciafest bella_b.77 (Kerze ans Fenster) Herz + Antwort (22 → 23); IG „Ab morgen jeden Morgen“ bella_b.77 (Tochter) Herz + Antwort (50 → 51); TikTok onni-angestellt loni1754 („nachtaktiv“) Herz + Antwort (sichtbar); FB, YouTube, Spotify nichts Neues.
+- 08.12. ~04:48 **Kommentar-Runde:** IG Türchen 7 roswitha.petri (❤️) Herz + Antwort (19 → 20); YouTube Türchen-8-Short (seit 0 Uhr live) @Steffi2 (Grüße aus Rostock) Herz + Antwort; FB, TikTok, Spotify nichts Neues.
