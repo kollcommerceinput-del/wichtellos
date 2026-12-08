@@ -57,9 +57,9 @@ def main():
     run(['git', 'fetch', '-q', 'origin'], REPO)
     run(['git', 'worktree', 'add', '-q', '--detach', str(WT), 'origin/main'], REPO)
     # 1) Preise holen: Suchbegriffe aus dem Online-Stand, Skript + Zugangsdaten aus dem Haupt-Repo
-    r = run([PY, str(REPO / 'tools' / 'amazon_daten.py'), str(WT / 'website')], REPO)
+    r = run([PY, str(REPO / 'tools' / 'amazon_daten.py'), str(WT / 'website'), str(WT / 'amazon-daten.json')], REPO)
     log(r.stdout.strip().splitlines()[-1])
-    shutil.copy2(REPO / 'amazon-daten.json', WT / 'amazon-daten.json')
+    daten = (WT / 'amazon-daten.json').read_bytes()
     # 2) bauen + prüfen
     r = run([PY, 'build.py', 'website'], WT)
     zeile = [z for z in r.stdout.splitlines() if z.startswith('Amazon-Produktkarten')]
@@ -79,7 +79,7 @@ def main():
         # jemand hat in der Zwischenzeit gepusht: neu aufsetzen und Build wiederholen
         run(['git', 'fetch', '-q', 'origin'], WT)
         run(['git', 'reset', '-q', '--hard', 'origin/main'], WT)
-        shutil.copy2(REPO / 'amazon-daten.json', WT / 'amazon-daten.json')
+        (WT / 'amazon-daten.json').write_bytes(daten)
         run([PY, 'build.py', 'website'], WT)
         pruefen(WT / 'website')
         run(['git', 'add', 'amazon-daten.json', 'website'], WT)

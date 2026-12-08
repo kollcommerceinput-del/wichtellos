@@ -58,6 +58,7 @@ def produkt(it):
 
 def main():
     web = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / 'website')
+    ziel = Path(sys.argv[2]) if len(sys.argv) > 2 else DATEI  # amazon_nacht.py schreibt in seine Arbeitskopie
     such, asins = sammeln(web)
     print(f'{len(such)} Suchbegriffe, {len(asins)} feste ASINs')
     tok, tok_zeit = ca.token(), time.time()
@@ -93,8 +94,8 @@ def main():
         time.sleep(1.1)
     if fehler > len(such) * 0.2:
         sys.exit(f'Abbruch: {fehler} Fehler bei {len(such)} Abfragen – alte Datei bleibt.')
-    DATEI.write_text(json.dumps(daten, ensure_ascii=False, indent=0), encoding='utf-8')
-    print(f'gespeichert: {DATEI.name}, {len(daten["suche"])} Suchen, {len(daten["asin"])} ASINs, {fehler} Fehler')
+    ziel.write_text(json.dumps(daten, ensure_ascii=False, indent=0), encoding='utf-8')
+    print(f'gespeichert: {ziel}, {len(daten["suche"])} Suchen, {len(daten["asin"])} ASINs, {fehler} Fehler')
 
 
 if __name__ == '__main__':
