@@ -115,3 +115,12 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - Auftrag an wichtellos-3f (neue wichtellos-Sitzung, früher wichtellos-08) geschickt. OFFEN: Rückmeldung abwarten, dann nachprüfen. Nach 02:00-Lauf prüfen, ob die festen ASINs halten.
 - Storefront-Ideenlisten: Kartendaten je Seite liegen bereit (Spiele, unter 10 €, Männer/Heimwerker, Selber machen, Wichteltür bauen, Lustige, Zubehör, sortiert nach Verkaufsrang). Liste für Toni erst NACH der Korrektur bauen, damit keine falschen Produkte in die Storefront wandern. Weiter offen: wie Toni Produkte in eine Ideenliste einfügt (Screenshot vom Hinzufügen-Fenster).
 - Toni 08.12. spät: Die Fotos der Ideenlisten kann er NICHT beeinflussen → keine Titelbild-Vorschläge mehr machen. Produktlisten mit ASIN: marketing/storefront-ideenlisten.md (je 10 pro Liste, ohne falsche Website-Karten). Kein Screenshot nötig (Toni: Produkte kommen aus der API).
+- 08.12. spät ERLEDIGT: Korrektur live (Commit 91e65a7, live geprüft). Feste ASINs in `amazon-fest.json` (Suchbegriff → ASIN, gilt nur wenn Preis ≤ data-max), gelesen von build.py und tools/amazon_daten.py. Zimtsterne bei Buchstaben auf 10 € (keine unter 5 € lieferbar). Prüfskript läuft vor jeder Freigabe (Lehre: vorher nur Bild/Preis/Link geprüft, nicht ob Produkt zum Namen passt).
+- 08.12. spät Laterne (onni-laterne.png) von Marketing freigegeben nach Nachbesserung Mützensaum, erfüllt ANFORDERUNGEN-onni-motive.md. Wartet auf Tonis Ok, dann lädt wichtellos hoch. video-bauen macht Fingerhut.
+
+### OFFEN für 09.12. (Toni: „wir schauen morgen weiter“)
+1. Morgens: Protokoll G:\wichtellos-amazon-nacht.log prüfen (erster Lauf mit amazon-fest.json) + `python -I marketing/pruef_produktkarten.py website`.
+2. TÄGLICHES MARKETING-REEL (Toni 08.12. sehr unzufrieden: Marketing ist dafür verantwortlich, stumme/werbige Clips sind langweilig). Vorschlag liegt bei Toni: A „Onni testet Wichtelgeschenke unter 10 Euro“ (nachts im Büro, Stimme, 3 Produkte mit Amazon-Markierung, Ende „59 Ideen unter 10 Euro, Link im Profil“) oder B „Was Onni heute Nacht angestellt hat“ (Streich-Geschichte mit Stimme). Toni muss A/B + Uhrzeit sagen → dann Auftrag an video-bauen-29, Text an wichtellos-3f.
+3. Tonis Ok zur Laterne.
+4. Storefront-Ideenlisten: Produkte stehen in marketing/storefront-ideenlisten.md (Toni klickt selbst ein).
+- Sitzungsnamen jetzt: wichtellos-3f, video-bauen-29.
