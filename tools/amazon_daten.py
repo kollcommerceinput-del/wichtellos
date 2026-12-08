@@ -60,6 +60,9 @@ def main():
     web = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / 'website')
     ziel = Path(sys.argv[2]) if len(sys.argv) > 2 else DATEI  # amazon_nacht.py schreibt in seine Arbeitskopie
     such, asins = sammeln(web)
+    fest = ROOT / 'amazon-fest.json'  # feste ASINs je Suchbegriff (Marketing 08.12.)
+    if fest.exists():
+        asins |= {v for k, v in json.loads(fest.read_text(encoding='utf-8')).items() if not k.startswith('_')}
     print(f'{len(such)} Suchbegriffe, {len(asins)} feste ASINs')
     tok, tok_zeit = ca.token(), time.time()
     kopf = lambda: {'Authorization': f'Bearer {tok}', 'Content-Type': 'application/json', 'x-marketplace': ca.MARKT}

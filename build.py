@@ -621,6 +621,8 @@ def amazon_karten():
         return
     stand = _berlin(zeit).strftime('%d.%m.%Y, %H:%M')
     anzahl = 0
+    fest_datei = SRC / 'amazon-fest.json'  # Suchbegriff → feste ASIN, wenn die Suche Falsches liefert (Marketing 08.12.)
+    fest_q = json.loads(fest_datei.read_text(encoding='utf-8')) if fest_datei.exists() else {}
     for f in OUT.rglob('index.html'):
         pfad = '/' + f.parent.relative_to(OUT).as_posix() + '/' if f.parent != OUT else '/'
         if pfad in KINDER_OHNE_AMAZON:
@@ -635,6 +637,11 @@ def amazon_karten():
             q = re.search(r'data-amazon="([^"]+)"(?: data-max="(\d+)")?', b)
             kand = [d['asin'][dp.group(1)]] if dp and dp.group(1) in d['asin'] else []
             if q:
+                fq = fest_q.get(unescape(q.group(1)))
+                if fq and fq in d['asin'] and not kand and not (q.group(2) and (d['asin'][fq]['betrag'] or 0) > int(q.group(2))):
+                    kand = [d['asin'][fq]]
+                else:
+                    fq = None
                 kand += d['suche'].get(f'{unescape(q.group(1))}|{q.group(2) or ""}', [])
             p = next((k for k in kand if k['asin'] not in genutzt), None)
             if not p:
@@ -646,7 +653,7 @@ def amazon_karten():
                    if q else '')
             kurz = p['titel'][:70] + ('…' if len(p['titel']) > 70 else '')
             a = f'href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank"'
-            fest = f' data-asin="{p["asin"]}"' if dp and p['asin'] == dp.group(1) else ''  # feste ASIN merken (amazon_daten.py)
+            fest = f' data-asin="{p["asin"]}"' if (dp and p['asin'] == dp.group(1)) or (q and p['asin'] == fq) else ''  # feste ASIN merken (amazon_daten.py)
             return (f'<!--r:{p["rang"]}--><div class="idea pk"{fest}>\n'
                     f'  <a class="pk-bild" {a}><img src="{esc(p["img"])}" alt="{esc(kurz)}" width="500" height="500" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>\n'
                     f'{text}\n'
@@ -1069,7 +1076,7 @@ BUCHSTABEN = {
     'W': [('Washi-Tape', 5), ('Wollsocken', 10), ('Wintertee', 10), ('Würfelspiel', 10), ('Wärmflasche mit Bezug', 15)],
     'X': [('X-Mas-Socken', 10), ('XXL-Socken', 10), ('XXL-Schokolade', 10), ('XXL-Tasse', 15), ('Xylophon für Kinder', 15)],
     'Y': [('Yoga-Tee', 5), ('Yo-Yo', 5), ('Yoga-Block', 10), ('Yogamatte', 20), ('Yeti-Mütze', 15)],
-    'Z': [('Zuckerstangen', 5), ('Zimtsterne', 5), ('Zauberwürfel', 10), ('Zettelbox', 10), ('Zirbenkissen', 20)],
+    'Z': [('Zuckerstangen', 5), ('Zimtsterne', 10), ('Zauberwürfel', 10), ('Zettelbox', 10), ('Zirbenkissen', 20)],
 }
 BUCHSTABEN_FAQ = [
     ('Was ist Buchstaben-Wichteln?', 'Eine Wichtel-Variante mit Zusatzregel: Das Geschenk muss mit einem bestimmten Buchstaben anfangen – meist mit dem Anfangsbuchstaben des Vornamens der beschenkten Person, oder jeder bekommt einen Buchstaben ausgelost. Wer Anna zieht, sucht also etwas mit A.'),

@@ -1,0 +1,15 @@
+{
+  "_info": "Feste Amazon-Produkte je Suchbegriff (data-amazon), weil die Suche ein falsches Produkt liefert. Marketing 08.12.2026, siehe marketing/AMAZON-KARTEN-KORREKTUR.md. Wird von tools/amazon_daten.py mit abgefragt und hat in build.py Vorrang vor der Suche.",
+  "Malbuch für Erwachsene": "3985852715",
+  "Kochbuch Geschenk": "3758900174",
+  "Just One Spiel": "B0F4F5Q3CB",
+  "Die Insel der Mookies": "B0GD1GZKHD",
+  "Noch mal Schmidt Spiel": "B0BSFRWZV8",
+  "Yeti-Mütze": "B0FXWSGBJ7",
+  "Zimtsterne": "B0099KL8GW",
+  "XXL-Socken": "B081V3SNCB",
+  "Wichtel Würfelspiel": "B0FXGBJ1SL",
+  "Origami Papier Set Anleitung": "B0F7LRF26Q",
+  "Wichtel Plüsch Kuscheltier": "B0DHD9CHJB",
+  "Wichteltür Holz zum Bemalen": "B0GWZK4MF6"
+}
