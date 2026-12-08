@@ -1,0 +1,65 @@
+{
+  "tag": "Onnis Adventskalender",
+  "titel": "Ab 1. Dezember",
+  "titelSprache": "Onnis Adventskalender.",
+  "titelStimmung": "freundlich, einladend, geheimnisvoll",
+  "endeTitel": "Ab 1. Dezember 🎄",
+  "endeText": "Jeden Tag ein neues Türchen – mit Onnis Geschichte.",
+  "absaetze": [
+    {
+      "bild": "b01-wald.jpg",
+      "untertitel": [
+        "Tief im Norden, im Wichtelwald, wohnt Onni."
+      ],
+      "stimmung": "ruhig, geheimnisvoll"
+    },
+    {
+      "bild": "b07-flug.jpg",
+      "untertitel": [
+        "Bald macht er sich auf eine große Reise …"
+      ],
+      "stimmung": "schwungvoll, abenteuerlich"
+    },
+    {
+      "bild": "b09-tuer.jpg",
+      "untertitel": [
+        "… direkt zu euch nach Hause!"
+      ],
+      "stimmung": "freudig, staunend"
+    },
+    {
+      "bild": "b11-gutenacht.jpg",
+      "untertitel": [
+        "Ab dem 1. Dezember: jeden Tag ein neues Türchen."
+      ],
+      "sprache": "Ab dem ersten Dezember: jeden Tag ein neues Türchen.",
+      "stimmung": "warm, einladend"
+    }
+  ],
+  "ton": [
+    {
+      "datei": "wind",
+      "von": "start",
+      "bis": 1,
+      "aus": 20,
+      "db": 0,
+      "fade": 1.0
+    },
+    {
+      "datei": "fluegel",
+      "von": 1,
+      "bis": 1,
+      "aus": 0.9,
+      "db": 3,
+      "fade": 0.6
+    },
+    {
+      "datei": "kamin",
+      "von": 2,
+      "bis": "ende",
+      "aus": 10,
+      "db": 6,
+      "fade": 1.0
+    }
+  ]
+}

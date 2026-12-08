@@ -1,0 +1,200 @@
+{
+  "tag": "Onnis Adventskalender · 4. Dezember",
+  "titel": "Onnis Waschtag",
+  "titelSprache": "Onnis Adventskalender. Viertes Türchen: Onnis Waschtag.",
+  "titelStimmung": "freundlich, einladend",
+  "absaetze": [
+    {
+      "bild": "b01-kruemel.jpg",
+      "untertitel": [
+        "In der vierten Nacht wachte Onni auf.",
+        "Es piekte und pikste überall. Sein ganzes Bett war voller Kekskrümel!",
+        "Er kroch unter seinem weißen Tuch hervor und schüttelte es kräftig aus.",
+        "Puff! Kekskrümel und eine graue Staubwolke flogen ihm direkt in die Nase.",
+        "„Hatschi!“"
+      ],
+      "stimmung": "verschlafen, bei 'piekte und pikste' kribbelig, 'voller Kekskrümel!' überrascht, 'Puff!' kräftig, 'Hatschi!' laut niesen"
+    },
+    {
+      "bild": "b02-schnuppern.jpg",
+      "untertitel": [
+        "Onni schnupperte. Sein Tuch roch nach Wald,",
+        "nach Schnee und nach der langen Reise. Seine Socken auch.",
+        "„Heute ist Waschtag!“, beschloss er."
+      ],
+      "stimmung": "langsam schnuppernd und nachdenklich, 'Heute ist Waschtag!' fröhlich und entschlossen"
+    },
+    {
+      "bild": "b03-sockenkorb.jpg",
+      "untertitel": [
+        "Seine Wäsche packte er in ein Bündel auf dem Rücken.",
+        "Auf dem Weg in die Küche kam er an einem großen Korb vorbei.",
+        "Er war bis oben voll mit Socken.",
+        "„Ist das alles sauber? Oder muss das auch gewaschen werden?“, wunderte sich Onni.",
+        "„Puh, ist das viel! Zum Glück habe ich nicht so viel zu waschen.“"
+      ],
+      "stimmung": "neugierig, dann staunend, 'Puh, ist das viel!' erleichtert lachend"
+    },
+    {
+      "bild": "b03-wasserhahn.jpg",
+      "untertitel": [
+        "In der Küche tropfte der Wasserhahn. Plitsch. Platsch.",
+        "Onni stellte eine Teetasse darunter und wartete, bis sie voll war.",
+        "Für ihn war sie so groß wie ein Badesee."
+      ],
+      "stimmung": "ruhig und geduldig, 'Plitsch. Platsch.' langsam im Takt der Tropfen, 'Badesee' staunend"
+    },
+    {
+      "bild": "b04-schaum.jpg",
+      "untertitel": [
+        "Dazu holte er sich einen Krümel Seife.",
+        "Dann rubbelte und schrubbte er, bis es überall schäumte.",
+        "Eine Seifenblase schwebte hoch und landete genau auf seiner Nase.",
+        "Plopp! Onni kicherte."
+      ],
+      "stimmung": "flott und vergnügt beim Rubbeln, 'Plopp!' kurz und hell, danach kichernd"
+    },
+    {
+      "bild": "b05-leine.jpg",
+      "untertitel": [
+        "Vor seiner Tür spannte er einen Faden",
+        "und hängte alles mit winzigen Klammern auf.",
+        "Tropf, tropf, tropf."
+      ],
+      "stimmung": "zufrieden, 'Tropf, tropf, tropf' langsam und immer leiser"
+    },
+    {
+      "bild": "b07-putzen.jpg",
+      "untertitel": [
+        "Dann machte er sein Zimmer sauber.",
+        "Er stellte sich auf sein Bett und fegte mit einer alten Zahnbürste die Kekskrümel hinunter.",
+        "Schrubb, schrubb.",
+        "„So, jetzt ist alles blitzblank!“"
+      ],
+      "stimmung": "fleißig und munter, 'Schrubb, schrubb' rhythmisch, 'blitzblank!' stolz"
+    },
+    {
+      "bild": "b06-ringelsocke.jpg",
+      "untertitel": [
+        "Da wurde ihm kühl. „Und womit decke ich mich jetzt zu?“",
+        "Da fiel ihm der große Sockenkorb wieder ein.",
+        "Er holte sich eine weiche Ringelsocke und schlüpfte hinein.",
+        "Wie warm sie war! Ein richtiger Schlafsack."
+      ],
+      "stimmung": "erst fröstelnd und ratlos, dann erleichtert, 'Wie warm sie war!' gemütlich seufzend"
+    },
+    {
+      "bild": "b07-schreiben.jpg",
+      "untertitel": [
+        "Dann schrieb er noch schnell einen Brief:",
+        "„Heute war Waschtag!",
+        "Bitte nicht anfassen, meine Wäsche ist noch nass.“"
+      ],
+      "stimmung": "eilig, dann den Brieftext warm und ein bisschen wichtig vorlesen"
+    },
+    {
+      "bild": "b08-gutenacht.jpg",
+      "untertitel": [
+        "„Gute Nacht“, flüsterte er. „Bis morgen.“"
+      ],
+      "stimmung": "ganz leise, langsam, flüsternd"
+    }
+  ],
+  "ton": [
+    {
+      "datei": "wuehlen",
+      "von": 0,
+      "plus": 11.0,
+      "dauer": 3.0,
+      "db": -12,
+      "fade": 0.6
+    },
+    {
+      "datei": "niesen",
+      "von": 0,
+      "plus": 20.0,
+      "dauer": 0.94,
+      "db": -4
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 0.3,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "laufen-holz",
+      "von": 2,
+      "plus": 0,
+      "dauer": 1.2,
+      "db": 2
+    },
+    {
+      "datei": "tropfen-hahn",
+      "von": 3,
+      "plus": 2.8,
+      "dauer": 9.0,
+      "db": -8,
+      "fade": 1.0
+    },
+    {
+      "datei": "blubbern1",
+      "von": 4,
+      "plus": 3.3,
+      "dauer": 3.6,
+      "db": -8,
+      "fade": 0.5
+    },
+    {
+      "datei": "blubbern2",
+      "von": 4,
+      "plus": 5.4,
+      "dauer": 1.6,
+      "db": -8
+    },
+    {
+      "datei": "plopp",
+      "von": 4,
+      "plus": 13.1,
+      "dauer": 1.0,
+      "db": -4
+    },
+    {
+      "datei": "kichern",
+      "von": 4,
+      "plus": 14.6,
+      "dauer": 2.5,
+      "db": -8
+    },
+    {
+      "datei": "tropfen-leine",
+      "von": 5,
+      "plus": 6.0,
+      "dauer": 6.38,
+      "db": -6,
+      "fade": 1.5
+    },
+    {
+      "datei": "brrr",
+      "von": 7,
+      "plus": 0,
+      "dauer": 1.4,
+      "db": -8
+    },
+    {
+      "datei": "bleistift",
+      "von": 8,
+      "plus": 2.2,
+      "dauer": 3.5,
+      "db": -8
+    },
+    {
+      "datei": "spannung",
+      "von": 9,
+      "bis": "ende",
+      "db": -10,
+      "fade": 4.0
+    }
+  ]
+}

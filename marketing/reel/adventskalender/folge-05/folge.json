@@ -1,0 +1,154 @@
+{
+  "tag": "Onnis Adventskalender · 5. Dezember",
+  "titel": "Onni im Sockenkorb",
+  "titelSprache": "Onnis Adventskalender. Fünftes Türchen: Onni im Sockenkorb.",
+  "titelStimmung": "freundlich, einladend",
+  "absaetze": [
+    {
+      "bild": "b01-ringelsocke.jpg",
+      "untertitel": [
+        "In der fünften Nacht wachte Onni kuschelig warm in seiner Ringelsocke auf.",
+        "„Gestern habe ich einen Korb voller Socken gesehen“, murmelte er.",
+        "„Den schaue ich mir heute genauer an!“"
+      ],
+      "stimmung": "verschlafen und gemütlich, dann neugierig und unternehmungslustig"
+    },
+    {
+      "bild": "b02-flur.jpg",
+      "untertitel": [
+        "Er schnupperte. Da! Ein Duft nach frischer Wäsche.",
+        "Er kam aus dem Schlafzimmer."
+      ],
+      "stimmung": "schnuppernd, 'Da!' überrascht, dann neugierig"
+    },
+    {
+      "bild": "b03-klettern.jpg",
+      "untertitel": [
+        "Vor der Kommode stand der große Weidenkorb.",
+        "Die geflochtenen Stäbe waren wie eine Leiter.",
+        "Onni kletterte hinauf, Stück für Stück."
+      ],
+      "stimmung": "staunend, dann angestrengt und tapfer kletternd"
+    },
+    {
+      "bild": "b04-korb.jpg",
+      "untertitel": [
+        "Der Korb war voller Socken!",
+        "Rote, blaue, gestreifte und welche mit Sternchen.",
+        "„Socken sind ja wie riesige Schlafsäcke!“, staunte Onni."
+      ],
+      "stimmung": "begeistert aufzählend, staunend"
+    },
+    {
+      "bild": "b05-chaos.jpg",
+      "untertitel": [
+        "Er probierte eine aus. Zu kratzig. Weg damit!",
+        "Die nächste. Zu groß. Weg! Die dritte. Zu rutschig. Weg!",
+        "Hui, flogen die Socken!"
+      ],
+      "stimmung": "flott und lustig, jedes 'Weg!' schwungvoll, 'Hui' vergnügt"
+    },
+    {
+      "bild": "b06-socke.jpg",
+      "untertitel": [
+        "Oben auf dem Sockenberg lag eine rote Ringelsocke. Genau so eine wie seine!",
+        "Onni kuschelte sich hinein.",
+        "„Du gehörst ja zu meiner Socke“, flüsterte er. „Ihr seid ein Paar.",
+        "Bevor ich nach Hause fliege, bringe ich sie dir zurück. Versprochen!“"
+      ],
+      "stimmung": "überrascht und froh, dann leise und zärtlich, 'Versprochen!' warm und fest"
+    },
+    {
+      "bild": "b07-schreiben.jpg",
+      "untertitel": [
+        "Dann kletterte er hinunter. Oje! Überall lagen Socken.",
+        "Welche gehörte bloß zu welcher?",
+        "Schnell lief er zurück zu seiner Tür und schrieb einen Brief:",
+        "„Ich habe mit euren Socken gespielt. Hilfst du mir, die Paare wiederzufinden?“"
+      ],
+      "stimmung": "'Oje!' erschrocken-lustig, ratlos, dann eilig, Brief freundlich bittend"
+    },
+    {
+      "bild": "b08-korb-socken.jpg",
+      "untertitel": [
+        "Im Schlafzimmer lagen die Socken noch kreuz und quer."
+      ],
+      "stimmung": "ruhig erzählend, ein bisschen schmunzelnd"
+    },
+    {
+      "bild": "b09-brief-tuer.jpg",
+      "untertitel": [
+        "Onni aber kuschelte sich tief in seine Ringelsocke, bis die Füße warm waren.",
+        "„Gute Nacht“, flüsterte er. „Bis morgen.“"
+      ],
+      "stimmung": "gemütlich, dann ganz leise, langsam, flüsternd"
+    }
+  ],
+  "ton": [
+    {
+      "datei": "aufwachen-gaehnen",
+      "von": 0,
+      "plus": 0.2,
+      "dauer": 2.0,
+      "db": -6
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 0.2,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 1.2,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "anstrengung",
+      "von": 2,
+      "plus": 6.0,
+      "dauer": 0.7,
+      "db": 4
+    },
+    {
+      "datei": "jubel",
+      "von": 3,
+      "plus": 8.6,
+      "dauer": 2.0,
+      "aus": 0.45,
+      "db": -10
+    },
+    {
+      "datei": "wuehlen",
+      "von": 4,
+      "plus": 0,
+      "dauer": 8.0,
+      "db": -10,
+      "fade": 0.8
+    },
+    {
+      "datei": "idee",
+      "von": 6,
+      "plus": 2.6,
+      "dauer": 1.9,
+      "db": -6
+    },
+    {
+      "datei": "laufen-holz",
+      "von": 6,
+      "plus": 7.6,
+      "dauer": 2.6,
+      "db": -4
+    },
+    {
+      "datei": "spannung",
+      "von": 8,
+      "bis": "ende",
+      "db": -10,
+      "fade": 4.0
+    }
+  ]
+}

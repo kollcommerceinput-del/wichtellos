@@ -1,0 +1,29 @@
+{
+ "out": "probe-ulla.mp3",
+ "rollen": {
+  "E": {"stimme": "puck", "stil": "Erzähler eines Kinderhörbuchs für Kinder ab 4: natürlich, warm und lebendig, normales Erzähltempo wie ein gutes Hörbuch. Nicht verniedlichend, keine Babysprache, nicht übertrieben. Auf Deutsch."},
+  "O": {"stimme": "Achird", "stil": "Onni, ein kleiner, neugieriger Wichtel. Freundlich und natürlich gesprochen wie ein junger Erwachsener, nicht kindlich, keine Babysprache, nicht übertrieben. Auf Deutsch."},
+  "U": {"stimme": "Sulafat", "stil": "Ulla, eine alte, weise Schneeeule. Ruhige, warme, etwas tiefere Frauenstimme, gelassen und freundlich. Auf Deutsch."}
+ },
+ "teile": [
+  ["E", "Da raschelte es über ihm im Baum. Ein bisschen Schnee rieselte herunter, genau auf Onnis Mütze.", 1.4],
+  ["E", "Oben auf dem Ast saß Ulla, die alte Schneeeule. Ihre Federn waren so weiß wie der Schnee."],
+  ["U", "Na, Onni? Wohin zeigt denn deine Nase?"],
+  ["O", "Dorthin. Wo es nach Zuhause riecht."],
+  ["U", "Heute Nacht fliege ich genau dorthin. In die Stadt."],
+  ["E", "Onni machte vor Freude einen kleinen Hüpfer. Schnell lief er zurück ins Haus und packte ein: ein weißes Tuch als Decke. Einen Fingerhut als Becher. Und ein winziges Notizbuch. Alles zusammen knotete er zu einem kleinen Bündel. Mehr braucht ein Wichtel nicht.", 0.6],
+  ["U", "Komm, steig auf!"],
+  ["E", "Onni kletterte auf Ullas Rücken. Der war weich wie ein Federkissen. Er hielt sich gut an ihren Federn fest."],
+  ["U", "Bereit?"],
+  ["O", "Bereit!", 0.5],
+  ["E", "Ulla breitete ihre großen Flügel aus, und los ging es: hoch über den dunklen Wald. Der Wind sauste um Onnis Nase.", 3.0]
+ ],
+ "geraeusche": [
+  [0, 0.0, "rascheln-kurz", 1.8, -20],
+  [0, 3.6, "plopp", 0.6, -24],
+  [1, 0.0, "eule", 2.0, -24],
+  [5, 3.0, "schnee-schritte", 2.5, -28],
+  [10, 1.2, "fluegel", 3.0, -20],
+  [10, 3.0, "wind", 6.0, -24]
+ ]
+}

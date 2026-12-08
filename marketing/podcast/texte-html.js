@@ -1,0 +1,8 @@
+const fs=require("fs");const esc=s=>s.replace(/&/g,"&amp;").replace(/</g,"&lt;");
+let h=`<!doctype html><html lang="de"><head><meta charset="utf-8"><title>Podcast Texte 19-24</title><style>body{font-family:Segoe UI,sans-serif;max-width:820px;margin:20px auto;padding:0 16px;background:#fffaf2;color:#222;line-height:1.55}h1{color:#8a1c1c}h2{margin-top:40px;border-top:3px solid #c9a227;padding-top:14px;color:#8a1c1c}.E{margin:8px 0}.O{margin:8px 0 8px 28px;color:#7a3e00;font-weight:600}.G{margin:4px 0 4px 28px;color:#888;font-size:.9em;font-style:italic}.ab{background:#f3eadb;padding:10px 14px;border-radius:8px;font-size:.92em}nav a{margin-right:12px}</style></head><body><h1>Podcast Langfassungen Türchen 19 bis 24</h1><p>Zusammengeführt aus beiden Fassungen, 08.12. E = Erzähler, <b style="color:#7a3e00">Onni</b>, grau = Geräusch.</p><nav>`;
+const N=[19,20,21,22,23,24];N.forEach(n=>h+=`<a href="#f${n}">Türchen ${n}</a>`);h+="</nav>";
+for(const n of N){const t=fs.readFileSync(`folge-${n}/sprecherfassung.md`,"utf8");const q=(t.match(/Quelle: .*„(.*)“/)||[])[1]||"";
+ h+=`<h2 id="f${n}">Türchen ${n}: ${esc(q)}</h2>`;const [g,ab]=t.split("## Abweichungen");
+ for(const z of g.split("## Geschichte")[1].split("\n").filter(x=>x.trim())){ if(z.startsWith("["))h+=`<div class="G">${esc(z)}</div>`;else if(/^O/.test(z))h+=`<div class="O">${esc(z.replace(/^O( \(\w+\))?: /,(m,a)=>"Onni"+(a||"")+": "))}</div>`;else h+=`<div class="E">${esc(z.replace(/^E( \(\w+\))?: /,""))}</div>`;}
+ h+=`<div class="ab"><b>Abweichungen von der Vorlage</b><br>${esc(ab.replace(/^.*\n/,"")).replace(/\n- /g,"<br>• ").replace(/^- /,"• ")}</div>`;}
+fs.writeFileSync("texte-19-24.html",h+"</body></html>");console.log("ok");

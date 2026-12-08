@@ -1,0 +1,230 @@
+{
+  "tag": "Onnis Adventskalender · 2. Dezember",
+  "titel": "Onni und das Kuscheltier",
+  "titelSprache": "Onnis Adventskalender. Zweites Türchen: Onni und das Kuscheltier.",
+  "absaetze": [
+    {
+      "bild": "b01-bett.jpg",
+      "untertitel": [
+        "In der zweiten Nacht wachte Onni auf.",
+        "Im Haus war es still. Nur eine Uhr tickte."
+      ],
+      "stimmung": "leise, verschlafen"
+    },
+    {
+      "bild": "b02-rausschauen.jpg",
+      "untertitel": [
+        "Onni schob seine rote Tür auf und schnupperte.",
+        "Hier roch es nach Tannennadeln. Dort nach Wollsocken.",
+        "Und da … roch es nach Lebkuchen und Schokolade!"
+      ],
+      "stimmung": "wacher, neugierig, begeistert bei 'Lebkuchen und Schokolade!'"
+    },
+    {
+      "bild": "b03-baum.jpg",
+      "untertitel": [
+        "Er tapste der Nase nach.",
+        "Sehen konnte er nicht viel,",
+        "die Mütze war schon wieder über die Augen gerutscht.",
+        "Aber seine Nase führte ihn bis unter den Tannenbaum.",
+        "Dort stand ein Teller voller Süßigkeiten."
+      ],
+      "stimmung": "vorsichtig tastend, am Ende staunend"
+    },
+    {
+      "bild": "b04-teddy.jpg",
+      "untertitel": [
+        "Doch bevor er ein Krümelchen probieren konnte,",
+        "stieß er gegen etwas Flauschiges.",
+        "Es war groß wie ein Berg und warm wie ein Ofen.",
+        "„Hallo?“, flüsterte Onni. Keine Antwort.",
+        "Onni schnupperte am weichen Fell.",
+        "Es roch nach Kinderzimmer, nach Kakao",
+        "und nach Gute-Nacht-Geschichten. Ein Kuscheltier!",
+        "„Dich hat bestimmt jemand ganz doll lieb“, sagte Onni leise.",
+        "„Wie heißt du denn?“",
+        "Aber das Kuscheltier schwieg.",
+        "Kuscheltiere schlafen nachts nämlich auch."
+      ],
+      "stimmung": "überrascht beim Stoßen, 'Hallo?' geflüstert, zärtlich bei 'Dich hat bestimmt jemand ganz doll lieb', schmunzelnd am Ende"
+    },
+    {
+      "bild": "b05-anlehnen.jpg",
+      "untertitel": [
+        "Onni setzte sich zu ihm und lehnte sich an sein weiches Fell.",
+        "Fast wäre er dort eingeschlafen."
+      ],
+      "stimmung": "müde, sanft"
+    },
+    {
+      "bild": "b06-brief.jpg",
+      "untertitel": [
+        "Dann hatte er eine Idee.",
+        "Er lief zurück zu seiner Tür und schrieb einen Brief:",
+        "„Wie heißt dein liebstes Kuscheltier?",
+        "Wenn du magst, mal mir ein Bild von ihm.“"
+      ],
+      "stimmung": "wach bei 'eine Idee', dann warm"
+    },
+    {
+      "bild": "b07-gutenacht.jpg",
+      "untertitel": [
+        "Er legte den Brief vor die Tür"
+      ],
+      "stimmung": "leise, langsam, flüsternd"
+    },
+    {
+      "bild": "b08-schlafen.jpg",
+      "untertitel": [
+        "und kuschelte sich unter sein weißes Tuch.",
+        "„Gute Nacht“, flüsterte er. „Bis morgen.“"
+      ],
+      "stimmung": "leise, langsam, flüsternd"
+    }
+  ],
+  "titelStimmung": "freundlich, einladend",
+  "ton": [
+    {
+      "datei": "uhr",
+      "von": 0,
+      "bis": 1,
+      "db": -10,
+      "fade": 1.0
+    },
+    {
+      "datei": "tuer-knarren",
+      "von": 1,
+      "plus": 0,
+      "dauer": 2.5,
+      "db": 4
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 2.6,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 3.6,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "tapsen",
+      "von": 2,
+      "plus": 0.2,
+      "dauer": 4.5,
+      "db": 4
+    },
+    {
+      "datei": "schnuppern",
+      "von": 2,
+      "plus": 5.5,
+      "dauer": 0.9,
+      "db": -1
+    },
+    {
+      "datei": "schnuppern",
+      "von": 2,
+      "plus": 9.0,
+      "dauer": 0.9,
+      "db": -1
+    },
+    {
+      "datei": "schnuppern",
+      "von": 2,
+      "plus": 12.5,
+      "dauer": 0.9,
+      "db": -1
+    },
+    {
+      "datei": "spannung",
+      "von": 3,
+      "bis": 3,
+      "db": -12,
+      "fade": 2.0
+    },
+    {
+      "datei": "schnuppern",
+      "von": 3,
+      "plus": 11.6,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "schnuppern",
+      "von": 3,
+      "plus": 12.6,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "plumps",
+      "von": 4,
+      "plus": 0.2,
+      "dauer": 0.5,
+      "db": 2
+    },
+    {
+      "datei": "gaehnen",
+      "von": 4,
+      "plus": 5.2,
+      "dauer": 2.8,
+      "aus": 1.4,
+      "db": -10
+    },
+    {
+      "datei": "idee",
+      "von": 5,
+      "plus": 1.0,
+      "dauer": 1.9,
+      "db": 0
+    },
+    {
+      "datei": "tapsen",
+      "von": 5,
+      "plus": 2.6,
+      "dauer": 2.2,
+      "db": 4
+    },
+    {
+      "datei": "bleistift",
+      "von": 5,
+      "plus": 5.2,
+      "dauer": 3.3,
+      "db": -12
+    },
+    {
+      "datei": "papier",
+      "von": 5,
+      "plus": 6.0,
+      "dauer": 2.5,
+      "db": 4
+    },
+    {
+      "datei": "papier",
+      "von": 6,
+      "plus": 0,
+      "dauer": 1.6,
+      "db": 4
+    },
+    {
+      "datei": "tuer-knarren",
+      "von": 6,
+      "plus": 1.5,
+      "dauer": 2.4,
+      "db": 3
+    },
+    {
+      "datei": "schnarchen",
+      "von": 7,
+      "bis": "ende",
+      "aus": 1,
+      "db": -4,
+      "fade": 1.0
+    }
+  ]
+}

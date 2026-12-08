@@ -1,0 +1,30 @@
+{
+ "video": "bild.mp4",
+ "out": "teaser-ab-dezember-schnell.mp4",
+ "tempo": 1.15,
+ "stil": "Ruhige, warme Erwachsenenstimme, freundlich und ein bisschen geheimnisvoll, wie ein Erzähler für Familien, auf Deutsch.",
+ "saetze": [
+  [
+   0.2,
+   "Ab dem ersten Dezember zieht ein Wichtel bei euch ein!"
+  ],
+  [
+   5.0,
+   "Jeden Tag eine neue Geschichte."
+  ],
+  [
+   9.7,
+   "Liken, folgen, auf wichtellos.de vorbeischauen – und schreibt uns gern was!",
+   1.3
+  ]
+ ],
+ "geraeusche": [
+  [
+   "gloeckchen",
+   9.6,
+   1.6,
+   -20
+  ]
+ ],
+ "stimme": "charon"
+}

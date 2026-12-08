@@ -1,0 +1,16 @@
+{
+  "name": "schnee-nachgebaut",
+  "format": "9:16",
+  "hinweis": "Bilder: KI-generiert",
+  "stil": { "akzent": "#f2b705", "etikett": "#c62828", "karteAkzent": "#c62828" },
+  "szenen": [
+    { "medien": "F:/Download/Plüschfigur_läuft_durch_Schnee_90d2cc84_1080p.mp4", "tempo": 1.25, "textArt": "gross",
+      "clipTexte": [ { "von": 0, "bis": 3.2, "text": "Wer schleicht da | nachts zu | eurem Haus? 👀", "art": "gross" },
+                     { "von": 3.2, "bis": 99, "text": "… und dann | ist er drin 😳", "art": "normal" } ] },
+    { "medien": ["../adventskalender/folge-04/b03-wasserhahn.jpg", "../adventskalender/folge-06/b12-stiefel.jpg", "../adventskalender/folge-02/b04-teddy.jpg"],
+      "textArt": "etikett", "text": ["Küche ✔", "Schuhe ✔", "Teddy ✔"], "dauer": 3.9 },
+    { "medien": "../adventskalender/folge-07/b12-brief-tuer.jpg", "textArt": "gross", "text": "Am Morgen lag | DAS vor der Tür ✉️", "dauer": 2.4 },
+    { "medien": "../adventskalender/folge-07/b12-brief-tuer.jpg", "dauer": 3, "zoom": "aus",
+      "karte": { "titel": "Was steht drin?", "text": "Ab 1. Dezember jeden Tag | eine neue Wichtel-Geschichte", "knopf": "+ Folgen", "unten": "@wichtellos" } }
+  ]
+}

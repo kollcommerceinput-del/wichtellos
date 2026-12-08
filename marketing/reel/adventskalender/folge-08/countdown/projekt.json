@@ -1,0 +1,24 @@
+{
+  "name": "countdown-22-spiegel",
+  "format": "9:16",
+  "hinweis": "Bilder: KI-generiert",
+  "schlussHalten": 1.0,
+  "szenen": [
+    { "medien": "../clips/clip1-spiegel-laufen.mp4", "von": 0.3, "tempo": 1.25, "ton": false,
+      "clipTexte": [ { "von": 0, "bis": 2.3, "text": "Noch 22× schlafen …", "art": "gross" },
+                     { "von": 2.3, "bis": 99, "text": "… dann treffen wir | DIESEN Wichtel 👀", "art": "normal" } ],
+      "geraeusche": [ { "datei": "G:/wichtellos/marketing/reel/sounds-pixabay/laufen-holz.mp3", "ab": 0, "dauer": 2.3, "lautstaerke": -16 },
+                      { "datei": "G:/wichtellos/marketing/reel/sounds-pixabay/spannung.mp3", "ab": 2.4, "dauer": 2.2, "lautstaerke": -13 },
+                      { "datei": "G:/wichtellos/marketing/reel/sounds-pixabay/rascheln-diele.mp3", "ab": 4.6, "dauer": 1.0, "lautstaerke": -22 } ] },
+    { "medien": "../clips/clip2-winken-huepfen.mp4", "tempo": 1.25, "ton": false,
+      "clipTexte": [ { "von": 0, "bis": 3.4, "text": "Er macht | alles nach! 😳", "art": "normal" },
+                     { "von": 3.4, "bis": 99, "text": "Wer ist das? | Folge 8 verrät es 🤫", "art": "normal" } ],
+      "geraeusche": [ { "datei": "G:/wichtellos/marketing/reel/sounds-pixabay/glitzer.mp3", "ab": 0.3, "dauer": 1.3, "lautstaerke": -17 },
+                      { "datei": "G:/wichtellos/marketing/reel/sounds-pixabay/plumps.mp3", "ab": 2.5, "dauer": 0.5, "lautstaerke": -15 },
+                      { "datei": "G:/wichtellos/marketing/reel/sounds-pixabay/plumps.mp3", "ab": 3.4, "dauer": 0.5, "lautstaerke": -15 },
+                      { "datei": "G:/wichtellos/marketing/reel/sounds-pixabay/kichern.mp3", "ab": 4.6, "dauer": 1.3, "lautstaerke": -16 } ] },
+    { "medien": "schluss.jpg", "dauer": 2.6, "zoom": "aus",
+      "karte": { "titel": "Jetzt folgen!", "text": "Onnis Adventskalender | ab 1. Dezember", "knopf": "+ Folgen", "unten": "@wichtellos" },
+      "geraeusche": [ { "datei": "G:/wichtellos/marketing/reel/sounds-pixabay/gloeckchen.mp3", "ab": 0.1, "dauer": 1.4, "lautstaerke": -15 } ] }
+  ]
+}

@@ -1,0 +1,234 @@
+{
+  "tag": "Onnis Adventskalender · 6. Dezember",
+  "titel": "Onni und der Nikolaus",
+  "titelSprache": "Onnis Adventskalender. Sechstes Türchen: Onni und der Nikolaus.",
+  "titelStimmung": "freundlich, einladend",
+  "absaetze": [
+    {
+      "bild": "b01-aufwachen.jpg",
+      "untertitel": [
+        "In der Nikolausnacht wachte Onni plötzlich auf."
+      ],
+      "stimmung": "überrascht, leise, gespannt"
+    },
+    {
+      "bild": "b02-lauschen.jpg",
+      "untertitel": [
+        "Bimmel, bimmel. Ganz leise."
+      ],
+      "stimmung": "geheimnisvoll flüsternd, 'Bimmel, bimmel' hell und zart"
+    },
+    {
+      "bild": "b03-schneespuren.jpg",
+      "untertitel": [
+        "Dann: Stapf, stapf. Raschel, raschel."
+      ],
+      "stimmung": "geheimnisvoll, 'Stapf, stapf' schwer und langsam, 'Raschel, raschel' leise"
+    },
+    {
+      "bild": "b04-schnuppern.jpg",
+      "untertitel": [
+        "Onni schnupperte. Mandarinen! Nüsse! Und kalter Schnee.",
+        "„Das riecht nach … Nikolaus!“, flüsterte er."
+      ],
+      "stimmung": "schnuppernd, aufzählend und begeistert, 'Nikolaus!' aufgeregt flüsternd"
+    },
+    {
+      "bild": "b06-schleichen.jpg",
+      "untertitel": [
+        "Schnell krabbelte er aus seinem Socken-Schlafsack",
+        "und schlich zu seiner kleinen Tür."
+      ],
+      "stimmung": "eilig, dann leise und vorsichtig schleichend"
+    },
+    {
+      "bild": "b07-tuer-spalt.jpg",
+      "untertitel": [
+        "Ganz vorsichtig machte er sie einen Spalt auf.",
+        "Ist das der Nikolaus?"
+      ],
+      "stimmung": "ganz vorsichtig, gespannt, Frage hoffnungsvoll flüsternd"
+    },
+    {
+      "bild": "b08-muetze.jpg",
+      "untertitel": [
+        "Doch ausgerechnet jetzt rutschte ihm die Mütze mal wieder über die Augen!",
+        "„Nicht jetzt!“ Er zog und zupfte."
+      ],
+      "stimmung": "lustig-ärgerlich, 'Nicht jetzt!' empört, zappelig"
+    },
+    {
+      "bild": "b09-flur-glitzer.jpg",
+      "untertitel": [
+        "Endlich konnte er wieder etwas sehen. Doch es war zu spät.",
+        "Der Nikolaus war weg. So leise, wie er gekommen war.",
+        "Nur ein bisschen Glitzerstaub schwebte noch durch die Luft."
+      ],
+      "stimmung": "erst enttäuscht, dann staunend und zauberhaft leise"
+    },
+    {
+      "bild": "b12-stiefel.jpg",
+      "untertitel": [
+        "Onni flitzte bis zur Haustür.",
+        "Die Stiefel der Kinder waren voll!"
+      ],
+      "stimmung": "flott, dann begeistert staunend"
+    },
+    {
+      "bild": "b13-kruemel.jpg",
+      "untertitel": [
+        "Und unten auf dem Boden lag ein kleiner Krümel Lebkuchen.",
+        "„Der ist bestimmt für mich!“"
+      ],
+      "stimmung": "entdeckend, dann freudig"
+    },
+    {
+      "bild": "b14-knabbern.jpg",
+      "untertitel": [
+        "Onni knabberte daran. Knusper!"
+      ],
+      "stimmung": "genüsslich, 'Knusper!' knackig"
+    },
+    {
+      "bild": "b15-brief.jpg",
+      "untertitel": [
+        "Ganz aufgeregt lief er zurück und schrieb einen Brief:",
+        "„Hey, wisst ihr was? Heute Nacht war der Nikolaus bei euch!",
+        "Gesehen habe ich ihn leider nicht. Aber ich habe ihn gehört und gerochen!",
+        "Schaut mal in eure Stiefel!“"
+      ],
+      "stimmung": "aufgeregt und fröhlich, Brief begeistert, als ob er ein Geheimnis verrät"
+    },
+    {
+      "bild": "b16-kuscheln.jpg",
+      "untertitel": [
+        "Dann kuschelte er sich in seinen Socken-Schlafsack."
+      ],
+      "stimmung": "gemütlich, ruhig"
+    },
+    {
+      "bild": "b17-gutenacht.jpg",
+      "untertitel": [
+        "„Gute Nacht“, flüsterte er. „Bis morgen.“"
+      ],
+      "stimmung": "ganz leise, langsam, flüsternd"
+    }
+  ],
+  "ton": [
+    {
+      "datei": "aufwachen-gaehnen",
+      "von": 0,
+      "plus": 2.6,
+      "dauer": 1.8,
+      "db": -10,
+      "fade": 0.4
+    },
+    {
+      "datei": "gloeckchen",
+      "von": 1,
+      "plus": 0.2,
+      "dauer": 0.9,
+      "db": -8,
+      "fade": 0.2
+    },
+    {
+      "datei": "gloeckchen",
+      "von": 1,
+      "plus": 1.0,
+      "dauer": 0.9,
+      "db": -10,
+      "fade": 0.3
+    },
+    {
+      "datei": "rascheln-diele",
+      "von": 2,
+      "plus": 1.2,
+      "dauer": 1.6,
+      "db": -8,
+      "fade": 0.3
+    },
+    {
+      "datei": "rascheln-kurz",
+      "von": 2,
+      "plus": 2.75,
+      "dauer": 0.9,
+      "db": -6,
+      "fade": 0.1
+    },
+    {
+      "datei": "rascheln-kurz",
+      "von": 2,
+      "plus": 4.3,
+      "dauer": 0.9,
+      "db": -8,
+      "fade": 0.1
+    },
+    {
+      "datei": "schnuppern",
+      "von": 3,
+      "plus": 1.2,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "schnuppern",
+      "von": 3,
+      "plus": 1.8,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "tuer-knarren",
+      "von": 5,
+      "plus": 1.6,
+      "dauer": 1.5,
+      "db": -10,
+      "fade": 0.3
+    },
+    {
+      "datei": "glitzer",
+      "von": 7,
+      "plus": 9.5,
+      "dauer": 1.4,
+      "db": -6,
+      "fade": 0.3
+    },
+    {
+      "datei": "rennen-holz",
+      "von": 8,
+      "plus": 0.2,
+      "dauer": 1.6,
+      "db": -6,
+      "fade": 0.3
+    },
+    {
+      "datei": "jubel",
+      "von": 8,
+      "plus": 4.2,
+      "dauer": 1.2,
+      "db": -6
+    },
+    {
+      "datei": "keks",
+      "von": 10,
+      "plus": 2.0,
+      "dauer": 1.2,
+      "db": -2,
+      "fade": 0.2
+    },
+    {
+      "datei": "bleistift",
+      "von": 11,
+      "plus": 3.4,
+      "dauer": 4.0,
+      "db": -8
+    },
+    {
+      "datei": "spannung",
+      "von": 13,
+      "bis": "ende",
+      "db": -10,
+      "fade": 4.0
+    }
+  ]
+}

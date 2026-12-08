@@ -1,0 +1,44 @@
+{
+ "video": "bild.mp4",
+ "out": "teaser-ab-dezember-langsam.mp4",
+ "tempo": 1.05,
+ "stil": "Ruhige, warme Erwachsenenstimme, freundlich und ein bisschen geheimnisvoll, wie ein Erzähler für Familien, auf Deutsch.",
+ "saetze": [
+  [
+   0.3,
+   "Tief im verschneiten Wichtelwald wohnt ein kleiner Wichtel."
+  ],
+  [
+   6.2,
+   "Bald geht er auf eine große Reise – zu euch nach Hause!"
+  ],
+  [
+   15.2,
+   "Ab dem ersten Dezember geht's los."
+  ],
+  [
+   22.7,
+   "Dann gibt es jeden Tag eine neue Wichtel-Geschichte."
+  ],
+  [
+   30.2,
+   "Bis dahin: liken, folgen und auf wichtellos.de vorbeischauen – und schreibt uns gern was!",
+   1.3
+  ]
+ ],
+ "geraeusche": [
+  [
+   "eule",
+   6.0,
+   1.5,
+   -24
+  ],
+  [
+   "gloeckchen",
+   30.0,
+   1.6,
+   -20
+  ]
+ ],
+ "stimme": "charon"
+}

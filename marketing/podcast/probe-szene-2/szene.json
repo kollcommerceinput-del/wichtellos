@@ -1,0 +1,23 @@
+{
+ "out": "probe-stimmen-2.mp3",
+ "rollen": {
+  "E": {"stimme": "Charon", "stil": "Erzähler eines Kinderhörbuchs für Kinder ab 4: natürlich, warm und lebendig, normales Erzähltempo wie ein gutes Hörbuch. Nicht verniedlichend, keine Babysprache. Auf Deutsch."},
+  "O": {"stimme": "Fenrir", "stil": "Onni, ein kleiner, neugieriger Wichtel. Lebhaft und freundlich, aber natürlich gesprochen wie ein junger Erwachsener, nicht kindlich, keine Babysprache, nicht übertrieben. Auf Deutsch."},
+  "U": {"stimme": "Gacrux", "stil": "Ulla, eine alte, weise Schneeeule. Ruhige, warme, reife Frauenstimme, gelassen und freundlich. Auf Deutsch."}
+ },
+ "teile": [
+  ["E", "Oben auf dem Ast saß Ulla, die alte Schneeeule. Ihre Federn waren so weiß wie der Schnee."],
+  ["U", "Na, Onni? Wohin zeigt denn deine Nase?"],
+  ["O", "Dorthin. Wo es nach Zuhause riecht."],
+  ["U", "Heute Nacht fliege ich genau dorthin. Komm, steig auf!"],
+  ["E", "Onni kletterte auf Ullas Rücken und hielt sich gut an ihren Federn fest."],
+  ["U", "Bereit?"],
+  ["O", "Bereit!", 0.5],
+  ["E", "Ulla breitete ihre großen Flügel aus, und los ging es: hoch über den dunklen Wald.", 2.5]
+ ],
+ "geraeusche": [
+  [0, 0.0, "eule", 2.0, -24],
+  [7, 1.0, "fluegel", 3.0, -20],
+  [7, 2.5, "wind", 4.0, -26]
+ ]
+}

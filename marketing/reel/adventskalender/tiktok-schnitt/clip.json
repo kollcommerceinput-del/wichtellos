@@ -1,0 +1,45 @@
+{
+  "stimme": "puck",
+  "stil": "Sehr schnell und energiegeladen, wie ein Werbesprecher im Radio, rasantes Tempo, kaum Pausen, begeistert, verschmitzt, auf Deutsch.",
+  "luft": 0.15,
+  "bloecke": [
+    {
+      "text": "Hey! Du! Psst!<br>Was der Wichtel macht –<br>in der Nacht?",
+      "sprache": "Hey! Du! Psst! Was der Wichtel macht? In der Nacht?",
+      "bilder": [
+        "folge-03/b01-friert.jpg",
+        "folge-03/b02-flur.jpg",
+        "folge-03/b03-klettern.jpg",
+        "folge-03/b04-korb.jpg",
+        "folge-03/b06-socke.jpg"
+      ]
+    },
+    {
+      "text": "Ab 1. Dezember geht's los:<br>täglich 'ne Geschicht' –<br>für Klein und Groß!",
+      "sprache": "Ab dem ersten Dezember geht's los! Täglich 'ne Geschicht' – für Klein und Groß!",
+      "bilder": [
+        "folge-01/b05-ulla.jpg",
+        "folge-01/b07-flug.jpg",
+        "folge-01/b09-tuer.jpg",
+        "folge-02/b04-teddy.jpg",
+        "folge-03/b07-schreiben.jpg"
+      ]
+    },
+    {
+      "text": "Folge uns,<br>verpass es nicht!",
+      "sprache": "Folge uns, verpass es nicht! Belohne dich – damit dich jeder Streich sofort erreicht!",
+      "bilder": [
+        "folge-03/b05-chaos.jpg",
+        "folge-02/b03-baum.jpg",
+        "folge-02/b05-anlehnen.jpg",
+        "folge-01/b11-gutenacht.jpg"
+      ]
+    }
+  ],
+  "schluss": {
+    "bild": "folge-01/b02-zapfen.jpg",
+    "dauer": 1.0,
+    "titel": "Folge uns! 🔔",
+    "text": "Verpass keinen Streich – ab 1. Dezember"
+  }
+}

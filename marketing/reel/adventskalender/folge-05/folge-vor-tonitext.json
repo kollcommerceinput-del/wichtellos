@@ -1,0 +1,178 @@
+{
+  "tag": "Onnis Adventskalender · 5. Dezember",
+  "titel": "Onni im Sockenkorb",
+  "titelSprache": "Onnis Adventskalender. Fünftes Türchen: Onni im Sockenkorb.",
+  "titelStimmung": "freundlich, einladend",
+  "absaetze": [
+    {
+      "bild": "b01-friert.jpg",
+      "untertitel": [
+        "In der fünften Nacht hatte Onni kalte Füße. Brrr!",
+        "„Ich brauche etwas Warmes“, murmelte er."
+      ],
+      "stimmung": "fröstelnd, leise, ein bisschen verschlafen"
+    },
+    {
+      "bild": "b02-flur.jpg",
+      "untertitel": [
+        "Er schnupperte. Da!",
+        "Ein Duft nach frisch gewaschener Wäsche.",
+        "Er kam aus dem Schlafzimmer."
+      ],
+      "stimmung": "neugierig, wacher"
+    },
+    {
+      "bild": "b03-klettern.jpg",
+      "untertitel": [
+        "Vor der Kommode stand ein Wäschekorb.",
+        "Onni kletterte daran hinauf wie an einer Leiter",
+        "und plumpste hinein."
+      ],
+      "stimmung": "angestrengt beim Klettern, lustig beim Plumpsen"
+    },
+    {
+      "bild": "b04-korb.jpg",
+      "untertitel": [
+        "Der Korb war voller Socken!",
+        "Rote, blaue, gestreifte und welche mit Sternchen.",
+        "„Socken sind ja wie riesige Schlafsäcke!“, staunte Onni."
+      ],
+      "stimmung": "begeistert, staunend"
+    },
+    {
+      "bild": "b05-chaos.jpg",
+      "untertitel": [
+        "Er probierte eine aus. Zu kratzig.",
+        "Die nächste. Zu groß. Die dritte. Zu rutschig.",
+        "Bald lagen die Socken überall durcheinander."
+      ],
+      "stimmung": "verschmitzt, lustig, zügig"
+    },
+    {
+      "bild": "b06-socke.jpg",
+      "untertitel": [
+        "Endlich fand er eine weiche Ringelsocke",
+        "und kuschelte sich hinein.",
+        "Fast wäre er dort eingeschlafen.",
+        "Da fiel ihm ein: „Oje!",
+        "Jetzt weiß ich nicht mehr, welche Socke zu welcher gehört.“"
+      ],
+      "stimmung": "erst gemütlich und müde, bei 'Oje!' erschrocken"
+    },
+    {
+      "bild": "b07-schreiben.jpg",
+      "untertitel": [
+        "Schnell lief er zurück zu seiner Tür und schrieb einen Brief:",
+        "„Ich habe in eurem Wäschekorb gespielt.",
+        "Hilfst du mir, die Sockenpaare wiederzufinden?“"
+      ],
+      "stimmung": "eilig, dann warm und bittend"
+    },
+    {
+      "bild": "b08-brief-socke.jpg",
+      "untertitel": [
+        "Dann legte er den Brief vor die Tür,",
+        "kuschelte sich unter sein weißes Tuch und flüsterte:",
+        "„Gute Nacht. Bis morgen.“"
+      ],
+      "stimmung": "leise, langsam, flüsternd"
+    }
+  ],
+  "ton": [
+    {
+      "datei": "brrr",
+      "von": 0,
+      "plus": 3.0,
+      "dauer": 1.4,
+      "db": -8
+    },
+    {
+      "datei": "zaehneklappern",
+      "von": 0,
+      "plus": 0.2,
+      "dauer": 1.9,
+      "db": -6
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 0.2,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 1.2,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "tapsen",
+      "von": 2,
+      "plus": 2.2,
+      "dauer": 2.8,
+      "db": 4
+    },
+    {
+      "datei": "plumps",
+      "von": 2,
+      "plus": 6.6,
+      "dauer": 0.5,
+      "db": 4
+    },
+    {
+      "datei": "jubel",
+      "von": 3,
+      "plus": 8.6,
+      "dauer": 2.0,
+      "aus": 0.45,
+      "db": -10
+    },
+    {
+      "datei": "wuehlen",
+      "von": 4,
+      "plus": 0,
+      "dauer": 8.0,
+      "db": -10,
+      "fade": 0.8
+    },
+    {
+      "datei": "mhh",
+      "von": 4,
+      "plus": 2.4,
+      "dauer": 1.2,
+      "db": -4
+    },
+    {
+      "datei": "schnarchen",
+      "von": 5,
+      "plus": 2.5,
+      "dauer": 5.0,
+      "aus": 1,
+      "db": -6,
+      "fade": 0.8
+    },
+    {
+      "datei": "idee",
+      "von": 5,
+      "plus": 3.0,
+      "dauer": 1.9,
+      "db": -6
+    },
+    {
+      "datei": "tapsen",
+      "von": 6,
+      "plus": 0.2,
+      "dauer": 2.6,
+      "db": 4
+    },
+    {
+      "datei": "spannung",
+      "von": 7,
+      "bis": "ende",
+      "db": -10,
+      "fade": 4.0
+    }
+  ]
+}

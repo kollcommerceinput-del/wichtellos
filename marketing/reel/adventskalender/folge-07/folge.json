@@ -1,0 +1,122 @@
+{
+  "tag": "Onnis Adventskalender · 7. Dezember",
+  "titel": "Ein Lied für Onni",
+  "titelSprache": "Onnis Adventskalender. Siebtes Türchen: Ein Lied für Onni.",
+  "titelStimmung": "freundlich, einladend",
+  "absaetze": [
+    {
+      "bild": "b01-wach.jpg",
+      "untertitel": [
+        "In der siebten Nacht lag Onni wach in seinem Socken-Schlafsack.",
+        "Er drehte sich nach links. Dann nach rechts.",
+        "Es war so still im Haus."
+      ],
+      "stimmung": "ruhig, etwas unruhig-wach, 'still' ganz leise"
+    },
+    {
+      "bild": "b02-wald.jpg",
+      "untertitel": [
+        "„Im Wichtelwald singen wir jetzt alle zusammen“, seufzte er.",
+        "Er dachte an die verschneiten Tannen"
+      ],
+      "stimmung": "sehnsüchtig, seufzend, verträumt"
+    },
+    {
+      "bild": "b03-ulla.jpg",
+      "untertitel": [
+        "und an Ulla, die Schneeeule. Sie sang immer die tiefsten Töne. Uhuu!",
+        "Onni hatte ein bisschen Heimweh."
+      ],
+      "stimmung": "liebevoll erinnernd, 'Uhuu!' tief und weich, dann leise traurig"
+    },
+    {
+      "bild": "b04-hoeren.jpg",
+      "untertitel": [
+        "Doch dann hörte er etwas.",
+        "Tick, tack. Tick, tack."
+      ],
+      "stimmung": "aufhorchend, gespannt, 'Tick, tack' gleichmäßig wie eine Uhr"
+    },
+    {
+      "bild": "b05-uhr.jpg",
+      "untertitel": [
+        "Das war die Uhr neben der Kommode."
+      ],
+      "stimmung": "erkennend, freundlich"
+    },
+    {
+      "bild": "b06-wasserhahn.jpg",
+      "untertitel": [
+        "Aus der Küche kam ein Plitsch, platsch.",
+        "Der Wasserhahn tropfte, so wie am Waschtag."
+      ],
+      "stimmung": "lauschend, 'Plitsch, platsch' tropfend-verspielt"
+    },
+    {
+      "bild": "b07-kuehlschrank.jpg",
+      "untertitel": [
+        "Dazu brummte der Kühlschrank. Brumm, brumm."
+      ],
+      "stimmung": "schmunzelnd, 'Brumm, brumm' tief brummend"
+    },
+    {
+      "bild": "b08-schlafzimmer.jpg",
+      "untertitel": [
+        "Und aus dem Schlafzimmer? Chrrr, chrrr.",
+        "Da schnarchte jemand!"
+      ],
+      "stimmung": "neugierig fragend, 'Chrrr, chrrr' schnarchend, dann belustigt"
+    },
+    {
+      "bild": "b09-kichern.jpg",
+      "untertitel": [
+        "Onni kicherte so sehr, dass ihm die Mütze über die Augen rutschte.",
+        "„Das Haus macht ja Musik!“, flüsterte er."
+      ],
+      "stimmung": "kichernd, fröhlich, dann begeistert flüsternd"
+    },
+    {
+      "bild": "b10-singen.jpg",
+      "untertitel": [
+        "Tick, tack. Plitsch, platsch. Brumm, brumm. Chrrr, chrrr.",
+        "Und Onni sang leise dazu: Uhuu!",
+        "Mit jedem Ton wurde ihm wärmer ums Herz."
+      ],
+      "stimmung": "rhythmisch wie ein Lied, 'Uhuu!' leise gesungen, dann warm und zufrieden"
+    },
+    {
+      "bild": "b11-brief.jpg",
+      "untertitel": [
+        "Dann schrieb er einen Brief:",
+        "„Im Wichtelwald singen wir jeden Abend."
+      ],
+      "stimmung": "eifrig, Brief herzlich"
+    },
+    {
+      "bild": "b12-brief-tuer.jpg",
+      "untertitel": [
+        "Singst du mir heute ein Weihnachtslied vor?",
+        "Ich sitze hinter meiner Tür und höre ganz genau zu.“"
+      ],
+      "stimmung": "bittend, hoffnungsvoll, liebevoll"
+    },
+    {
+      "bild": "b13-gutenacht.jpg",
+      "untertitel": [
+        "Er kuschelte sich tief in seinen Socken-Schlafsack.",
+        "„Gute Nacht“, flüsterte er. „Bis morgen.“"
+      ],
+      "stimmung": "gemütlich, ruhig, zum Schluss ganz leise flüsternd"
+    }
+  ],
+  "ton": [
+    {
+      "datei": "probe-folge-07/folge-07-geraeusche",
+      "von": "start",
+      "bis": "ende",
+      "db": 0,
+      "fade": 0.05
+    }
+  ],
+  "tonUnterStimme": 0
+}

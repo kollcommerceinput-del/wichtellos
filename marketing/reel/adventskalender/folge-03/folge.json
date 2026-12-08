@@ -1,0 +1,196 @@
+{
+  "tag": "Onnis Adventskalender · 3. Dezember",
+  "titel": "Onni und der Keks",
+  "titelSprache": "Onnis Adventskalender. Drittes Türchen: Onni und der Keks.",
+  "titelStimmung": "freundlich, einladend",
+  "absaetze": [
+    {
+      "bild": "b01-bauch.jpg",
+      "untertitel": [
+        "In der dritten Nacht wurde Onni von einem Geräusch geweckt.",
+        "Grummel, grummel. Es war sein eigener Bauch.",
+        "„Ich habe Hunger“, flüsterte er.",
+        "Gestern hatte er ja ganz vergessen, einen Krümel zu essen."
+      ],
+      "stimmung": "verschlafen, bei 'Grummel, grummel' langsam und tief, dann überrascht, 'Ich habe Hunger' kläglich flüsternd, letzter Satz ein bisschen zerknirscht"
+    },
+    {
+      "bild": "b02-schnuppern.jpg",
+      "untertitel": [
+        "Onni schnupperte. Es roch nach Tannennadeln,",
+        "fast wie zu Hause im Wichtelwald.",
+        "Und nach Butter und Zimt!"
+      ],
+      "stimmung": "genießerisch schnuppernd, bei 'Wichtelwald' ein bisschen sehnsüchtig, 'Butter und Zimt!' begeistert"
+    },
+    {
+      "bild": "b03-tuch.jpg",
+      "untertitel": [
+        "Er nahm sein weißes Tuch mit. Man weiß ja nie, wofür man es braucht.",
+        "Dann führte ihn die Nase ins Wohnzimmer."
+      ],
+      "stimmung": "flink und zielstrebig, 'Man weiß ja nie' verschmitzt"
+    },
+    {
+      "bild": "b04-kekse.jpg",
+      "untertitel": [
+        "Unter dem Weihnachtsbaum stand ein Teller mit Keksen.",
+        "Jeder war so groß wie ein Wagenrad."
+      ],
+      "stimmung": "staunend, 'so groß wie ein Wagenrad' mit großen Augen"
+    },
+    {
+      "bild": "b05-abbeissen.jpg",
+      "untertitel": [
+        "Onni tastete, denn seine Mütze war schon wieder über die Augen gerutscht.",
+        "Dann biss er ein winziges Stück ab. Knusper!",
+        "„Mmmh!“"
+      ],
+      "stimmung": "vorsichtig tastend, 'Knusper!' knackig, 'Mmmh!' genüsslich"
+    },
+    {
+      "bild": "b06-kugelbauch.jpg",
+      "untertitel": [
+        "Schon nach diesem einen Bissen war sein Bauch kugelrund.",
+        "Wichtel essen nämlich nur Krümel.",
+        "Da bekam Onni ein schlechtes Gewissen.",
+        "„Einen angeknabberten Keks kann ich doch nicht zurücklegen!“"
+      ],
+      "stimmung": "zufrieden und satt, erklärend, dann kleinlaut mit schlechtem Gewissen"
+    },
+    {
+      "bild": "b07-schlitten.jpg",
+      "untertitel": [
+        "Er breitete sein weißes Tuch aus, schob den Keks darauf",
+        "und zog ihn wie einen Schlitten über den Teppich.",
+        "Hau ruck! Bis vor seine Tür."
+      ],
+      "stimmung": "tatkräftig, 'Hau ruck!' angestrengt, 'Bis vor seine Tür' geschafft und erleichtert"
+    },
+    {
+      "bild": "b08-schreiben.jpg",
+      "untertitel": [
+        "Zurück in seinem Zimmer schrieb er einen Brief:",
+        "„Ich habe von eurem Keks probiert. Hoffentlich ist das nicht schlimm.",
+        "Legst du mir heute Abend einen Krümel hin?“",
+        "„Oje, jetzt ist mein Tuch voller Krümel!“"
+      ],
+      "stimmung": "Brief warm und ein bisschen verlegen, 'Oje …' lustig seufzend"
+    },
+    {
+      "bild": "b09-gutenacht.jpg",
+      "untertitel": [
+        "Also kuschelte er sich unter sein krümeliges Tuch.",
+        "„Gute Nacht“, flüsterte er. „Bis morgen.“"
+      ],
+      "stimmung": "gemütlich, dann ganz leise, langsam, flüsternd"
+    }
+  ],
+  "ton": [
+    {
+      "datei": "bauch2",
+      "von": 0,
+      "plus": 3.9,
+      "dauer": 2.77,
+      "db": -4
+    },
+    {
+      "datei": "bauch3",
+      "von": 0,
+      "plus": 6.6,
+      "dauer": 2.45,
+      "db": -4
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 0.0,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "schnuppern",
+      "von": 1,
+      "plus": 1.3,
+      "dauer": 0.9,
+      "db": 0
+    },
+    {
+      "datei": "wuehlen",
+      "von": 2,
+      "plus": 0.3,
+      "dauer": 2.5,
+      "db": -12,
+      "fade": 0.5
+    },
+    {
+      "datei": "laufen-holz",
+      "von": 2,
+      "plus": 4.5,
+      "aus": 2,
+      "dauer": 3.0,
+      "db": 0,
+      "fade": 0.5
+    },
+    {
+      "datei": "kamin",
+      "von": 3,
+      "bis": 6,
+      "db": -16,
+      "fade": 1.5
+    },
+    {
+      "datei": "keks",
+      "von": 4,
+      "plus": 7.4,
+      "dauer": 1.4,
+      "db": -2,
+      "fade": 0.2
+    },
+    {
+      "datei": "mhh",
+      "von": 4,
+      "plus": 9.6,
+      "dauer": 1.2,
+      "db": -4
+    },
+    {
+      "datei": "anstrengung",
+      "von": 6,
+      "plus": 8.1,
+      "dauer": 0.7,
+      "db": -4,
+      "fade": 0.1
+    },
+    {
+      "datei": "anstrengung",
+      "von": 6,
+      "plus": 8.75,
+      "dauer": 0.7,
+      "db": -4,
+      "fade": 0.1
+    },
+    {
+      "datei": "anstrengung",
+      "von": 6,
+      "plus": 9.4,
+      "dauer": 0.7,
+      "db": -4,
+      "fade": 0.1
+    },
+    {
+      "datei": "bleistift",
+      "von": 7,
+      "plus": 1.8,
+      "dauer": 4.0,
+      "db": -8
+    },
+    {
+      "datei": "spannung",
+      "von": 8,
+      "bis": "ende",
+      "db": -10,
+      "fade": 4.0
+    }
+  ]
+}

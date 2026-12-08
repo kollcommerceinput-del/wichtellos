@@ -9,3 +9,11 @@ tests/handy/
 
 # Zugangsdaten Amazon Creators API
 marketing/creators-api.csv
+
+# Arbeitsdateien Ton/Video in marketing/ (zu groß, GitHub-Limit 100 MB; Originale liegen lokal)
+marketing/**/*.wav
+marketing/**/*.wav.txt
+marketing/**/*.mp4
+marketing/**/*.mp3
+# Interne Preise/Margen – nicht ins öffentliche Repo
+marketing/merch/shop/preise-spreadshop.xlsx
