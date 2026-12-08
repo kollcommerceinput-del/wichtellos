@@ -108,3 +108,9 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
   - Prüfen, ob irgendwo ein kaputter Link verteilt wurde (Lenchen: „Links gehen nicht“, bekam /onni-adventskalender/).
   - Neue Regeln: IG-DMs gehören zu jeder Kommentar-Runde; in Antworten kurzer Hinweis auf wichtellos.de; bei späten Antworten entschuldigen.
   - wichtellos-08 meint, der Shop-Umbau warte noch: falsch, Look A ist live. Offen sind nur die Motive Ulla und Keks und die Standardfarbe Weiß.
+
+### 08.12. spät: Prüfung Amazon-Produktkarten (Marketing, neue Sitzung)
+- Beim Vorbereiten der Storefront-Listen festgestellt: Einige Website-Karten zeigen falsche Produkte, weil der Suchbegriff danebenliegt. DRINGEND: „Malbuch für Erwachsene“ (Buchstaben M) zeigt „Fick dich!“, „Kochbuch“ (unter 20/30 €) zeigt „Nazi Goreng“. Dazu 10 weitere Fehler (Just One, Mookies, Noch mal, Yeti-Mütze, Zimtsterne, XXL-Socken, Würfelspiel, Origami, Plüsch-Wichtel, Wichteltür zum Bemalen).
+- Liste + geprüfte Ersatz-ASINs: marketing/AMAZON-KARTEN-KORREKTUR.md. Prüfskript: `python -I marketing/pruef_produktkarten.py website` (Name gegen Amazon-Titel; viele Treffer sind harmlose Synonyme).
+- Auftrag an wichtellos-3f (neue wichtellos-Sitzung, früher wichtellos-08) geschickt. OFFEN: Rückmeldung abwarten, dann nachprüfen. Nach 02:00-Lauf prüfen, ob die festen ASINs halten.
+- Storefront-Ideenlisten: Kartendaten je Seite liegen bereit (Spiele, unter 10 €, Männer/Heimwerker, Selber machen, Wichteltür bauen, Lustige, Zubehör, sortiert nach Verkaufsrang). Liste für Toni erst NACH der Korrektur bauen, damit keine falschen Produkte in die Storefront wandern. Weiter offen: wie Toni Produkte in eine Ideenliste einfügt (Screenshot vom Hinzufügen-Fenster).
