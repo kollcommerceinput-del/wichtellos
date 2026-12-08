@@ -16,7 +16,7 @@ einem Video, Pin, Shop- oder Podcast-Thema dort den passenden Abschnitt lesen (g
 - `website/` ist **generiert** – nie von Hand bearbeiten. Nach jeder Änderung `python3 build.py website`, Ausgabe + Diff prüfen
   (ein abgebrochener Build ging einmal halb leer live). Nach dem Deploy `tests/live-check.py`, erst dann „online“ melden.
 - Tests: Playwright in `tests/` (Server vorher: `cd website && python3 -m http.server 8766`).
-- Amazon-Partner-ID steht **nur** in `build.py` (`AMAZON_TAG`). Keine Preise/Amazon-Fotos zeigen (PartnerNet-Regeln).
+- Amazon-Partner-ID steht **nur** in `build.py` (`AMAZON_TAG`). Preise/Amazon-Bilder nur aus der Schnittstelle (`marketing/creators_api.py`, Toni 08.12.): Bild-URL verlinken (nie speichern), Preis mit „Stand TT.MM.JJJJ, HH:MM“, höchstens 24 Std. alt (sonst Preis per JS ausblenden), kein „Bestseller“-Etikett; Plan `marketing/AMAZON-PRODUKTKARTEN.md`. Nie Preise/Fotos von Hand.
 - Neue Seite = Sitemap + og-Bild (`marketing/render-og.js`) + Fuß-Link; Suche (`/suche.json`) und `/llms.txt` füllen sich selbst.
 - Nie umbenennen (Pins/Animation hängen daran): Sprungmarken `#briefe`, `#wichtelname`, `#sticker`, `#streiche`; Gruppe `class="lid"`.
 - Fredoka ist selbst gehostet – auf der Website nie Google Fonts (Datenschutz). Kein Tracking/Analyse ohne Datenschutz + Banner.
