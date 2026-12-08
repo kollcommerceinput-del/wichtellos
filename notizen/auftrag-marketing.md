@@ -101,3 +101,5 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - NÄCHSTE AUFGABE (Toni): „die Reels ordentlicher machen“ – noch NICHT geklärt, was genau (Verkauf/Produkte im Reel, einheitlicher Look/Cover, Videoqualität, Texte/Hashtags). Zuerst Toni fragen.
 - Offen bei Toni: Standardfarbe Weiß auf allen 63 alten Designs? Ulla + Keks in den Shop? Antwort an korli mi (gehäkelte Wichtel, Text liegt bei Toni) → an wichtellos-08.
 - Arbeitsweise (Toni 08.12.): eine Aufgabe = eine frische Sitzung; erst live prüfen, dann melden.
+- NACHTRAG 08.12. spät: Spreadshop-Bildserver gab unserer Leitung 403 (Bot-Schutz nach vielen Aufrufen) → Fotos fehlten am PC; Handy zeigte sie später. Nicht unnötig oft neu laden.
+- ERSTE AUFGABE nächste Sitzung: Weiß-Filter im Shop-CSS (`@supports … li:has(... A1D)`) blendet die alten Motive fast komplett aus (deren Standardfarbe ist bunt) → bei allen 63 alten Designs Standardfarbe Weiß setzen (Vorschlag liegt bei Toni, noch kein Ja), danach Filter-Regel entfernen. Toni: alte Motive sollen sichtbar bleiben.
