@@ -482,3 +482,11 @@
   const ideeZiel = location.hash.startsWith('#idee-') && document.getElementById(location.hash.slice(1));
   if (ideeZiel) { ideeZiel.scrollIntoView({ block: 'center' }); ideeZiel.classList.add('idee-ziel'); }
 })();
+
+// Amazon-Preise höchstens 24 Std. zeigen (Amazon-Regel): ist der Stand älter, Preis samt Stand-Zeile ausblenden.
+(function () {
+  document.querySelectorAll('.pk-preis[data-stand]').forEach(function (p) {
+    var t = Date.parse(p.getAttribute('data-stand'));
+    if (!t || Date.now() - t > 24 * 3600 * 1000) p.remove();
+  });
+})();

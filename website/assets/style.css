@@ -1094,3 +1094,16 @@ table.vergleich tbody th { font-weight: 700; }
 .ak-gratis { background: #fff6e6; border: 2px solid #f2b705; border-radius: var(--radius, 14px); padding: 6px 18px 12px; margin: 18px 0; }
 .ak-gratis h2 { margin-top: 12px; }
 .ak-gratis-knoepfe { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* Amazon-Produktkarten (Marketing 08.12.): Bild + Preis aus der Creators API, Preis per site.js nach 24 Std. ausgeblendet */
+.idea.pk .pk-bild { display: flex; align-items: center; justify-content: center; background: #fff; border-radius: 10px; height: 170px; margin: 0 0 10px; }
+.idea.pk .pk-bild img { max-height: 155px; max-width: 92%; width: auto; height: auto; object-fit: contain; }
+.idea.pk .pk-titel { font-size: .8rem; color: #6b6b6b; margin: 4px 0; }
+.idea.pk .pk-preis { font-size: 1.3rem; font-weight: 700; color: #c62828; margin: 6px 0 10px; }
+.idea.pk .pk-preis span { display: block; font-size: .7rem; font-weight: 400; color: #777; }
+.idea.pk .pk-knopf { margin-top: auto; display: block; text-align: center; background: #c62828; color: #fff; border-radius: 999px; padding: 9px 14px; text-decoration: none; font-weight: 600; }
+.idea.pk .pk-knopf:hover { background: #a91f1f; }
+.idea.pk .alt-link { display: block; text-align: center; margin: 8px 0 2px; font-size: .8rem; line-height: 1.3; }
+.idea.pk .alt-link a { font-weight: 400; margin: 0; padding: 4px 0; }
+.idea.pk .pk-knopf { margin: 0; }
+.idea.pk .pk-bild { padding: 0; }

@@ -570,6 +570,95 @@ def product_links(q, asin=None):
     return (f'<a href="{esc(href)}" rel="sponsored nofollow noopener" target="_blank">Bei Amazon ansehen*</a>'
             f' <span class="alt-link">{amazon_link(q, "weitere Modelle*")}</span>')
 
+
+# ---------- Amazon-Produktkarten (Marketing 08.12., Plan marketing/AMAZON-PRODUKTKARTEN.md) ----------
+# Daten: tools/amazon_daten.py → amazon-daten.json (nur Produktdaten aus der Creators API, keine Zugangsdaten).
+# Jede Ideen-Karte mit Amazon-Link bekommt Produktbild, Preis mit Stand und Direktlink; je Abschnitt stehen die
+# meistgekauften (Verkaufsrang) oben – ohne „Bestseller“-Etikett (Toni). Preise > 24 Std. blendet site.js aus.
+AMAZON_DATEN = SRC / 'amazon-daten.json'
+_IDEA_KARTE = re.compile(r'<div class="idea">\n(.*?)\n</div>', re.S)
+_JEDE_KARTE = re.compile(r'\n?(?:<!--r:(\d+)-->)?<div class="idea[^"]*"[^>]*>\n.*?\n</div>', re.S)
+
+
+def _karten_sortieren(s):
+    """Innerhalb jedes .idea-grid die Amazon-Karten nach Verkaufsrang ordnen; andere Karten behalten ihren Platz."""
+    starts = [m.end() for m in re.finditer(r'<div class="idea-grid"[^>]*>\n', s)]
+    for start in reversed(starts):
+        pos, karten = start, []
+        while (m := _JEDE_KARTE.match(s, pos)):
+            karten.append((m.group(1), m.group(0).lstrip('\n')))
+            pos = m.end()
+        if len(karten) < 2:
+            continue
+        amz = sorted((k for k in karten if k[0]), key=lambda k: int(k[0]))
+        it = iter(amz)
+        neu = [next(it) if k[0] else k for k in karten]
+        s = s[:start] + '\n'.join(k[1] for k in neu) + s[pos:]
+    return s
+
+
+def _berlin(t):
+    """UTC → deutsche Zeit ohne tzdata (fehlt unter Windows): MEZ, Sommerzeit letzter So. März bis letzter So. Okt. 01:00 UTC."""
+    from datetime import datetime, timedelta, timezone
+    def letzter_so(j, m):
+        d = datetime(j, m + 1, 1, 1, tzinfo=timezone.utc) - timedelta(days=1)
+        return d - timedelta(days=(d.weekday() + 1) % 7)
+    t = t.astimezone(timezone.utc)
+    sommer = letzter_so(t.year, 3) <= t < letzter_so(t.year, 10)
+    return t + timedelta(hours=2 if sommer else 1)
+
+
+def amazon_karten():
+    if not AMAZON_DATEN.exists():
+        print('amazon-daten.json fehlt – Ideen-Karten bleiben ohne Produkte')
+        return
+    from datetime import datetime, timedelta, timezone
+    from html import unescape
+    d = json.loads(AMAZON_DATEN.read_text(encoding='utf-8'))
+    zeit = datetime.fromisoformat(d['stand'])
+    if datetime.now(timezone.utc) - zeit > timedelta(hours=24):
+        print('!!! amazon-daten.json ist älter als 24 Std. – erst tools/amazon_daten.py laufen lassen. Karten ohne Produkte.')
+        return
+    stand = _berlin(zeit).strftime('%d.%m.%Y, %H:%M')
+    anzahl = 0
+    for f in OUT.rglob('index.html'):
+        pfad = '/' + f.parent.relative_to(OUT).as_posix() + '/' if f.parent != OUT else '/'
+        if pfad in KINDER_OHNE_AMAZON:
+            continue
+        s = f.read_text(encoding='utf-8')
+        genutzt = set()
+
+        def karte(m):
+            nonlocal anzahl
+            b = m.group(1)
+            dp = re.search(r'amazon\.de/dp/(\w{10})', b)
+            q = re.search(r'data-amazon="([^"]+)"(?: data-max="(\d+)")?', b)
+            kand = [d['asin'][dp.group(1)]] if dp and dp.group(1) in d['asin'] else []
+            if q:
+                kand += d['suche'].get(f'{unescape(q.group(1))}|{q.group(2) or ""}', [])
+            p = next((k for k in kand if k['asin'] not in genutzt), None)
+            if not p:
+                return m.group(0)
+            genutzt.add(p['asin'])
+            anzahl += 1
+            text = '\n'.join(z for z in b.split('\n') if 'amazon.de' not in z)
+            alt = (f' <span class="alt-link">{amazon_link(unescape(q.group(1)), "weitere Modelle*", int(q.group(2)) if q.group(2) else None)}</span>'
+                   if q else '')
+            kurz = p['titel'][:70] + ('…' if len(p['titel']) > 70 else '')
+            a = f'href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank"'
+            return (f'<!--r:{p["rang"]}--><div class="idea pk">\n'
+                    f'  <a class="pk-bild" {a}><img src="{esc(p["img"])}" alt="{esc(kurz)}" width="500" height="500" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>\n'
+                    f'{text}\n'
+                    f'  <p class="pk-titel">{esc(kurz)}</p>\n'
+                    f'  <p class="pk-preis" data-stand="{esc(d["stand"])}">{esc(p["preis"])} <span>inkl. MwSt., Stand {stand}*</span></p>\n'
+                    f'  <a class="pk-knopf" {a}>Bei Amazon ansehen*</a>{alt}\n'
+                    f'</div>')
+
+        neu = _karten_sortieren(_IDEA_KARTE.sub(karte, s))
+        if neu != s:
+            f.write_text(neu, encoding='utf-8')
+    print(f'Amazon-Produktkarten: {anzahl} Karten mit Produkt (Stand {stand})')
+
 # ---------- Geschenkseiten ----------
 
 GIFTS = {
@@ -4566,6 +4655,7 @@ def main():
     onni_verschenken_page()
     legal_pages()
     extras()
+    amazon_karten()
     print('Fertig:', sorted(str(p.relative_to(OUT)) for p in OUT.rglob('*') if p.is_file()))
     # Schutz: Dateien, die Git ignoriert, gehen nie live (02.11.: Sticker-ZIP fehlte wegen *.zip in .gitignore)
     import subprocess
