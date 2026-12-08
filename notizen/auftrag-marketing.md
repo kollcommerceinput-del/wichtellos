@@ -91,3 +91,6 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - OFFEN (Toni): Video statt Bild bei „Über den Shop“ (Spreadshop nimmt YouTube-Link; Vorschlag Erklärvideo https://youtu.be/BpF3rtKspqw, 16:9; Shorts sind Hochformat, passen nicht); Standardfarbe Weiß auf allen 63 Designs.
 - WICHTIG Spreadshop: Änderungen an Startseiten-Abschnitten (Teaser, Über den Shop, Folge uns, Produktpalette) gehen erst live, wenn danach das Shop-CSS gespeichert wird (Erweitert → CSS, kleine Änderung + Speichern). 08.12. so bestätigt: alles live.
 - Toni 08.12.: kein Video bei „Über den Shop“ (Marketing-Empfehlung: Bild bleibt, Erklärvideo gehört auf wichtellos.de). Idee: später kurzes Querformat-Video mit echter Probe-Tasse.
+
+### Amazon-Produktkarten LIVE (08.12. abends, Toni „ja live“, Commit 8090252)
+- 897 Karten auf 33 Seiten, live-check 0 Fehler. Täglich 02:00 automatisch neu (Toni „2 Uhr“, PC läuft nachts): Aufgabe „WichtelLos Amazon-Preise“ → tools/amazon_nacht.py, Protokoll G:\wichtellos-amazon-nacht.log. Jeden Morgen Protokoll prüfen.

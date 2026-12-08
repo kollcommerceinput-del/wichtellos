@@ -161,8 +161,8 @@ CTA = '''<div class="cta-box">
 
 # Amazon-Prämien (Toni 13.11.): feste Prämie pro Anmeldung – nur auf Seiten für Erwachsene, nie auf Onni-/Kinderseiten (Amazon-Regel + UWG)
 _TAGQ = f'?tag={AMAZON_TAG}' if AMAZON_TAG else ''
-PRIME_BOX = (f'<aside class="praemie praemie-prime"><p class="praemie-k">Anzeige</p><p><b>📦 Viele Black-Friday-Angebote gibt es nur mit Prime</b> – '
-             f'dazu bei vielen Artikeln kostenloser Versand, oft schon bis morgen. Praktisch, wenn das Wichtelgeschenk schnell da sein muss.</p>'
+PRIME_BOX = (f'<aside class="praemie praemie-prime"><p class="praemie-k">Anzeige</p><p><b>📦 Das Wichtelgeschenk muss schnell da sein?</b> '
+             f'Mit Prime ist der Versand bei vielen Artikeln kostenlos und oft schon am nächsten Tag da. Praktisch, wenn die Feier näher rückt.</p>'
              f'<p><a class="btn-secondary" href="https://www.amazon.de/prime{_TAGQ}" rel="sponsored nofollow noopener" target="_blank">Prime 30 Tage kostenlos testen*</a></p></aside>')
 AUDIBLE_BOX = (f'<aside class="praemie praemie-audible" data-zeit-von="2026-11-01" data-zeit-bis="2026-12-17"><p class="praemie-k">Für Eltern · Anzeige</p>'
                f'<p><b>🎧 Eure Kinder haben nicht genug von Geschichten?</b> Bei Audible gibt es tausende Kinderhörbücher zum Einschlafen. '
@@ -646,7 +646,8 @@ def amazon_karten():
                    if q else '')
             kurz = p['titel'][:70] + ('…' if len(p['titel']) > 70 else '')
             a = f'href="{esc(p["url"])}" rel="sponsored nofollow noopener" target="_blank"'
-            return (f'<!--r:{p["rang"]}--><div class="idea pk">\n'
+            fest = f' data-asin="{p["asin"]}"' if dp and p['asin'] == dp.group(1) else ''  # feste ASIN merken (amazon_daten.py)
+            return (f'<!--r:{p["rang"]}--><div class="idea pk"{fest}>\n'
                     f'  <a class="pk-bild" {a}><img src="{esc(p["img"])}" alt="{esc(kurz)}" width="500" height="500" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>\n'
                     f'{text}\n'
                     f'  <p class="pk-titel">{esc(kurz)}</p>\n'

@@ -15,7 +15,7 @@ import creators_api as ca  # noqa: E402
 
 DATEI = ROOT / 'amazon-daten.json'
 RES = ['itemInfo.title', 'images.primary.large', 'offersV2.listings.price', 'browseNodeInfo.websiteSalesRank']
-KARTE = re.compile(r'<div class="idea[^"]*"[^>]*>\n(.*?)\n</div>', re.S)  # auch schon angereicherte Karten (data-amazon bleibt im „weitere Modelle“-Link)
+KARTE = re.compile(r'<div class="idea(?: [^"]*)?"[^>]*>\n(.*?)\n</div>', re.S)  # nicht „idea-grid“; auch schon angereicherte Karten (data-amazon bleibt im „weitere Modelle“-Link)
 
 
 def schluessel(q, mx):
@@ -27,13 +27,19 @@ def sammeln(web):
     for f in Path(web).rglob('index.html'):
         for m in KARTE.finditer(f.read_text(encoding='utf-8')):
             b = m.group(1)
-            d = re.search(r'amazon\.de/dp/(\w{10})', b)
-            if d:
-                asins.add(d.group(1))
-                continue
             q = re.search(r'data-amazon="([^"]+)"(?: data-max="(\d+)")?', b)
             if q:
                 such[schluessel(html.unescape(q.group(1)), q.group(2))] = (html.unescape(q.group(1)), q.group(2))
+            kopf = m.group(0)[:m.group(0).index('>') + 1]
+            if 'idea pk' in kopf:
+                # schon angereicherte Karte: /dp/-Links zeigen das gefundene Produkt, feste ASIN steht in data-asin
+                f = re.search(r'data-asin="(\w{10})"', kopf)
+                if f:
+                    asins.add(f.group(1))
+                continue
+            d = re.search(r'amazon\.de/dp/(\w{10})', b)
+            if d:
+                asins.add(d.group(1))
     return such, asins
 
 

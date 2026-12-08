@@ -33,6 +33,7 @@ Schnittstelle: `marketing/creators_api.py` (Zugangsdaten `marketing/creators-api
 4. /lustige-wichtelgeschenke/, /geschenke-fuer-oma-und-opa/, /last-minute-wichtelgeschenke/
 5. übrige Seiten mit Amazon-Ideen
 
-## Ablauf
-- wichtellos baut es in build.py ein (Daten-Cache + tägliche Aktualisierung; wie die tägliche Aktualisierung läuft, entscheidet wichtellos mit Toni, die Zugangsdaten bleiben lokal).
-- Seite 1 erst Toni als Vorschau zeigen, dann veröffentlichen; danach die weiteren Seiten.
+## Ablauf (live seit 08.12.2026 abends, Toni „ja live“)
+- Gebaut von Marketing: `tools/amazon_daten.py` (Preise → amazon-daten.json), `build.py` → `amazon_karten()`, CSS `.idea.pk`, JS blendet Preise > 24 Std. aus.
+- Täglich 02:00 (Toni 08.12.): Windows-Aufgabe „WichtelLos Amazon-Preise“ → `tools/amazon_nacht.py` (frischer git worktree von origin/main, Preise holen, bauen, prüfen, nur amazon-daten.json + website/ pushen). Weckt aus Standby, holt verpasste Läufe beim Start nach.
+- Protokoll: `G:\wichtellos-amazon-nacht.log` (jeden Morgen kurz prüfen: „Veröffentlicht“ oder „FEHLER“).
