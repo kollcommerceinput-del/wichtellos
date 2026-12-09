@@ -140,3 +140,8 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 ### 09.12. Highlight-Storys live
 - Alle 6 Highlight-Videos sind live (Toni, Insta-App, Link-Sticker direkt auf dem Video). Links: Geschenke wichtellos.myspreadshop.de/all, Wichteln wichtellos.de/, Kalender /onni-adventskalender/, Wichteltür /wichteltuer/, Ausmalen /wichtel-ausmalbuch/, Zubehör /wichtel-zubehoer/.
 - Drehbuch korrigiert: Link-Sticker auf Video-Storys gibt es nur in der App, in der Business Suite nur bei Bildern.
+
+### 09.12. Türchen 15 „Onni und der Wunschzettel“ (Toni: „kommen wir zu folge 15“)
+- Stand: YouTube-Hörfassung (5:12) und titel-15.png fertig (Podcast mit Bildern/youtube), Spotify-MP3 folge-15/ton/podcast-ohne-glocke.mp3 (Langtext), Titelblatt Entwurf titelblatt-15-A.jpg, TikTok-Haken in notizen/tiktok-haken-t14-t20.md.
+- FEHLT: lange Video-Fassung v4 (wie T14). In ausgabe liegt nur die alte kurze v3 (77,6 s). Neue Bilder 02b und 05a sind da und geprüft. Auftrag an video-bauen-84 am 09.12., Frist 12.12.
+- Noch nirgends geplant. Toni muss bestätigen: Uhrzeiten je Kanal, Abstimmungsfrage IG/FB, Abnahme Video v4. Danach plant wichtellos-53 alles wie bei T14.
