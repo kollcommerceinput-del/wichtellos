@@ -148,3 +148,13 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - video-bauen-84: Toni hatte am 08.12. „15 warte noch“ gesagt, deshalb wird v4 erst nach Tonis ausdrücklichem Ja vertont und gerendert. video-bauen-84 fragt Toni direkt.
 - Toni 09.12.: „ja ab morgen laufen wider alle um 0 Uhr“. T15 am 15.12. auf allen Kanälen um 0 Uhr. Umfrage bestätigt: „Hast du deinen Wunschzettel schon geschrieben? ✍️ Ja, ist fertig / 🤔 Noch nicht“. An wichtellos-53 weitergegeben; dort erst einplanen, wenn Toni die v4 abgenommen hat.
 - 09.12.: Toni hat T15 freigegeben, die v4 rendert. Nächster Schritt: Video ansehen und prüfen, Toni zeigen, dann wichtellos-53 einplanen lassen.
+
+### 09.12. Onni-Druckmotive neu (Toni: „farblos“, „unterste Klasse“)
+- Werkzeug: marketing/merch/onni-druck/freistellen.py (stellt Onni aus quelle-flow/*_2K.jpg frei, entfernt den Grünrand, macht die Farben kräftiger, 4000 px) und druckfertig.py (harte Kanten ohne Halbtransparenz, Bart neutral, Tiefen angehoben, sRGB, 300 dpi, unter 10 MB, 3-Farben-Test). Ergebnis in onni-druck/final/.
+- Regel Toni: immer nur EIN Bild bearbeiten, zeigen, abnehmen lassen, dann das nächste. Onnis Hände = Fäustlinge mit Daumen, keine einzelnen Finger.
+- Daumen: falsch (Finger) → video-bauen-84 macht es neu. „Onni steht“ macht video-bauen-84 ebenfalls neu, die Anforderungen sind geschickt (kräftiges Rot und Blau, kräftiges Greenscreen-Grün, keine freien Bartsträhnen).
+- Geschenk: Freistellen hat ein Loch unter dem Geschenk gerissen, noch offen.
+- **Onni fliegt mit Ulla: von Toni abgenommen und am 09.12. im Spreadshop veröffentlicht.** Express-Erstellung, 397 Produkte, Zielgruppen ohne Babys, Medium vorn, 11 Tags. Standardfarbe Weiß wurde nicht gespeichert, steht auf Automatisch.
+- **„Onni steht“ (altes, mattes Motiv) auf Tonis Wunsch aus dem Spreadshop genommen.** Nur auf Entwurf gestellt, nicht gelöscht.
+- Shop-Ansicht für Kunden aktualisiert sich verzögert, Prüfung läuft.
+- Achtung ANFORDERUNGEN-onni-motive.md: Toni hatte am 08.12. „nur helle Produkte“ entschieden. Für Ulla per Express sind alle Farben aktiv → Toni fragen.
