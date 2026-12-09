@@ -58,7 +58,9 @@ Sticker: „Zur Wichteltür“
 1 Geschenke und 6 Wichteltür zusätzlich als Reel (Highlights sehen nur Profilbesucher). Reel-Fassung ohne Sticker-Lücke, Schluss-Text „Link im Profil“. Toni markiert in der Insta-App die Tasse als Produkt am Reel (geht nur in der App).
 
 ## Posten
-- wichtellos postet über die Business Suite. Dort gibt es keine Insta-Musik, keine Umfrage und kein Quiz. Deshalb ist der komplette Ton fest im Video: Onnis Stimme, Geräusche und leise lizenzfreie Musik (z. B. Spieluhr oder Glöckchen aus der YouTube-Audio-Mediathek, Lizenz prüfen). Link-Sticker setzt wichtellos in der Business Suite.
+- wichtellos postet über die Business Suite. Dort gibt es keine Insta-Musik, keine Umfrage und kein Quiz. Deshalb ist der komplette Ton fest im Video: Onnis Stimme, Geräusche und leise lizenzfreie Musik (z. B. Spieluhr oder Glöckchen aus der YouTube-Audio-Mediathek, Lizenz prüfen).
+- Link-Sticker auf Video-Storys geht nur in der Insta-App, in der Business Suite nur bei Bildern (dort bei Videos ausgegraut, geprüft 09.12.). Video-Storys mit Link postet Toni deshalb in der App.
+- Live seit 09.12. (Toni, App, Sticker direkt auf dem Video): Geschenke → wichtellos.myspreadshop.de/all (Video zeigt keine bestimmte Tasse, im Shop gibt es 6 Onni-Tassen), Wichteln → wichtellos.de/, Kalender → /onni-adventskalender/, Wichteltür → /wichteltuer/, Ausmalen → /wichtel-ausmalbuch/, Zubehör → /wichtel-zubehoer/.
 - Nur wenn Toni eine Umfrage will, postet er die eine Story selbst in der App.
 - Danach jedes Video in sein Highlight legen, alte stumme Bilder dort entfernen.
 - Pro Tag höchstens 2 davon als normale Story zeigen, dazwischen Türchen-Storys mit Mitmachfrage.
