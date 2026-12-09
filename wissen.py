@@ -74,16 +74,13 @@ WISSEN = [
     ),
     dict(
         path='/was-ist-ein-wichtel/',
-        title='Was ist ein Wichtel? Aussehen, Herkunft & Bedeutung',
+        title='Was ist ein Wichtel? Wie Wichtel aussehen & woher sie kommen',
         desc='Was ist ein Wichtel? Woher der Name kommt, wie Wichtel aussehen und was sie tun – und der Unterschied zu Heinzelmännchen, Tomte und Elfen. Mit Video für Kinder.',
         crumb='Was ist ein Wichtel?', mascot='lupe',
         photo=('wichtel3d-tuer', 'Plüsch-Wichtel mit roter Mütze steht vor einer kleinen Holztür'),
-        h1='Was ist ein Wichtel? Aussehen, Herkunft und Bedeutung',
+        h1='Was ist ein Wichtel? Wie Wichtel aussehen und woher sie kommen',
         lead='Ein Wichtel ist eine kleine Figur aus dem Volksglauben: ein winziger Hausgeist mit Zipfelmütze, der heimlich bei den Menschen wohnt, nachts hilft und Glück bringt – und niemals gesehen werden will. Von ihm hat das Wichteln seinen Namen. Hier steht, was man über Wichtel wissen muss, für Große und zum Vorlesen für Kinder.',
-        body='''<h2>Woher kommt das Wort „Wichtel“?</h2>
-<p>„Wichtel“ ist die Verkleinerung von <b>Wicht</b>. Im Althochdeutschen bedeutete „wiht“ einfach „Wesen“ oder „Ding“ – später wurde daraus ein Wort für kleine, geheimnisvolle Geschöpfe. Bis heute sagt man „kleiner Wicht“ zu einem Kind oder einem kleinen Menschen. Ein Wichtel ist also wörtlich ein „Wesenchen“: ein kleines Etwas, das man nicht genau zu fassen bekommt.</p>
-
-<h2>Wie sieht ein Wichtel aus?</h2>
+        body='''<h2>Wie sieht ein Wichtel aus?</h2>
 <ul>
   <li><b>Winzig:</b> meist nicht größer als eine Kaffeetasse oder eine Hand.</li>
   <li><b>Rote Zipfelmütze,</b> oft so tief ins Gesicht gezogen, dass man kaum die Augen sieht.</li>
@@ -91,6 +88,9 @@ WISSEN = [
   <li><b>Warme Kleidung:</b> Strickjacke, Schal, kleine Stiefel – Wichtel mögen es gemütlich.</li>
 </ul>
 <p>Dieses Bild stammt vor allem aus Skandinavien und hat sich über Weihnachtsdeko, Bücher und die Wichteltür bei uns durchgesetzt.</p>
+
+<h2>Woher kommt das Wort „Wichtel“?</h2>
+<p>„Wichtel“ ist die Verkleinerung von <b>Wicht</b>. Im Althochdeutschen bedeutete „wiht“ einfach „Wesen“ oder „Ding“ – später wurde daraus ein Wort für kleine, geheimnisvolle Geschöpfe. Bis heute sagt man „kleiner Wicht“ zu einem Kind oder einem kleinen Menschen. Ein Wichtel ist also wörtlich ein „Wesenchen“: ein kleines Etwas, das man nicht genau zu fassen bekommt.</p>
 
 <h2>Was macht ein Wichtel?</h2>
 <p>Im Volksglauben lebt der Wichtel heimlich im Haus – unter den Dielen, hinter dem Ofen oder im Stall. Tagsüber merkt man nichts von ihm. Nachts, wenn alle schlafen, wird er fleißig: Er räumt auf, flickt Kleidung, passt auf Haus und Tiere auf und bringt Glück. Wer ihn gut behandelt, etwa mit einem Schälchen Brei, hat es gut. Wer ihn ärgert, muss mit kleinen Streichen rechnen. Und das wichtigste Gesetz: <b>Ein Wichtel will nie gesehen werden.</b></p>

@@ -1,4 +1,4 @@
-# Storefront-Ideenlisten: Produkte (Marketing 08.12.2026, Daten Creators API, Preise Stand 08.12.)
+# Storefront-Ideenlisten: Produkte (Marketing 08.12.2026, Daten Creators API, Preise Stand 09.12. vormittags, alle 60 lieferbar)
 Falsche Website-Karten (AMAZON-KARTEN-KORREKTUR.md) sind hier schon raus.
 
 ## Unter 10 Euro
@@ -7,7 +7,7 @@ B0CS4MZ9PG Grillgewürz Weihnachten 9,99
 B0FSS49GZX Schokobombe mit Marshmallows 9,99
 B0HFRK437N Kneipp Winterzauber Set 7,21
 B005I5M2F8 UNO 4,74
-B0F3FXYVLP Duftkerze Manuka Honig 8,54
+B0F3FXYVLP Duftkerze Manuka Honig 6,64
 B0DT5RCQV4 Lustige Socken 5,99
 B019CE9S2K Ankerkraut Glühwein 5,69
 B0DV7FQSQD Handwärmer 5er Set 7,99
@@ -41,12 +41,12 @@ B094Q4NSQN Einhandzwingen 9,55
 B0DWXBX725 ROKR 3D Holzpuzzle Spieluhr 55,49
 B0069LL0ZS Dr. Oetker Lebkuchenhaus 7,39
 B0D8NGYP76 Acrylstifte 48 Farben 12,58
-B001CWIJKI Kaiser Ausstecher 25 Teile 9,66
+B001CWIJKI Kaiser Ausstecher 25 Teile 11,69
 B0D1QKX7TL Kerzen gießen Set 19,99
 3735891551 Makramee Set 14,99
 B0CNSSC896 Häkelset Anfänger 18,77
 B0CNVBTND4 Aquarell 128 Farben 20,99
-B0C5H62GP5 Origami Papier 15x15 8,99
+B0C5H62GP5 Origami Papier 15x15 9,99
 B08TWHKYJ7 Rolife Miniaturhaus 33,96
 
 ## Tassen mit Witz
@@ -65,8 +65,8 @@ B0B4W9X7YN Glühwein Tasse Weihnachten 12,99
 B0GG9WS8M9 Dito, Spiel des Jahres 2026 16,99
 B09T3K9ZC6 Hitster 14,14
 B0DQVGD538 Flip 7 8,99
-B0F4F5Q3CB Just One 17,99
-B017WFKS16 Codenames 15,49
+B0F4F5Q3CB Just One 18,31
+B017WFKS16 Codenames 14,99
 B005FJOIKE Rummikub 22,99
 B0D9NPCHT5 Bomb Busters 22,99
 B001CFFD8G Kniffel 12,99

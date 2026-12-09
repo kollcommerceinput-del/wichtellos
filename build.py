@@ -968,6 +968,11 @@ def gift_page(budget):
     page(path, g['title'], g['desc'], body, crumb=f'Wichtelgeschenke unter {budget} Euro')
 
 
+# 09.12. (Marketing): Google „wichtelgeschenke für kollegen bis 5 euro“ 101 Impr. Platz 12, „wichtelgeschenk 5 euro“ Platz 15
+KOLLEGEN_5 = """<h2 id="kollegen">Wichtelgeschenke für Kollegen bis 5 Euro</h2>
+<p>Im Büro ist das Budget oft klein, und das Geschenk soll trotzdem für jeden passen. Gut kommen Dinge an, die man auf den Schreibtisch stellt oder in der Pause genießt: Nervennahrung wie Schokolade oder Glückskekse, ein Tee oder Kaffee mit besonderem Geschmack, Kuschelsocken, ein Anti-Stress-Ball oder ein kleines Kartenspiel. Neutral bleiben ist dabei sicherer als ein Witz, den nicht alle verstehen. Mehr Ideen für das Team stehen bei den <a href="/wichtelgeschenke-fuer-kollegen/">Wichtelgeschenken für Kollegen</a>.</p>"""
+
+
 def gift_page_ausbau(budget):
     """Budget-Seite mit allen passenden Ideen (siehe GIFT_AUSBAU)."""
     g, t = GIFTS[budget], GIFT_AUSBAU_TEXT[budget]
@@ -1037,6 +1042,7 @@ def gift_page_ausbau(budget):
 <ul>
 {tips}
 </ul>
+{KOLLEGEN_5 if budget == 5 else ''}
 {'<p>Wichtelt ihr im Team? Budget, Regeln und Ablauf findest du unter <a href="/wichteln-im-buero/">Wichteln im Büro</a>.</p>' if budget <= 15 else ''}
 <h2 id="fragen">Häufige Fragen</h2>
 {faq}
@@ -1495,8 +1501,9 @@ def scrap_page():
 <p class="disclosure">* Werbelinks: Kaufst du darüber ein, bekommen wir eine kleine Provision. Für dich bleibt der Preis gleich – und WichtelLos bleibt kostenlos. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
 <p>Und für den Sieger der Runde: die Tasse „Ich habe beim Schrottwichteln gewonnen.“ – bei unseren <a href="/wichtel-tassen/">Wichtel-Tassen</a>.</p>
 </article>'''
-    page('/schrottwichteln/', 'Schrottwichteln: Regeln & 24 lustige Ideen fürs Büro',
-         'Schrottwichteln: Die Regeln, der Ablauf mit Würfeln und 24 lustige Ideen aus Kitsch, Werbegeschenken und Retro-Fundstücken – kostenlos und nachhaltig.', body,
+    # 09.12. (Marketing): Google „schrottwichteln regeln lustig“ Platz 3,1 aber 0 Klicks → „lustige Regeln“ nach vorn
+    page('/schrottwichteln/', 'Schrottwichteln: lustige Regeln & 24 Ideen (Ablauf mit Würfel)',
+         'Schrottwichteln mit lustigen Regeln: Ablauf mit Würfel, Tauschen und Klauen, dazu 24 Ideen aus Kitsch, Werbegeschenken und Retro-Fundstücken. Kostenlos und nachhaltig.', body,
          crumb='Schrottwichteln', mascot='wuerfel')
 
 
@@ -1880,9 +1887,12 @@ def ausmal_page():
     mal_shop = '\n'.join(f'<div class="idea">\n  <h3>{esc(t)}</h3>\n  <p>{esc(x)}</p>\n  {product_links(*r)}\n</div>'
                          for t, x, *r in MAL_SHOP)
     cards = '\n'.join(druck_card(f'ausmal-{n}', t, 643, f'Ausmalbild: {alt}') for n, t, alt in AUSMAL)
+    buch_karten = '\n'.join(f'<figure class="ausmal"><a href="/wichtel-ausmalbuch/"><img src="/fotos/onni/ausmalbuch-{n}-480.webp" '
+                             f'width="480" height="679" alt="Wichtel-Bild zum Ausdrucken aus dem Ausmalbuch: {esc(t)}" loading="lazy" decoding="async"></a>'
+                             f'<figcaption>{esc(t)}</figcaption></figure>' for n, t in AUSMALBUCH_VORSCHAU if n != 'inhalt')
     sticker = '\n'.join(f'<a class="sticker" href="/fotos/onni/sticker-{n}.webp" download="onni-{n}.webp">{onni_img(n, f"Onni-Sticker: {t}", 160)}<span>{esc(t)}</span></a>' for n, t in STICKER)
     body = f"""<article>
-<h1>Wichtel-Ausmalbilder zum Ausdrucken</h1>
+<h1>Wichtel-Ausmalbilder und Wichtel-Bilder zum Ausdrucken</h1>
 <figure class="photo photo-ai onni-portrait">{onni_img('winkt', 'Onni, der Wichtel von WichtelLos, winkt', 220, '')}<figcaption>Das ist Onni · KI-generiert</figcaption></figure>
 <p class="lead">Das ist Onni, der Wichtel von WichtelLos – sein Name heißt auf Finnisch „Glück“. Hier gibt es 6 Ausmalbilder mit Onni zum kostenlosen Ausdrucken: für die Adventszeit zu Hause, die Wichteltür, die Kita oder die Grundschule. Oben auf jedem Blatt ist Platz für den Namen eures Wichtels.</p>
 <p><a class="btn-primary" href="/fotos/onni/ausmalbilder-alle.pdf" target="_blank" rel="noopener">🖨️ Alle 6 Ausmalbilder als PDF</a></p>
@@ -1895,6 +1905,13 @@ def ausmal_page():
 </div>
 <p class="hint">Tipp: Am besten auf normalem Druckerpapier in DIN A4 drucken. Die Linien sind extra dick – gut für Wachsmalstifte und kleine Hände.
 Noch keinen Namen für euren Wichtel? Der <a href="/wichteltuer/#wichtelname">Wichtelnamen-Generator</a> hilft.</p>
+
+<h2 id="ausmalbuch">Noch mehr Wichtel-Bilder zum Ausdrucken: das Ausmalbuch</h2>
+<p>Zusätzlich zu den 6 Einzelbildern gibt es das kostenlose <a href="/wichtel-ausmalbuch/">Wichtel-Ausmalbuch</a> mit 24 weiteren Ausmalbildern, eins für jedes Türchen vom 1. bis 24. Dezember. Euer Kind gibt dem Wichtel dort selbst einen Namen.</p>
+<div class="ausmal-grid">
+{buch_karten}
+</div>
+<p><a class="btn-secondary" href="/wichtel-ausmalbuch/">📖 Zum Ausmalbuch mit 24 Bildern</a></p>
 
 <h2 id="sticker">Onni als WhatsApp-Sticker</h2>
 <p>Für eure Wichtelgruppe: 8 Sticker mit Onni – zum Verschicken, wenn ausgelost ist, wenn das Geschenk ankommt oder einfach so.</p>
@@ -1920,8 +1937,9 @@ Noch keinen Namen für euren Wichtel? Der <a href="/wichteltuer/#wichtelname">Wi
 <p class="hint">Ausmalbilder und Sticker sind für zu Hause, Kita und Schule kostenlos. Sie wurden mit Hilfe von KI erstellt.</p>
 </article>"""
     # 20.11.: Bing 233 Aufrufe/Woche, Platz 6, 1 Klick → „kostenlos“ + „sofort ausdrucken“ nach vorn
-    page('/wichtel-ausmalbilder/', 'Wichtel-Ausmalbilder kostenlos: 6 Vorlagen als PDF zum Ausdrucken',
-         'Sofort ausdrucken, ohne Anmeldung: 6 Wichtel-Ausmalbilder mit Onni als PDF – mit Geschenk, am Tannenbaum, an der Wichteltür, beim Backen. Plus WhatsApp-Sticker.', body,
+    # 09.12. (Marketing): Google „wichtel bilder zum ausdrucken“ 423 Impr. Platz 3,4 aber 1 Klick; Bing Seite 2,8K Impr. CTR 0,7 %
+    page('/wichtel-ausmalbilder/', 'Wichtel-Ausmalbilder & Bilder zum Ausdrucken: 30 Vorlagen gratis',
+         'Wichtel-Bilder zum Ausdrucken und Ausmalen: 6 Einzelvorlagen und das Ausmalbuch mit 24 Bildern als PDF. Kostenlos, ohne Anmeldung. Plus WhatsApp-Sticker.', body,
          crumb='Wichtel-Ausmalbilder', playful=True)
 
 
@@ -2553,6 +2571,7 @@ ZUBEHOER_FAQ = [
     ('Wann stellt man die Wichteltür auf?', 'Meist am Abend vor dem 1. Dezember, damit die Kinder sie morgens entdecken. Manche Familien lassen den Wichtel schon zum 1. Advent einziehen.'),
     ('Welche Größe hat Wichtel-Zubehör?', 'Das meiste Zubehör ist im Puppenhaus-Format, oft im Maßstab 1:12. Eine Wichteltür ist etwa so groß wie ein Handy. Achte beim Kauf darauf, dass Tür und Möbel zueinander passen.'),
     ('Wo bringt man die Wichteltür an?', 'An der Fußleiste oder unten an der Wand, zum Beispiel in Flur, Wohnzimmer oder Kinderzimmer. Mit ablösbaren Klebestreifen hält sie ohne Bohren und lässt sich nach Weihnachten spurlos abnehmen.'),
+    ('Wo kauft man Wichtelzubehör?', 'Am größten ist die Auswahl online, zum Beispiel bei Amazon: Dort gibt es Türen, Mini-Möbel, Licht und ganze Themen-Sets im Puppenhaus-Format. Im Advent haben auch Drogerien, Bastelläden und Möbelhäuser kleine Wichtel-Sets. Wer lieber selbst baut, findet Holz, Farbe und Beschläge im Baumarkt.'),
     ('Ist Wichtel-Zubehör für kleine Kinder geeignet?', 'Miniaturen sind oft verschluckbar. Bei Kindern unter 3 Jahren gehört das Zubehör deshalb außer Reichweite, zum Beispiel auf ein Regal statt auf den Boden.'),
 ]
 
@@ -2578,9 +2597,9 @@ def zubehoer_page():
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in ZUBEHOER_FAQ]}
     body = f"""<article>
-<h1>Wichtel-Zubehör: alles für die Wichteltür</h1>
+<h1>Wichtel-Zubehör: {n} Ideen für Wichteltür und Wichtelhaus</h1>
 {ai_photo('wichtel3d-tuer', 'Kleine rote Wichteltür in der Fußleiste, aus der ein Plüsch-Wichtel herausschaut')}
-<p class="lead">Von der kleinen Tür bis zum leuchtenden Wichteldorf: Hier findest du {n} Ideen für Wichtel-Zubehör – Möbel, Licht, Wichtel-Post, Figuren, Bücher und Bastelmaterial. Alles im Puppenhaus-Format, vieles unter 10 €, manches für die ganz große Wichtelwelt.</p>
+<p class="lead">Von der kleinen Tür bis zum leuchtenden Wichteldorf: Hier findest du {n} Ideen für Wichtel-Zubehör (auch Wichtelzubehör geschrieben): Möbel, Licht, Wichtel-Post, Figuren, Bücher und Bastelmaterial. Alles im Puppenhaus-Format, vieles unter 10 €, manches für die ganz große Wichtelwelt.</p>
 <p>Noch keinen Plan für die 24 Tage? Den gibt es mit Begrüßungsbrief und Wichtelnamen-Generator auf der Seite <a href="/wichteltuer/">Wichteltür: 24 Streiche</a>. Ausmalbilder und Türschilder zum Ausdrucken findest du bei den <a href="/wichtel-ausmalbilder/">Wichtel-Ausmalbildern</a>. Lieber selbst bauen? Werkzeug, Material und Anleitung gibt es unter <a href="/wichteltuer-selber-bauen/">Wichteltür selber bauen</a>.</p>
 <nav class="toc" aria-label="Inhalt"><p><b>Inhalt</b></p><ul>
 {inhalt}
@@ -2599,8 +2618,8 @@ def zubehoer_page():
 <p>Während der Wichtel bei den Kindern Quatsch macht, können die Erwachsenen selbst wichteln: Namen eintragen, auslosen, jeder bekommt seinen geheimen Link – kostenlos und ohne Anmeldung.</p>
 {CTA}
 </article>"""
-    page('/wichtel-zubehoer/', 'Wichtel-Zubehör: Wichteltür, Möbel, Licht & mehr',
-         f'Wichtel-Zubehör für die Wichteltür: {n} Ideen von Mini-Möbeln, Licht und Wichtel-Post bis zum leuchtenden Wichteldorf – mit Links zu Amazon.',
+    page('/wichtel-zubehoer/', f'Wichtel-Zubehör: {n} Ideen für Wichteltür & Wichtelhaus (2026)',
+         f'Wichtelzubehör für die Wichteltür: Mini-Möbel, Licht, Wichtel-Post, Essen und Deko. {n} Ideen mit aktuellen Preisen, viele unter 10 Euro.',
          body, crumb='Wichtel-Zubehör', playful=True, extra=ld(faq_ld))
 
 
@@ -2708,8 +2727,10 @@ def tassen_page():
                      f'<div class="ms-sprueche">{"".join(kacheln)}</div>'
                      f'<h3 class="ms-schritt">2. Produkt wählen</h3>{"".join(panels)}</section>')
     n = len(sprueche)  # 21 Sprüche (rot-grün und normal = ein Spruch)
-    hero = ''.join(f'<img src="/fotos/merch/shop/{f}.webp" alt="" width="400" height="400">'
-                   for f in ('897-32834927e9882040', '31-3283492984258d6f', '6-3283492929305c32'))
+    hero = ''.join(f'<img src="/fotos/merch/shop/{f}.webp" alt="{a}" width="400" height="400">'
+                   for f, a in (('897-32834927e9882040', 'Teddy mit Weihnachtsmütze und Shirt „Wichtel-Glückspilz“ aus dem WichtelLos-Shop'),
+                                ('31-3283492984258d6f', 'Wichtel-Tasse „Wichtel-Champion“ aus dem WichtelLos-Shop'),
+                                ('6-3283492929305c32', 'T-Shirt „Wichtel-Königin“ aus dem WichtelLos-Shop')))
     body = f"""<article>
 <section class="ms-hero">
 <div class="ms-hero-text">
@@ -3052,8 +3073,9 @@ def vergleich_page():
 <h2 id="fragen">Häufige Fragen</h2>
 {faq}
 </article>'''
-    page('/wichtel-generator-vergleich/', 'Wichtel-o-mat Alternative: Wichtel-Generatoren im Vergleich (2026)',
-         'Wichtel-o-mat, Wichtelator oder WichtelLos? Alle kostenlos – aber mit oder ohne Anmeldung, E-Mail oder Link? Der Vergleich der Wichtel-Generatoren auf einen Blick.',
+    # 09.12. (Marketing): Google „wichtelator“ 236 Impr. Platz 7,2 / 0 Klicks → Wichtelator nach vorn
+    page('/wichtel-generator-vergleich/', 'Wichtelator, Wichtel-o-mat oder WichtelLos? Wichtel-Generatoren im Vergleich',
+         'Wichtelator, Wichtel-o-mat oder WichtelLos? Alle kostenlos, aber mit oder ohne Anmeldung, E-Mail oder Link? Der sachliche Vergleich der Wichtel-Generatoren auf einen Blick (2026).',
          body, crumb='Wichtel-Generatoren im Vergleich', mascot='lupe', extra=ld(faq_ld))
 
 
@@ -4276,7 +4298,7 @@ def teens_page():
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in TEENS_FAQ]}
     body = f"""<article>
-<h1>Wichtelgeschenke für Teenager: {n} Ideen für 13- bis 17-Jährige</h1>
+<h1>Wichtelgeschenke für Teenager: {n} Ideen für Mädchen und Jungen</h1>
 {ai_photo('wichtel3d-handy', 'Plüsch-Wichtel schaut auf ein Smartphone')}
 <p class="lead">Beim Familienwichteln den Neffen gezogen oder in der Klasse die Banknachbarin? Hier findest du {n} Wichtelgeschenke für Teenager: Technik, Gemütliches fürs Zimmer, Spiele mit Freunden, Style und Kreatives.</p>
 <p class="hint">Stand: November {GIFT_JAHR}</p>
@@ -4285,6 +4307,15 @@ def teens_page():
 {secs}
 
 {DISC_SEARCH}
+
+<h2 id="maedchen">Wichtelgeschenke für Mädchen (13, 14, 15 Jahre)</h2>
+<p>Bei Mädchen zwischen 13 und 15 kommen Dinge für das eigene Zimmer und für die Schule besonders gut an: LED-Streifen oder eine Lichterkette mit Fotoklammern für die Fotowand, Scrunchies, eine Kosmetiktasche für die Klassenfahrt, ein Bullet Journal mit Washi-Tape oder ein Sticker-Set für Laptop und Trinkflasche. Wer eine Sofortbildkamera hat, freut sich über Instax-Mini-Film.</p>
+
+<h2 id="jungen">Wichtelgeschenke für Jungen (13 bis 16 Jahre)</h2>
+<p>Für Jungen zwischen 13 und 16 passen Technik und Spiele: ein Mini-Bluetooth-Lautsprecher, eine kleine Powerbank für den Schultag, eine Handyhalterung fürs Bett, ein Speed Cube zum Knobeln oder ein Kartenspiel wie Exploding Kittens für den Abend mit Freunden. Eine Beanie-Mütze oder lustige Socken mit Motiv gehen immer.</p>
+
+<h2 id="budget">Teenager-Wichtelgeschenke bis 5 und bis 10 Euro</h2>
+<p>Für die Klasse reicht oft ein kleines Budget. <b>Um 5 Euro:</b> Scrunchies oder eine kleine Nascherei. <b>Bis 10 Euro:</b> ein Sticker-Set, Washi-Tape, Kartenspiele wie UNO Flip oder Halt mal kurz, ein Skizzenbuch oder Fineliner. Preise schwanken, bitte beim Kauf kurz prüfen. Mehr kleine Ideen gibt es bei den <a href="/wichtelgeschenke-unter-5-euro/">Wichtelgeschenken unter 5 Euro</a> und <a href="/wichtelgeschenke-unter-10-euro/">unter 10 Euro</a>.</p>
 
 <h2>3 Tipps für Geschenke an Jugendliche</h2>
 <ul>
@@ -4298,8 +4329,9 @@ def teens_page():
 {faq}
 {CTA}
 </article>"""
-    page(path, f'Wichtelgeschenke für Teenager: {n} Ideen für 13- bis 17-Jährige',
-         f'Wichtelgeschenke für Teenager: {n} Ideen von Technik über Zimmer-Deko bis Spiele und Kreatives – für Familie und Schulklasse, mit Tipps fürs Budget.',
+    # 09.12. (Marketing): Google „wichtelgeschenk mädchen 13/14 jahre“, „junge 13 bis 16 jahre“ Platz 7 bis 9 → Mädchen/Jungen + Alter in Titel und H2
+    page(path, f'Wichtelgeschenke für Teenager: {n} Ideen für Mädchen & Jungen (13 bis 17)',
+         f'Wichtelgeschenke für Teenager: {n} Ideen für Mädchen und Jungen von 13 bis 17 Jahren. Technik, Zimmer-Deko, Spiele und Kreatives, auch bis 5 und 10 Euro.',
          body, crumb='Wichtelgeschenke für Teenager', playful=True, extra=ld(faq_ld))
 
 

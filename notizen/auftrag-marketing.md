@@ -124,3 +124,12 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 3. Tonis Ok zur Laterne.
 4. Storefront-Ideenlisten: Produkte stehen in marketing/storefront-ideenlisten.md (Toni klickt selbst ein).
 - Sitzungsnamen jetzt: wichtellos-3f, video-bauen-29.
+- 08.12. spät Toni: Marketing soll RECHERCHIEREN, wie Leute auf den Link klicken (keine Musik, keine Produkte, keine Geschenke in Posts). Ergebnis + Plan: marketing/plan-klicks-social.md. Business Suite kann kein Kommentar-zu-DM (selbst geprüft) → ManyChat nötig, Toni entscheidet. Amazon-Produkte im Reel nur USA; Produkt-URL im Reel (App) geht.
+
+### 09.12. vormittags (Marketing, Sitzung marketing-fc)
+- Sitzungsnamen jetzt: **wichtellos-53, video-bauen-84** (CLAUDE.md nennt noch alte Namen).
+- Nachtlauf 02:00 ok (813 Suchen, 0 Fehler, 897 Karten, veröffentlicht). Prüfskript: 119 Karten ohne Wort-Treffer, alles harmlose Synonyme, nichts Anstößiges. Schwach, nicht dringend: Kita-Erinnerungsbuch zeigt Abschiedsbuch für Kollegen, Gummihuhn (lustige) zeigt Hundespielzeug, Scrapbooking-Set zeigt Kleberoller.
+- Storefront-Liste (storefront-ideenlisten.md) per API neu geprüft: alle 60 lieferbar, 5 Preise angepasst. Bereit zum Einklicken durch Toni.
+- Offen bei Toni (unverändert): Reel A/B + Uhrzeit, Story-Clips 0912-s1/s2 Uhrzeiten, Laterne-Ok, Story „Reel Geschenke Link“ ungeteilt im Editor, bergfee26-Frage („Woher hast du den Kerl?“), ManyChat ja/nein.
+- 09.12. Bing Webmaster Tools geprüft (Toni): alles in Ordnung. Sitemap 57/57 ok (letzter Crawl 06.12.), robots.txt ok. Site-Explorer: 60 indiziert, 0 Fehler, 0 Warnungen, 2 ausgeschlossen (welche, nicht ermittelt, Bing-Seite zu träge). IndexNow läuft (57 URLs heute 02:24 durch Nachtlauf). Leistung 01.11.–07.12.: 655 Klicks, 19K Impressionen, Spitze 07.12. 47 Klicks. Empfehlungen: mittel „keine Backlinks von Domänen hoher Qualität“; niedrig „img ohne ALT“ auf 8 Seiten = bewusst leere alt="" bei Deko-Stickern/Favicon (korrekt), nur Spreadshop-Merchbilder auf Startseite könnten echten ALT-Text bekommen (Kleinigkeit).
+- 09.12. Toni: „alles was hilft uns nach oben zu pushen müssen wir mitnehmen“. SEO-Plan mit GSC- + Bing-Zahlen und fertigen Titeln: `marketing/SEO-HEBEL-0912.md` (Zubehör, Ausmalbilder, Teenager, Klickrate-Fixes, Weihnachtsfeier, ALT Shopbilder, Backlinks). Wartet auf Tonis Ok zu den Titeln, dann Auftrag an wichtellos-53. Messung nach 14 Tagen (~23.12.).
