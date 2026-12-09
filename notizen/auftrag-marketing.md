@@ -162,3 +162,4 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - freistellen.py nimmt jetzt auch NAME=Pfad (andere Quelle).
 - 09.12.: Das alte Design „Onni steht“ (32aadba80a9fb805) ist auf Tonis ausdrücklichen Wunsch endgültig gelöscht. Im Partnerbereich sind jetzt 55 Designs.
 - NEU Toni 09.12.: Der Shop soll MANUELL aufgebaut werden, mit von Hand gewählten Produkten, Farben und Motiven je Produkt, statt Express-Erstellung. Damit ist die Express-Entscheidung vom 08.12. hinfällig. Plan mit Toni abstimmen, bevor etwas umgebaut wird.
+- Toni 09.12.: Dunkle Produkte sind erlaubt, die Farben werden für jedes Motiv einzeln festgelegt (Entscheidung vom 08.12. „nur hell“ aufgehoben). Vorschlag für Produkte und Farben an Toni geschickt.
