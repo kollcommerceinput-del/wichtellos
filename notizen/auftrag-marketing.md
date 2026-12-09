@@ -160,3 +160,5 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - Achtung ANFORDERUNGEN-onni-motive.md: Toni hatte am 08.12. „nur helle Produkte“ entschieden. Für Ulla per Express sind alle Farben aktiv → Toni fragen.
 - 09.12. nachmittags: **Neues „Onni steht“ live** (Quelle steht-v2-nachgefaerbt von video-bauen-84, Toni hat es abgenommen; Design 32ac2568cf2ada76, Express-Erstellung, ohne Babys, 10 Tags). **Ulla live** (Design 32ac1e72860083fc). Beide im Shop als Kunde geprüft. Altes „Onni steht“ (32aadba80a9fb805) ist Entwurf und nicht mehr im Shop. Toni will es gelöscht haben; Bestätigung zum endgültigen Löschen angefragt.
 - freistellen.py nimmt jetzt auch NAME=Pfad (andere Quelle).
+- 09.12.: Das alte Design „Onni steht“ (32aadba80a9fb805) ist auf Tonis ausdrücklichen Wunsch endgültig gelöscht. Im Partnerbereich sind jetzt 55 Designs.
+- NEU Toni 09.12.: Der Shop soll MANUELL aufgebaut werden, mit von Hand gewählten Produkten, Farben und Motiven je Produkt, statt Express-Erstellung. Damit ist die Express-Entscheidung vom 08.12. hinfällig. Plan mit Toni abstimmen, bevor etwas umgebaut wird.
