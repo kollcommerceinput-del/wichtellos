@@ -164,3 +164,4 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - NEU Toni 09.12.: Der Shop soll MANUELL aufgebaut werden, mit von Hand gewählten Produkten, Farben und Motiven je Produkt, statt Express-Erstellung. Damit ist die Express-Entscheidung vom 08.12. hinfällig. Plan mit Toni abstimmen, bevor etwas umgebaut wird.
 - Toni 09.12.: Dunkle Produkte sind erlaubt, die Farben werden für jedes Motiv einzeln festgelegt (Entscheidung vom 08.12. „nur hell“ aufgehoben). Vorschlag für Produkte und Farben an Toni geschickt.
 - 09.12.: Preise im Shop gelesen (Partnerbereich > Shop > Preise & Rabatte > Preise im Shop). Kundenpreis = Basispreis + Marge. Vorschlag für 11 Produkte und höhere Margen an Toni geschickt, noch nichts geändert.
+- Toni 09.12.: Kundenpreise bleiben, wie sie sind. Keine Preisänderung. Komplette Produktliste (rund 400 Produktarten in 5 Kategorien) gelesen und Toni eine Übersicht geschickt; die Auswahl ist noch offen.
