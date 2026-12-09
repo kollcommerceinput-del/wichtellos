@@ -146,3 +146,4 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - FEHLT: lange Video-Fassung v4 (wie T14). In ausgabe liegt nur die alte kurze v3 (77,6 s). Neue Bilder 02b und 05a sind da und geprüft. Auftrag an video-bauen-84 am 09.12., Frist 12.12.
 - Noch nirgends geplant. Toni muss bestätigen: Uhrzeiten je Kanal, Abstimmungsfrage IG/FB, Abnahme Video v4. Danach plant wichtellos-53 alles wie bei T14.
 - video-bauen-84: Toni hatte am 08.12. „15 warte noch“ gesagt, deshalb wird v4 erst nach Tonis ausdrücklichem Ja vertont und gerendert. video-bauen-84 fragt Toni direkt.
+- Toni 09.12.: „ja ab morgen laufen wider alle um 0 Uhr“. T15 am 15.12. auf allen Kanälen um 0 Uhr. Umfrage bestätigt: „Hast du deinen Wunschzettel schon geschrieben? ✍️ Ja, ist fertig / 🤔 Noch nicht“. An wichtellos-53 weitergegeben; dort erst einplanen, wenn Toni die v4 abgenommen hat.
