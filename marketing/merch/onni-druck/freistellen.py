@@ -5,8 +5,8 @@ import sys, numpy as np
 from PIL import Image, ImageFilter, ImageEnhance
 from scipy import ndimage
 Q='onni-original/quelle-flow/'
-def bauen(name, sat=1.45, kon=1.08, hell=1.03):
-    rgb=np.asarray(Image.open(f'{Q}{name}_2K.jpg').convert('RGB')).astype(np.float32)
+def bauen(name, sat=1.45, kon=1.08, hell=1.03, quelle=None):
+    rgb=np.asarray(Image.open(quelle or f'{Q}{name}_2K.jpg').convert('RGB')).astype(np.float32)
     r,g,b=rgb[...,0],rgb[...,1],rgb[...,2]
     gex=g-np.maximum(r,b)
     a=np.clip(1-(gex-8)/(30-8),0,1)
@@ -61,4 +61,6 @@ def bauen(name, sat=1.45, kon=1.08, hell=1.03):
         im=im.resize((round(im.size[0]*0.95),round(im.size[1]*0.95)),Image.LANCZOS); im.save(f,optimize=True,compress_level=9)
     return im
 if __name__=='__main__':
-    for n in sys.argv[1:]: print(n, bauen(n).size)
+    for n in sys.argv[1:]:
+        name,_,q=n.partition('=')   # NAME oder NAME=Pfad/zur/quelle.jpg
+        print(name, bauen(name, quelle=q or None).size)

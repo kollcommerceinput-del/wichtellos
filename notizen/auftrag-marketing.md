@@ -158,3 +158,5 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - **„Onni steht“ (altes, mattes Motiv) auf Tonis Wunsch aus dem Spreadshop genommen.** Nur auf Entwurf gestellt, nicht gelöscht.
 - Shop-Ansicht für Kunden aktualisiert sich verzögert, Prüfung läuft.
 - Achtung ANFORDERUNGEN-onni-motive.md: Toni hatte am 08.12. „nur helle Produkte“ entschieden. Für Ulla per Express sind alle Farben aktiv → Toni fragen.
+- 09.12. nachmittags: **Neues „Onni steht“ live** (Quelle steht-v2-nachgefaerbt von video-bauen-84, Toni hat es abgenommen; Design 32ac2568cf2ada76, Express-Erstellung, ohne Babys, 10 Tags). **Ulla live** (Design 32ac1e72860083fc). Beide im Shop als Kunde geprüft. Altes „Onni steht“ (32aadba80a9fb805) ist Entwurf und nicht mehr im Shop. Toni will es gelöscht haben; Bestätigung zum endgültigen Löschen angefragt.
+- freistellen.py nimmt jetzt auch NAME=Pfad (andere Quelle).
