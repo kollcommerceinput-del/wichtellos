@@ -1107,3 +1107,8 @@ table.vergleich tbody th { font-weight: 700; }
 .idea.pk .alt-link a { font-weight: 400; margin: 0; padding: 4px 0; }
 .idea.pk .pk-knopf { margin: 0; }
 .idea.pk .pk-bild { padding: 0; }
+/* Ergebnis-Seite: Weihnachtsgeschenke-Kasten + Shop-Frist (10.12., Toni) */
+.gift-teaser-result { margin: 14px 0; }
+.gift-teaser .gt-shop { margin: 12px 0 0; font-size: .92em; }
+.gift-teaser .gt-shop a { color: #1f6f4a; font-weight: 700; }
+.shop-hint-bis { display: block; margin-top: 4px; color: #1f6f4a; }

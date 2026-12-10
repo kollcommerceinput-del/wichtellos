@@ -1,0 +1,153 @@
+/* Onnis Geschenkefinder, TESTSEITE (Toni 10.12.). Nur Klassen mit of-Präfix, damit nichts auf andere Seiten wirkt.
+   Große Schrift, große Knöpfe, Handy zuerst. Keine Bewegung bei „reduzierte Bewegung“. */
+.of-seite { --of-rot: #c62828; --of-gruen: #1f6f4a; --of-rand: #eadfd3; --of-creme: #fff8f0; font-size: 1.08rem; }
+.of-testhinweis { background: #fff3cd; border: 2px dashed #d4a017; border-radius: 12px; padding: 8px 12px; font-size: .9em; }
+.of { background: var(--of-creme); border: 1px solid var(--of-rand); border-radius: 22px; padding: 16px; margin: 16px 0 24px; }
+
+/* Onni mit Sprechblase */
+.of-onni { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.of-onni-figur { flex: none; width: 104px; height: 104px; padding: 0; border: 0; background: none; cursor: pointer; border-radius: 50%; }
+.of-onni-figur:focus-visible { outline: 3px solid var(--of-gruen); outline-offset: 2px; }
+.of-blase { position: relative; margin: 0; background: #fff; border: 2px solid var(--of-rand); border-radius: 18px; padding: 10px 14px; font-size: 1.02em; line-height: 1.4; }
+.of-blase::before { content: ''; position: absolute; left: -10px; top: 50%; margin-top: -8px; border: 8px solid transparent; border-right-color: var(--of-rand); border-left: 0; }
+
+/* Bilder/Videos von Onni; Platzhalter gestrichelt */
+.of-media { position: relative; margin: 0; width: 100%; height: 100%; }
+.of-media img, .of-media video { display: block; width: 100%; height: 100%; object-fit: contain; border-radius: 16px; }
+.of-media.of-ph { border: 2px dashed #b9a99c; border-radius: 16px; background: #fff; display: flex; align-items: center; justify-content: center; }
+.of-media.of-ph img { width: 80%; height: 80%; }
+.of-media .of-ph-emoji { font-size: 2.6em; }
+.of-media .of-ph-text { position: absolute; left: 2px; right: 2px; bottom: 2px; font-size: 10px; line-height: 1.1; text-align: center; color: #6b5a50; background: #fffc; border-radius: 6px; }
+
+/* Kopfzeile mit Fortschritt und Sack */
+.of-kopf { display: flex; align-items: center; gap: 12px; margin: 4px 0 12px; }
+.of-fortschritt { flex: 1; display: flex; gap: 6px; }
+.of-fortschritt i { flex: 1; height: 7px; border-radius: 4px; background: var(--of-rand); }
+.of-fortschritt i.an { background: var(--of-rot); }
+.of-sack-knopf { flex: none; min-height: 48px; border: 2px solid var(--of-rand); background: #fff; border-radius: 999px; padding: 6px 14px; font: inherit; font-weight: 700; cursor: pointer; }
+.of-sack-knopf b { background: var(--of-rot); color: #fff; border-radius: 999px; padding: 1px 8px; margin-left: 4px; }
+.of-sack-knopf.of-hupf { animation: of-hupf .5s; }
+
+/* Fragen */
+.of-frage h2 { font-size: 1.4em; margin: 6px 0 12px; }
+.of-frage h3 { font-size: 1.15em; margin: 18px 0 10px; }
+.of-frage h2:focus, .of-ergebnis h2:focus { outline: none; }
+.of-karten { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; }
+@media (min-width: 620px) { .of-karten { grid-template-columns: repeat(4, 1fr); } }
+.of-karte { min-height: 76px; border: 2px solid var(--of-rand); background: #fff; border-radius: 16px; padding: 10px 8px; font: inherit; font-weight: 700;
+  font-size: 1.05em; color: inherit; cursor: pointer; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; }
+.of-karte span { font-size: 1.6em; line-height: 1.1; }
+.of-karte:hover { border-color: #d8c3b3; }
+.of-karte:focus-visible, .of-chip:focus-visible, .of-btn:focus-visible { outline: 3px solid var(--of-gruen); outline-offset: 2px; }
+.of-karte[aria-pressed="true"] { border-color: var(--of-rot); background: #fff1ee; }
+.of-karte.of-breit { grid-column: 1 / -1; min-height: 60px; flex-direction: row; gap: 8px; }
+.of-chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.of-chip { min-height: 48px; border: 2px solid var(--of-rand); background: #fff; border-radius: 999px; padding: 8px 15px; font: inherit; color: inherit; cursor: pointer; }
+.of-chip[aria-pressed="true"] { border-color: var(--of-gruen); background: #eaf6ef; font-weight: 700; }
+.of-btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 54px; border: 0; border-radius: 14px; padding: 12px 18px;
+  font: inherit; font-weight: 700; cursor: pointer; text-decoration: none; text-align: center; }
+.of-btn-rot { background: var(--of-rot); color: #fff; width: 100%; font-size: 1.12em; margin-top: 14px; }
+.of-btn-hell { background: #fbeee4; color: #2b211c; }
+.of-unten { display: flex; justify-content: space-between; align-items: center; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.of-link { background: none; border: 0; font: inherit; color: var(--of-gruen); text-decoration: underline; cursor: pointer; min-height: 44px; padding: 4px; }
+.of-klein { font-size: .9em; color: #6b5a50; }
+
+/* Auspacken */
+.of-auspacken { text-align: center; padding: 10px 0; }
+.of-auspacken .of-media { width: min(320px, 80vw); height: min(320px, 80vw); margin: 0 auto; }
+.of-auspacken p { font-weight: 700; }
+
+/* Ergebnis */
+.of-ergebnis h2 { font-size: 1.35em; margin: 4px 0 12px; }
+.of-ideen { display: grid; gap: 14px; }
+@media (min-width: 900px) { .of-ideen { grid-template-columns: repeat(3, 1fr); } }
+.of-idee { position: relative; background: #fff; border: 2px solid #f2c400; border-radius: 18px; padding: 14px; display: flex; flex-direction: column; }
+.of-idee h3 { font-size: 1.15em; margin: 0 0 4px; padding-right: 50px; }
+.of-idee > p { margin: 0 0 6px; }
+.of-weil { background: #eaf6ef; border-radius: 10px; padding: 7px 10px; margin: 6px 0 10px !important; }
+.of-herz { position: absolute; top: 8px; right: 8px; width: 48px; height: 48px; border: 0; background: none; font-size: 1.7em; cursor: pointer; border-radius: 50%; }
+.of-herz:focus-visible { outline: 3px solid var(--of-gruen); }
+.of-amazon { background: var(--of-rot); color: #fff !important; width: 100%; margin-top: auto; }
+.of-werbung { font-size: .82em; color: #6b5a50; margin: 6px 0 0; text-align: center; }
+.of-passt { margin-top: 10px; border-top: 1px dashed var(--of-rand); padding-top: 8px; }
+.of-passt > span { font-size: .9em; color: #6b5a50; display: block; margin-bottom: 4px; }
+.of-passt .of-chip { min-height: 44px; font-size: .92em; padding: 6px 12px; }
+.of-reihe { display: flex; gap: 10px; margin-top: 14px; flex-wrap: wrap; }
+.of-reihe .of-btn { flex: 1 1 200px; }
+.of-tipp { display: flex; gap: 12px; align-items: flex-start; background: #2e4b3c; color: #fff; border-radius: 18px; padding: 14px; margin-top: 16px; }
+.of-tipp .of-media { flex: none; width: 84px; height: 84px; }
+.of-tipp h3 { margin: 0 0 4px; color: #fff; }
+.of-tipp p { margin: 0 0 8px; }
+.of-tipp .of-werbung { color: #cfe; text-align: left; }
+.of-tipp .of-amazon { width: auto; }
+.of-leer { text-align: center; }
+.of-leer .of-media { width: 160px; height: 160px; margin: 0 auto 8px; }
+.of-abschied { margin-top: 18px; background: #fff; border: 1px solid var(--of-rand); border-radius: 16px; padding: 12px 14px; }
+.of-abschied p { margin: 0; }
+
+/* Sack */
+.of-sack h2 { display: flex; align-items: center; gap: 10px; font-size: 1.35em; margin: 4px 0 10px; }
+.of-sack h2 .of-media { width: 72px; height: 72px; }
+.of-sack ul { list-style: none; padding: 0; margin: 0 0 12px; }
+.of-sack li { background: #fff; border: 1px solid var(--of-rand); border-radius: 14px; padding: 10px 12px; margin-bottom: 8px; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+.of-sack li b { flex: 1 1 60%; }
+.of-sack li small { color: var(--of-gruen); }
+.of-sack li .of-btn { min-height: 44px; padding: 6px 12px; font-size: .92em; }
+
+/* Gönn dir selbst was */
+.of-goenn { background: #f4f1fb; border: 1px solid #ddd3f3; border-radius: 18px; padding: 14px 16px; margin: 8px 0 24px; }
+.of-goenn h2 { margin-top: 0; }
+.of-goenn-liste { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
+@media (min-width: 620px) { .of-goenn-liste { grid-template-columns: 1fr 1fr; } }
+.of-goenn-liste a { display: grid; grid-template-columns: 40px 1fr; align-items: center; column-gap: 8px; background: #fff; border-radius: 14px; padding: 10px 12px;
+  text-decoration: none; color: inherit; border: 1px solid #ddd3f3; min-height: 56px; }
+.of-goenn-liste span { grid-row: span 2; font-size: 1.6em; }
+.of-goenn-liste small { color: #6b5a50; }
+.of-goenn .of-werbung { text-align: left; }
+.of-faq { border-bottom: 1px solid var(--of-rand); padding: 10px 0; }
+.of-faq summary { font-weight: 700; cursor: pointer; min-height: 32px; }
+
+/* Bewegung: nur wenn erlaubt */
+@media (prefers-reduced-motion: no-preference) {
+  .of-wackeln { animation: of-wackeln .6s; }
+  .of-idee.of-neu { animation: of-auspack .55s both; }
+  .of-idee.of-neu:nth-child(2) { animation-delay: .15s; }
+  .of-idee.of-neu:nth-child(3) { animation-delay: .3s; }
+  .of-auspacken .of-ph img { animation: of-wackeln 1s infinite; }
+}
+@keyframes of-wackeln { 0%, 100% { transform: rotate(0); } 25% { transform: rotate(-6deg); } 75% { transform: rotate(6deg); } }
+@keyframes of-auspack { from { opacity: 0; transform: translateY(14px) scale(.94); } to { opacity: 1; transform: none; } }
+@keyframes of-hupf { 50% { transform: scale(1.15); } }
+
+/* Umschalter, Direkt-Suche, Produktbild, Hinweise (Toni 10.12.: „bau das richtig“) */
+.of-tabs { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; background: #fff; border: 1px solid var(--of-rand); border-radius: 16px; padding: 5px; margin-bottom: 12px; }
+.of-tabs button { min-height: 50px; border: 0; border-radius: 12px; background: none; font: inherit; font-weight: 700; color: var(--of-gruen); cursor: pointer; padding: 6px 8px; }
+.of-tabs button[aria-selected="true"] { background: var(--of-gruen); color: #fff; }
+.of-tabs button:focus-visible { outline: 3px solid var(--of-rot); outline-offset: 2px; }
+.of-feld { display: block; margin: 0 0 12px; }
+.of-feld b { display: block; margin-bottom: 4px; }
+.of-feld input, .of-feld select { width: 100%; min-height: 52px; border: 2px solid var(--of-rand); border-radius: 14px; background: #fff; padding: 10px 14px; font: inherit; font-size: 1rem; color: inherit; }
+.of-feld input:focus, .of-feld select:focus { outline: none; border-color: var(--of-gruen); }
+.of-felder { display: grid; gap: 0 12px; }
+@media (min-width: 620px) { .of-felder { grid-template-columns: repeat(3, 1fr); } }
+.of-transparenz { background: #fff; border: 1px solid var(--of-rand); border-radius: 12px; padding: 8px 12px; font-size: .9em; margin: 0 0 12px; }
+@media (min-width: 620px) and (max-width: 899px) { .of-ideen { grid-template-columns: 1fr 1fr; } }
+.of-produkt { display: flex; gap: 10px; align-items: center; text-decoration: none; color: #6b5a50; font-size: .85em; line-height: 1.3; margin: 0 0 6px; }
+.of-produkt img { flex: none; width: 96px; height: 96px; object-fit: contain; background: #fff; border-radius: 10px; }
+.of-preis { margin: 0 0 8px !important; }
+.of-preis b { font-size: 1.2em; color: var(--of-gruen); }
+.of-preis small { display: block; color: #6b5a50; font-size: .8em; }
+.of-mehr { margin-top: 16px; background: #fff; border: 2px solid var(--of-gruen); border-radius: 18px; padding: 14px; text-align: center; }
+.of-mehr p { margin: 0 0 4px; }
+.of-mehr .of-btn { margin-top: 8px; }
+.of-rabatt { display: inline-block; background: var(--of-rot); color: #fff; font-weight: 700; border-radius: 8px; padding: 1px 8px; font-size: .95em; }
+.of-preis s { color: #6b5a50; font-size: .9em; }
+/* Produktkarte groß (Toni 10.12.: Profi-Niveau): Bild oben, volle Breite */
+.of-idee.mit-bild { padding-top: 0; overflow: hidden; }
+.of-idee .of-bild { display: block; margin: 0 -14px 12px; background: #fff; border-bottom: 1px solid var(--of-rand); }
+.of-idee .of-bild img { display: block; width: 100%; height: 220px; object-fit: contain; padding: 12px; box-sizing: border-box; }
+.of-idee.mit-bild .of-herz { background: #fffd; box-shadow: 0 1px 4px #0002; }
+.of-idee.mit-bild .of-rabatt-ecke { position: absolute; top: 10px; left: 10px; background: var(--of-rot); color: #fff; font-weight: 700; border-radius: 10px; padding: 3px 10px; }
+.of-produktname { font-size: .85em; color: #6b5a50; line-height: 1.3; margin: 0 0 6px !important; }
+.of-idee.mit-bild h3 { padding-right: 0; }
+.of-ideen { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)) !important; }

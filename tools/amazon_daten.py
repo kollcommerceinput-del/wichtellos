@@ -14,7 +14,8 @@ sys.path.insert(0, str(ROOT / 'marketing'))
 import creators_api as ca  # noqa: E402
 
 DATEI = ROOT / 'amazon-daten.json'
-RES = ['itemInfo.title', 'images.primary.large', 'offersV2.listings.price', 'browseNodeInfo.websiteSalesRank']
+RES = ['itemInfo.title', 'images.primary.large', 'offersV2.listings.price', 'browseNodeInfo.websiteSalesRank',
+       'offersV2.listings.availability', 'offersV2.listings.isBuyBoxWinner', 'offersV2.listings.dealDetails']  # 10.12.: lieferbar + Rabatt
 KARTE = re.compile(r'<div class="idea(?: [^"]*)?"[^>]*>\n(.*?)\n</div>', re.S)  # nicht „idea-grid“; auch schon angereicherte Karten (data-amazon bleibt im „weitere Modelle“-Link)
 
 
@@ -45,21 +46,36 @@ def sammeln(web):
 
 def produkt(it):
     img = it.get('images', {}).get('primary', {}).get('large', {}).get('url')
-    preis = betrag = None
-    for l in it.get('offersV2', {}).get('listings', []):
-        m = l.get('price', {}).get('money', {})
-        preis, betrag = m.get('displayAmount', preis), m.get('amount', betrag)
-    if not (img and preis):
+    # 10.12.: Angebot für alle nehmen (Buy-Box zuerst, nie „nur für Prime“); vorher wurde das LETZTE Angebot genommen
+    ls = [l for l in it.get('offersV2', {}).get('listings', []) if (l.get('dealDetails') or {}).get('accessType') != 'PRIME_EXCLUSIVE']
+    ls.sort(key=lambda l: not l.get('isBuyBoxWinner'))
+    l = next((x for x in ls if (x.get('price') or {}).get('money', {}).get('displayAmount')), None)
+    if not (img and l):
         return None
-    return {'asin': it.get('asin'), 'url': it.get('detailPageURL'), 'img': img, 'preis': preis, 'betrag': betrag,
-            'rang': (it.get('browseNodeInfo', {}).get('websiteSalesRank') or {}).get('salesRank') or 10 ** 9,
-            'titel': it.get('itemInfo', {}).get('title', {}).get('displayValue', '')}
+    pr = l['price']
+    m = pr['money']
+    verf = (l.get('availability') or {}).get('type')
+    if verf and verf != 'IN_STOCK':
+        return None  # ausverkauft/vorbestellbar: heute nicht zeigen; morgen wird neu abgefragt (Toni 10.12.: ausblenden, nicht löschen)
+    d = {'asin': it.get('asin'), 'url': it.get('detailPageURL'), 'img': img, 'preis': m['displayAmount'], 'betrag': m.get('amount'),
+         'rang': (it.get('browseNodeInfo', {}).get('websiteSalesRank') or {}).get('salesRank') or 10 ** 9,
+         'titel': it.get('itemInfo', {}).get('title', {}).get('displayValue', '')}
+    sv, basis = pr.get('savings') or {}, pr.get('savingBasis') or {}
+    if sv.get('percentage') and sv['percentage'] >= 5 and (basis.get('money') or {}).get('displayAmount'):
+        d.update(rabatt=sv['percentage'], statt=basis['money']['displayAmount'], statt_art=basis.get('savingBasisTypeLabel', 'Statt:'))
+    return d
 
 
 def main():
     web = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / 'website')
     ziel = Path(sys.argv[2]) if len(sys.argv) > 2 else DATEI  # amazon_nacht.py schreibt in seine Arbeitskopie
     such, asins = sammeln(web)
+    # Onnis Geschenkefinder (10.12.): alle Ideen mit Suchbegriff, Höchstpreis = „bis … €“ der Idee
+    for ij in Path(web).glob('*/ideen.json'):
+        for e in json.loads(ij.read_text(encoding='utf-8')):
+            if e[2] and not e[10]:
+                mx = str(e[4]) if e[4] < 9999 else None
+                such.setdefault(schluessel(e[2], mx), (e[2], mx))
     fest = ROOT / 'amazon-fest.json'  # feste ASINs je Suchbegriff (Marketing 08.12.)
     if fest.exists():
         asins |= {v for k, v in json.loads(fest.read_text(encoding='utf-8')).items() if not k.startswith('_')}

@@ -4628,6 +4628,177 @@ def links_page():
          body, noindex=True)
 
 
+# ---------- Onnis Geschenkefinder, TESTSEITE (Toni 10.12.) ----------
+# Versteckte Adresse: noindex, nicht in Sitemap/Suche/llms.txt, nirgends verlinkt. Eigene Dateien assets/onni-finder.css|js,
+# Ideen in finder_ideen.py → <Testordner>/ideen.json. Menü, style.css, site.js und andere Seiten bleiben unberührt.
+# Umschalten auf die echte Adresse, Menü-Knopf und 301 der alten Adressen erst nach Tonis Freigabe.
+FINDER_TEST_PFAD = '/finder-vorschau-q7m/'
+# Eigene Tracking-ID nur für den Finder (Toni 10.12., im PartnerNet anlegen) – leer = AMAZON_TAG. So zeigt das PartnerNet, was der Finder verdient.
+FINDER_TAG = 'wichtellosfinder-21'
+FINDER_MEDIEN = '/fotos/onni-finder/'  # Tonis Bilder/Videos (Rohdateien: marketing/finder-konzept/onni-medien/roh/)
+# Schlüssel: (Bild, Video oder '', Schleife?, Platzhalter-Bild, Dateiname für den Platzhalter-Hinweis)
+FINDER_MEDIA = {
+    'hallo': ('onni-hallo.webp', 'onni-hallo.mp4', True, '/fotos/onni/sticker-winkt.webp', 'Begrüßung, Onni winkt'),
+    'gruebelt': ('onni-gruebelt.webp', '', False, '', 'Onni grübelt'),
+    'daumen': ('onni-daumen.webp', '', False, '/fotos/onni/sticker-daumen.webp', 'Daumen hoch'),
+    'auspacken': ('onni-auspacken.webp', 'onni-auspacken.mp4', False, '/fotos/onni/sticker-geschenk.webp', 'Auspacken'),
+    'geheimtipp': ('onni-geheimtipp.webp', '', False, '/fotos/onni/sticker-psst.webp', 'Geheimtipp, Psst'),
+    'schulterzucken': ('onni-schulterzucken.webp', '', False, '', 'Nichts gefunden, Schulterzucken'),
+    'sack0': ('onni-sack-leer.webp', '', False, '', 'Geschenkesack leer'),
+    'sack1': ('onni-sack-halb.webp', '', False, '', 'Geschenkesack halb voll'),
+    'sack2': ('onni-sack-voll.webp', '', False, '', 'Geschenkesack voll'),
+}
+# (Schlüssel, Karte, Emoji, Name im „weil“, „für …“, Mehrzahl?, passende Daten-Schlüssel, Onnis Satz) – keine Gedankenstriche (Toni 10.12.)
+FINDER_PERSONEN = [
+    ('oma', 'Oma', '👵', 'Oma', 'Oma', 0, 'oma', 'Omas sind die Besten! Meine strickt mir jedes Jahr einen neuen Schal.'),
+    ('opa', 'Opa', '👴', 'Opa', 'Opa', 0, 'opa', 'Opas haben immer eine Geschichte parat. Da finden wir was Schönes.'),
+    ('mama', 'Mama', '👩', 'Mama', 'Mama', 0, 'mama', 'Für Mama gebe ich mir besonders viel Mühe.'),
+    ('papa', 'Papa', '👨', 'Papa', 'Papa', 0, 'papa', 'Papas sagen immer, sie brauchen nichts. Stimmt aber nie.'),
+    ('partnerin', 'Partnerin', '💕', 'deine Partnerin', 'deine Partnerin', 0, 'partner frau', 'Für dein Herzblatt? Da wird mir ganz warm unter der Mütze.'),
+    ('partner', 'Partner', '💙', 'dein Partner', 'deinen Partner', 0, 'partner mann', 'Für dein Herzblatt? Da wird mir ganz warm unter der Mütze.'),
+    ('freundin', 'Freundin', '🌸', 'deine Freundin', 'deine Freundin', 0, 'freund frau', 'Gute Freundinnen verdienen gute Geschenke. Los geht es!'),
+    ('freund', 'Freund', '🤝', 'dein Freund', 'deinen Freund', 0, 'freund mann', 'Gute Freunde verdienen gute Geschenke. Los geht es!'),
+    ('kollegin', 'Kollegin', '💼', 'deine Kollegin', 'deine Kollegin', 0, 'kollege', 'Fürs Büro also. Nicht zu persönlich, aber mit Herz.'),
+    ('kollege', 'Kollege', '🗂️', 'dein Kollege', 'deinen Kollegen', 0, 'kollege', 'Fürs Büro also. Nicht zu persönlich, aber mit Herz.'),
+    ('teen', 'Teenager', '🎧', 'dein Teenager', 'deinen Teenager', 0, 'teen', 'Teenager sind schwierig? Keine Sorge, ich kenne ein paar Tricks.'),
+    ('kind', 'Kind', '🧸', 'das Kind', 'das Kind', 0, 'kind', 'Für ein Kind! Darin bin ich als Wichtel echter Profi.'),
+    ('paar', 'Paar', '💑', 'die beiden', 'die beiden', 1, 'paar', 'Gleich zwei auf einmal, das wird ein Doppelpack Freude.'),
+    ('wichtel', 'Wichtel-Partner', '🎁', 'dein Wichtel', 'deinen Wichtel', 0, 'frau mann freund kollege', 'Ein Wichtelgeschenk! Mein Lieblingsthema.'),
+    ('gastgeber', 'Gastgeber', '🕯️', 'die Gastgeber', 'die Gastgeber', 1, 'frau mann paar mama papa oma opa freund kollege', 'Ein Mitbringsel? Kleine Dinge machen oft die größte Freude.'),
+]
+# Interesse → (Einzahl, Mehrzahl) für „Weil Oma gern liest …“
+FINDER_MAG_SATZ = {
+    'genuss': ('gern genießt', 'gern genießen'), 'gemuetlich': ('es gern gemütlich hat', 'es gern gemütlich haben'),
+    'kreativ': ('gern kreativ ist', 'gern kreativ sind'), 'technik': ('Technik liebt', 'Technik lieben'),
+    'draussen': ('gern draußen ist', 'gern draußen sind'), 'garten': ('gern im Garten werkelt', 'gern im Garten werkeln'),
+    'lesen': ('gern liest', 'gern lesen'), 'spiele': ('gern spielt und rätselt', 'gern spielen und rätseln'),
+    'lustig': ('gern lacht', 'gern lachen'), 'beauty': ('sich gern verwöhnen lässt', 'sich gern verwöhnen lassen'),
+    'erlebnis': ('gern etwas erlebt', 'gern etwas erleben'), 'reisen': ('gern verreist', 'gern verreisen'),
+    'gaming': ('gern zockt', 'gern zocken'), 'kaffee': ('Kaffee oder Tee liebt', 'Kaffee oder Tee lieben'),
+    'kochen': ('gern kocht und backt', 'gern kochen und backen'), 'musik': ('Musik liebt', 'Musik lieben'),
+    'fitness': ('gern Sport macht', 'gern Sport machen'), 'fan': ('für Fußball schwärmt', 'für Fußball schwärmen'),
+    'tiere': ('Tiere liebt', 'Tiere lieben'), 'heimwerken': ('gern heimwerkt', 'gern heimwerken'),
+    'foto': ('gern fotografiert', 'gern fotografieren'), 'mode': ('Mode und Schmuck mag', 'Mode und Schmuck mögen'),
+    'fahrzeug': ('gern mit Auto, Motorrad oder Rad unterwegs ist', 'gern mit Auto, Motorrad oder Rad unterwegs sind'),
+    'buero': ('viel am Schreibtisch sitzt', 'viel am Schreibtisch sitzen'),
+    # Zusatz-Interessen (finder_ideen.EXTRA_MAG, 10.12.)
+    'tv': ('gern Filme und Serien schaut', 'gern Filme und Serien schauen'), 'pc': ('viel am Computer sitzt', 'viel am Computer sitzen'),
+    'handy': ('das Handy immer dabei hat', 'das Handy immer dabei haben'), 'suess': ('gern nascht', 'gern naschen'),
+    'grillen': ('gern grillt', 'gern grillen'), 'wein': ('gern mal anstößt', 'gern mal anstoßen'),
+    'deko': ('es zu Hause schön haben mag', 'es zu Hause schön haben mögen'), 'schlaf': ('gern entspannt', 'gern entspannen'),
+    'yoga': ('Ruhe und Yoga mag', 'Ruhe und Yoga mögen'), 'camping': ('gern zeltet und wandert', 'gern zelten und wandern'),
+    'sterne': ('gern in den Sternenhimmel schaut', 'gern in den Sternenhimmel schauen'),
+}
+FINDER_ARTEN = [
+    ('nuetzlich', '🛠️', 'Nützlich', 'es nützlich sein soll'), ('lustig', '😂', 'Lustig', 'es lustig sein soll'),
+    ('erlebnis', '🎟️', 'Erlebnis', 'ein Erlebnis mehr zählt als ein Ding'), ('selbst', '✂️', 'Selbst gemacht', 'Selbstgemachtes von Herzen kommt'),
+    ('schnell', '⏰', 'Muss schnell gehen', 'es schnell gehen muss'),
+]
+FINDER_FAQ = [
+    ('Wie findet Onni passende Geschenke?', 'Du beantwortest bis zu vier kurze Fragen: für wen, Anlass und Budget, Interessen und Art des Geschenks. '
+     'Onni sucht dann aus über 1.600 handverlesenen Ideen die heraus, die wirklich passen, und sagt dir zu jeder, warum.'),
+    ('Kostet der Geschenkefinder etwas?', 'Nein. Der Geschenkefinder ist kostenlos und ohne Anmeldung. Deine Antworten bleiben in deinem Browser.'),
+    ('Warum stehen keine Preise bei den Ideen?', 'Preise ändern sich ständig. Onni zeigt dir deshalb die passende Suche bei Amazon, gefiltert auf dein Budget. '
+     'Dort siehst du den aktuellen Preis.'),
+    ('Was ist Onnis Geschenkesack?', 'Tippe bei einer Idee auf das Herz, dann landet sie in Onnis Sack. Den Sack kannst du als Link teilen, '
+     'zum Beispiel mit Geschwistern: Wer schenkt was?'),
+    ('Verdient WichtelLos an den Links?', 'Ja. Die Amazon-Knöpfe sind Werbung (Affiliate-Links). Kaufst du darüber, bekommen wir eine kleine Provision. '
+     'Für dich ändert sich der Preis nicht. Damit bleibt die Wichtel-Auslosung kostenlos.'),
+]
+
+
+def finder_test_page():
+    from finder_ideen import export as finder_export, STUFEN, GOENN, FINDER_MAG
+    from geschenke import ANLAESSE, ANL_HART
+    import hashlib
+    roh = finder_export()
+    # Bild + Preis aus der Creators API (amazon-daten.json, nachts 02:00), nur wenn höchstens 24 Std. alt; JS prüft das Alter noch einmal
+    from datetime import datetime, timedelta, timezone
+    stand_iso, stand_text, n_prod = '', '', 0
+    if AMAZON_DATEN.exists():
+        ad = json.loads(AMAZON_DATEN.read_text(encoding='utf-8'))
+        zeit = datetime.fromisoformat(ad['stand'])
+        if datetime.now(timezone.utc) - zeit <= timedelta(hours=24):
+            stand_iso, stand_text = ad['stand'], _berlin(zeit).strftime('%d.%m.%Y, %H:%M')
+            for e in roh:
+                mx = str(e[4]) if e[4] < 9999 else ''
+                treffer = [x for x in ad['suche'].get(f'{e[2]}|{mx}', []) or ad['suche'].get(e[2] + '|', []) if x.get('img') and x.get('preis')]
+                # Passt das Produkt? Mind. ein Suchwort (Stamm) muss im Amazon-Titel stehen; Gutscheine nur als Suchlink (Toni 10.12.)
+                woerter = [w[:max(4, len(w) - 2)] for w in re.findall(r'\w{4,}', e[2].lower())]
+                treffer = [x for x in treffer if any(w in x['titel'].lower() for w in woerter)]
+                if re.search(r'gutschein|erlebnis', e[0].lower()):
+                    treffer = []
+                if treffer and not e[10]:
+                    x = treffer[0]
+                    url = re.sub(r'([?&]tag=)[^&]+', r'\g<1>' + (FINDER_TAG or AMAZON_TAG), x['url'])
+                    pr = {'url': url, 'img': x['img'], 'preis': x['preis'], 'betrag': x['betrag'], 'titel': x['titel']}
+                    if x.get('rabatt'):
+                        pr.update(rabatt=x['rabatt'], statt=x['statt'], statt_art=x.get('statt_art', 'Statt:'))
+                    e.append(pr)
+                    n_prod += 1
+    print(f'Geschenkefinder: {len(roh)} Ideen, {n_prod} mit Produktbild/Preis')
+    daten = json.dumps(roh, ensure_ascii=False, separators=(',', ':'))
+    ordner = OUT / FINDER_TEST_PFAD.strip('/')
+    ordner.mkdir(parents=True, exist_ok=True)
+    (ordner / 'ideen.json').write_text(daten, encoding='utf-8')
+    n_ideen = len(json.loads(daten))
+    cfg = {
+        'src': FINDER_TEST_PFAD + 'ideen.json?v=' + hashlib.md5(daten.encode('utf-8')).hexdigest()[:8],
+        'tag': FINDER_TAG or AMAZON_TAG, 'stufen': STUFEN, 'hart': ANL_HART,
+        'anlaesse': ANLAESSE, 'mag': FINDER_MAG, 'magSatz': FINDER_MAG_SATZ, 'arten': FINDER_ARTEN,
+        'personen': FINDER_PERSONEN,
+        'media': {k: {'bild': FINDER_MEDIEN + b, 'video': (FINDER_MEDIEN + v) if v else '', 'loop': loop, 'ph': ph, 'name': name}
+                  for k, (b, v, loop, ph, name) in FINDER_MEDIA.items()},
+        'tiktok': 'https://www.tiktok.com/@wichtellos',
+        'stand': stand_iso, 'standText': stand_text,
+    }
+    cfg_json = json.dumps(cfg, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    goenn = ''.join(f'<li><a href="{esc(u)}?tag={FINDER_TAG or AMAZON_TAG}" rel="sponsored nofollow noopener" target="_blank"><span>{e}</span>'
+                    f'<b>{esc(t)}</b><small>{esc(d)}</small></a></li>' for e, t, d, u in GOENN)
+    faq = '\n'.join(f'<details class="of-faq"><summary>{esc(q)}</summary><p>{esc(a)}</p></details>' for q, a in FINDER_FAQ)
+    faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FINDER_FAQ]}
+    body = f'''<article class="of-seite">
+<p class="of-testhinweis">🔧 Testseite, nur für Toni. Nicht verlinkt, nicht bei Google.</p>
+<h1>Onnis Geschenkefinder</h1>
+<p class="lead">Keine Idee? Onni hilft dir! Vier kurze Fragen oder ein Stichwort wie „Oma backt gerne“, dann packt er dir passende Geschenke aus, jeweils mit dem Grund, warum sie passen. Für Oma, Kollegen, Teenager und alle anderen, für jedes Budget und jeden Anlass.</p>
+<div id="of" class="of" data-finder>
+<script type="application/json">{cfg_json}</script>
+<div class="of-onni" id="of-onni">
+  <button type="button" class="of-onni-figur" id="of-figur" aria-label="Onni antippen"></button>
+  <p class="of-blase" id="of-blase" aria-live="polite">Hallo, ich bin Onni! Ein paar Fragen, dann packe ich dir drei passende Ideen aus.</p>
+</div>
+<div class="of-tabs" role="tablist" aria-label="Suchart wählen">
+  <button type="button" role="tab" data-modus="schritt" aria-selected="true">🧭 Schritt für Schritt</button>
+  <button type="button" role="tab" data-modus="direkt" aria-selected="false">🔎 Direkt suchen</button>
+</div>
+<div class="of-kopf">
+  <div class="of-fortschritt" id="of-fortschritt" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+  <button type="button" class="of-sack-knopf" id="of-sack-knopf" aria-label="Onnis Geschenkesack öffnen">🎒 Sack <b id="of-sack-zahl">0</b></button>
+</div>
+<section id="of-frage" class="of-frage"><p class="of-laden">Onni sortiert seine Ideen …</p></section>
+<section id="of-auspacken" class="of-auspacken" hidden></section>
+<section id="of-ergebnis" class="of-ergebnis" hidden></section>
+<section id="of-sack" class="of-sack" hidden></section>
+<noscript><p>Der Geschenkefinder braucht JavaScript. Alternativ: <a href="/geschenke-generator/">Geschenke-Generator</a>.</p></noscript>
+</div>
+<section class="of-goenn" aria-labelledby="of-goenn-h">
+  <h2 id="of-goenn-h">☕ Und du? Gönn dir selbst was</h2>
+  <p>Nach dem Geschenke-Suchen hast du dir eine Pause verdient. Diese Angebote kannst du selbst kostenlos testen:</p>
+  <ul class="of-goenn-liste">{goenn}</ul>
+  <p class="of-werbung">Anzeige · Affiliate-Links. Es gelten die Bedingungen von Amazon.</p>
+</section>
+<h2>So funktioniert Onnis Geschenkefinder</h2>
+<p>Onni kennt {n_ideen // 100 * 100:,} handverlesene Geschenkideen für alle Anlässe, von „bis 5 €“ bis „darf mehr kosten“. Er zeigt dir nur Ideen, die zu deinen Antworten passen, und erklärt jede in einem Satz. Passt etwas nicht, sag es ihm: zu teuer, hat sie schon oder zu langweilig. Dann werden die nächsten Vorschläge besser.</p>
+<h2>Häufige Fragen</h2>
+{faq}
+<p class="of-werbung">Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
+</article>
+<script src="/assets/onni-finder.js" defer></script>'''.replace('1,600', '1.600')
+    page(FINDER_TEST_PFAD, 'Onnis Geschenkefinder | WichtelLos', 'Onnis Geschenkefinder: vier Fragen, drei passende Geschenkideen mit Begründung. Für jeden Anlass und jedes Budget.',
+         body, extra='<link rel="stylesheet" href="/assets/onni-finder.css">\n' + ld(faq_ld), noindex=True)
+
+
 def main():
     # Nur den Inhalt löschen, nicht den Ordner selbst: Läuft ein Testserver in website/, ist der Ordner gesperrt –
     # rmtree brach dann mittendrin ab und ein halb leerer Stand wurde gepusht (03.11.)
@@ -4635,7 +4806,8 @@ def main():
         for p in OUT.iterdir():
             shutil.rmtree(p) if p.is_dir() else p.unlink()
     (OUT / 'assets').mkdir(parents=True)
-    for f in ('style.css', 'finder.js', 'qrcode.js', 'gruss.js', 'wunsch.js', 'rubbel.js', 'generator.js', 'rubbellos.js'):
+    for f in ('style.css', 'finder.js', 'qrcode.js', 'gruss.js', 'wunsch.js', 'rubbel.js', 'generator.js', 'rubbellos.js',
+              'onni-finder.css', 'onni-finder.js'):  # onni-finder.* = Testseite Geschenkefinder (10.12.)
         shutil.copy(SRC / 'assets' / f, OUT / 'assets' / f)
     site_js = (SRC / 'assets' / 'site.js').read_text(encoding='utf-8')
     site_js = site_js.replace("const AMAZON_TAG = '';", f"const AMAZON_TAG = '{AMAZON_TAG}';")
@@ -4694,6 +4866,7 @@ def main():
     share_page()
     onni_geschenk_page()
     onni_verschenken_page()
+    finder_test_page()  # versteckte Testseite (10.12.)
     legal_pages()
     extras()
     amazon_karten()
