@@ -175,3 +175,4 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - 10.12.: Onni mit Keks druckfertig (final/onni-keks.png, 1734x4000, harte Maske, Sättigung 1.12 statt 1.45, sonst Keks zu orange). Hochladen auf Spreadshirt wartet auf Tonis Ok im Chat.
 - 10.12.: Toni Ok: sobald Herz von video-bauen kommt und druckfertig ist, Keks und Herz nacheinander hochladen + Produkte wie Onni steht (helle Farben). Tasse einfarbig (nur Schwarz) bei neuen Motiven weglassen.
 - 10.12.: Onni mit Keks (Design 32acac9a403a09db) veröffentlicht, 34 Produkte. Poster/Puzzle bietet Spreadshirt für Keks nicht an (Kategorie fehlt). Tasse einfarbig weggelassen. Jubel + Laterne druckfertig (da6a951, 14eda1c), Upload wartet auf Tonis Ok im Chat.
+- 10.12.: Onni mit Herz (32acacbae3a796d8) veröffentlicht, 34 Produkte (ohne Poster/Puzzle, ohne Tasse einfarbig). Lupe neu von wichtellos-53 hochgeladen (32acb82a62728a4a, Entwurf), Marketing setzt Produkte.
