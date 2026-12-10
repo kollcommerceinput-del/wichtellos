@@ -214,11 +214,13 @@
     katze: 'tiere', katzen: 'tiere', hund: 'tiere', hunde: 'tiere', tiere: 'tiere', pferde: 'tiere', heimwerker: 'heimwerken', werkelt: 'heimwerken',
     computer: 'pc', handy: 'handy', yoga: 'yoga', sterne: 'sterne', weltall: 'sterne', wellness: 'beauty', schminkt: 'beauty', rätselt: 'spiele',
     rätsel: 'spiele', spielt: 'spiele', spiele: 'spiele', puzzelt: 'spiele', schmuck: 'mode', mode: 'mode', technik: 'technik', deko: 'deko',
-    schläft: 'schlaf', gemütlich: 'gemuetlich', lustig: 'lustig', humor: 'lustig' };
+    schläft: 'schlaf', gemütlich: 'gemuetlich', lustig: 'lustig', humor: 'lustig', angeln: 'draussen', angelt: 'draussen', angler: 'draussen' };
   // Verben genauer als ihr Interesse: „backt“ soll Backen zeigen, nicht irgendwas aus Kochen & Backen
   const BONUS = { backt: 'back', backen: 'back', kocht: 'koch', strickt: 'strick', häkelt: 'häkel', näht: 'näh', töpfert: 'töpfer', grillt: 'grill',
     liest: 'buch', wandert: 'wander', zeltet: 'zelt', joggt: 'lauf', läuft: 'lauf', radelt: 'fahrrad', schaut: 'film', fotografiert: 'kamera',
     angelt: 'angel', tee: 'tee', kaffee: 'kaffee', katze: 'katze', katzen: 'katze', hund: 'hund', hunde: 'hund', fußball: 'fußball', fussball: 'fußball' };
+  // Wortanfang statt irgendwo im Wort: „angel“ soll nicht „Haarspangen“ treffen
+  const wortAnfang = (txt, w) => new RegExp(`(^|[^\\p{L}])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'iu').test(txt);
   let suchStaemme = [], suchMag = new Set(), suchBonus = [];
   const sucheVorbereiten = () => {
     suchStaemme = []; suchMag = new Set(); suchBonus = [];
@@ -228,7 +230,9 @@
       if (WER_WORT[w]) { if (!st.p && PERS[WER_WORT[w]]) st.p = PERS[WER_WORT[w]]; continue; }
       if (BONUS[w]) suchBonus.push(BONUS[w]);
       if (WORT_MAG[w]) { suchMag.add(WORT_MAG[w]); continue; }
-      const stamm = w.length > 5 ? w.slice(0, w.length - 2) : w;
+      const stamm = w.length > 5 ? w.slice(0, w.length - 1) : w;
+      // Steht das Wort direkt in genug Ideen (z. B. „Angeln“), nach dem Wort suchen statt nach dem ganzen Interesse
+      if (IDEEN.filter((i) => wortAnfang(`${i.n} ${i.q}`, stamm)).length >= 2) { suchStaemme.push(stamm); suchBonus.push(stamm); continue; }
       const mag = C.mag.find(([, t]) => t.toLowerCase().split(/[^\p{L}]+/u).some((x) => x.startsWith(stamm)));
       if (mag) suchMag.add(mag[0]); else suchStaemme.push(stamm);
     }
@@ -236,7 +240,7 @@
   const suchTreffer = (i) => {
     if (!suchStaemme.length && !suchMag.size) return 0;
     const txt = `${i.n} ${i.q}`.toLowerCase();
-    return i.m.filter((m) => suchMag.has(m)).length * 2 + suchStaemme.filter((w) => txt.includes(w)).length * 2;
+    return i.m.filter((m) => suchMag.has(m)).length * 2 + suchStaemme.filter((w) => wortAnfang(txt, w)).length * 2;
   };
 
   // ---------- Auswahl der Ideen ----------
@@ -539,10 +543,14 @@
   };
   const ausAdresse = () => {
     const a = new URLSearchParams(location.search);
-    if (![...a.keys()].some((k) => ['fuer', 'anlass', 'budget', 'mag', 'art', 'q'].includes(k))) return false;
-    if (PERS[a.get('fuer')]) st.p = PERS[a.get('fuer')];
+    if (![...a.keys()].some((k) => ['fuer', 'anlass', 'budget', 'mag', 'art', 'q', 'hobby'].includes(k))) return false;
+    // alte Links (Geschenkfinder: k1/k2/teen/adult/office, Generator: ?hobby=) weiter gültig
+    const fuer = { k1: 'kind', k2: 'kind', office: 'kollege' }[a.get('fuer')] || a.get('fuer');
+    if (PERS[fuer]) st.p = PERS[fuer];
     if (ANL[a.get('anlass')]) st.anlass = a.get('anlass');
-    if (C.stufen.includes(+a.get('budget'))) st.budget = +a.get('budget');
+    const bud = C.stufen.find((x) => x >= +a.get('budget'));
+    if (+a.get('budget') && bud) st.budget = bud;
+    if (a.get('hobby') && !a.get('q')) a.set('q', a.get('hobby'));
     (a.get('mag') || '').split(',').filter((m) => MAGN[m]).forEach((m) => st.mag.add(m));
     (a.get('art') || '').split(',').filter((r) => ART[r]).forEach((r) => st.art.add(r));
     st.q = (a.get('q') || '').slice(0, 80);

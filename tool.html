@@ -184,7 +184,7 @@
       <span><b>Noch kein Geschenk? ☕</b> Wichtel-Tassen, T-Shirts &amp; Teddys mit Spruch – aus unserem eigenen Shop. <u>Motive ansehen →</u><small class="shop-hint-bis" data-zeit-von="2026-01-01" data-zeit-bis="2026-12-20">🚚 Weihnachtsbestellungen bis 20. Dezember</small></span>
     </a>
     <!--VERPACKEN-->
-    <a id="ideas-finder" class="more-link" href="/geschenkfinder/">🔍 Im Geschenkfinder nach Alter und Interessen filtern →</a>
+    <a id="ideas-finder" class="more-link" href="/geschenke-generator/">🔍 In Onnis Geschenkefinder weitersuchen →</a>
     <a class="more-link" href="/wichtelgedichte/">✍️ Ein Wichtelgedicht für die Karte →</a>
     <a class="more-link" href="/wichtelgruss/">💌 Deinem Wichtel-Partner einen Gruß schicken →</a>
     <p class="disclosure">* Werbelinks: Kaufst du darüber ein, bekommen wir eine kleine Provision. Für dich bleibt der Preis gleich – und WichtelLos bleibt kostenlos. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
@@ -630,7 +630,7 @@
     $('#ideas-budget').textContent = isNaN(num) ? '' : `bis ${num} ${cur}`;
     $('#ideas-more').href = `/wichtelgeschenke-unter-${tier.max}-euro/`;
     $('#ideas-more').textContent = `Mehr Geschenkideen unter ${tier.max} € →`;
-    $('#ideas-finder').href = `/geschenkfinder/?budget=${tier.max}`;
+    $('#ideas-finder').href = `/geschenke-generator/?budget=${tier.max}`;
     const q = `Wichtelgeschenk unter ${tier.max} Euro`;
     $('#ideas-amazon').href = window.amazonUrl ? window.amazonUrl(q) : `https://www.amazon.de/s?k=${encodeURIComponent(q)}`;
     $('#ideas-amazon').textContent = `🔎 Noch mehr Wichtelgeschenke bis ${tier.max} € bei Amazon*`;

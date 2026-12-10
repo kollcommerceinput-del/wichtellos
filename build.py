@@ -103,7 +103,7 @@ HEADER = '''<header class="top"><div class="bar">
       role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-list">
     <button type="button" class="search-close" aria-label="Suche schließen">✕</button>
     <ul id="search-list" class="search-list" role="listbox" aria-label="Suchtreffer"></ul>
-    <p class="search-empty" hidden>Nichts gefunden – probier ein anderes Wort oder den <a href="/geschenkfinder/">Geschenkfinder</a>.</p>
+    <p class="search-empty" hidden>Nichts gefunden – probier ein anderes Wort oder den <a href="/geschenke-generator/">Geschenkfinder</a>.</p>
   </div>
 </div></header>'''
 
@@ -111,7 +111,7 @@ FOOTER = '''<footer>
   <p class="kofi"><a class="kofi-btn" href="https://ko-fi.com/wichtellos" rel="noopener" target="_blank">💛 WichtelLos unterstützen</a><br><span class="kofi-sub">Freiwillig – hilft, WichtelLos kostenlos zu halten.</span></p>
   <nav class="footer-groups" aria-label="Alle Seiten">
     <details class="fgroup"><summary>Wichteln organisieren</summary><ul><li><a href="/">Wichteln auslosen</a></li><li><a href="/wichteln-per-whatsapp/">Wichteln per WhatsApp</a></li><li><a href="/wichteln-einladung-vorlage/">Einladung zum Aushängen</a></li><li><a href="/wunschzettel/">Wunschzettel</a></li><li><a href="/wichtelgruss/">Wichtelgruß verschicken</a></li><li><a href="/wichtelgedichte/">Wichtelgedichte</a></li></ul></details>
-    <details class="fgroup"><summary>Geschenkideen</summary><ul><li><a href="/geschenke-generator/">Geschenke-Generator</a></li><li><a href="/geschenkfinder/">Geschenkfinder</a></li><li><a href="/black-friday-wichtelgeschenke/">Black Friday</a></li><li><a href="/wichtelgeschenke-unter-10-euro/">Wichtelgeschenke</a></li><li><a href="/wichtelgeschenke-mit-buchstaben/">Geschenke von A bis Z</a></li><li><a href="/lustige-wichtelgeschenke/">Lustige Wichtelgeschenke</a></li><li><a href="/last-minute-wichtelgeschenke/">Last-Minute-Geschenke</a></li><li><a href="/wichtelgeschenke-fuer-kollegen/">Für Kollegen</a></li><li><a href="/geschenke-fuer-oma-und-opa/">Für Oma &amp; Opa</a></li><li><a href="/wichtelgeschenke-fuer-teenager/">Für Teenager</a></li><li><a href="/geschenke-fuer-erzieherin/">Für Erzieherinnen</a></li><li><a href="/gesellschaftsspiele-verschenken/">Gesellschaftsspiele</a></li><li><a href="/wichtelgeschenke-fuer-kinder/">Für Kinder</a></li><li><a href="/wichtelgeschenke-selber-machen/">Selbst gemacht</a></li><li><a href="/geschenke-fuer-maenner/">Für Männer</a></li><li><a href="/geschenke-fuer-frauen/">Für Frauen</a></li><li><a href="/rubbellos/">Rubbellos verschicken</a></li><li><a href="/wichtel-tassen/">Wichtel-Tassen</a></li><li><a href="/kuscheldecke-verschenken/">Kuscheldecken</a></li></ul></details>
+    <details class="fgroup"><summary>Geschenkideen</summary><ul><li><a href="/geschenke-generator/">Geschenke-Generator</a></li><li><a href="/geschenke-generator/">Geschenkfinder</a></li><li><a href="/black-friday-wichtelgeschenke/">Black Friday</a></li><li><a href="/wichtelgeschenke-unter-10-euro/">Wichtelgeschenke</a></li><li><a href="/wichtelgeschenke-mit-buchstaben/">Geschenke von A bis Z</a></li><li><a href="/lustige-wichtelgeschenke/">Lustige Wichtelgeschenke</a></li><li><a href="/last-minute-wichtelgeschenke/">Last-Minute-Geschenke</a></li><li><a href="/wichtelgeschenke-fuer-kollegen/">Für Kollegen</a></li><li><a href="/geschenke-fuer-oma-und-opa/">Für Oma &amp; Opa</a></li><li><a href="/wichtelgeschenke-fuer-teenager/">Für Teenager</a></li><li><a href="/geschenke-fuer-erzieherin/">Für Erzieherinnen</a></li><li><a href="/gesellschaftsspiele-verschenken/">Gesellschaftsspiele</a></li><li><a href="/wichtelgeschenke-fuer-kinder/">Für Kinder</a></li><li><a href="/wichtelgeschenke-selber-machen/">Selbst gemacht</a></li><li><a href="/geschenke-fuer-maenner/">Für Männer</a></li><li><a href="/geschenke-fuer-frauen/">Für Frauen</a></li><li><a href="/rubbellos/">Rubbellos verschicken</a></li><li><a href="/wichtel-tassen/">Wichtel-Tassen</a></li><li><a href="/kuscheldecke-verschenken/">Kuscheldecken</a></li></ul></details>
     <details class="fgroup"><summary>Spiele &amp; Anlässe</summary><ul><li><a href="/wichteln-wuerfeln-regeln/">Wichteln mit Würfeln</a></li><li><a href="/schrottwichteln/">Schrottwichteln</a></li><li><a href="/julklapp/">Julklapp</a></li><li><a href="/wichteln-im-buero/">Wichteln im Büro</a></li><li><a href="/wichteln-schule-kita/">Schule &amp; Kita</a></li><li><a href="/weihnachtsfeier-ideen/">Weihnachtsfeier-Ideen</a></li><li><a href="/woher-kommt-wichteln/">Woher kommt Wichteln?</a></li><li><a href="/wie-funktioniert-wichteln/">Wie funktioniert Wichteln?</a></li><li><a href="/wichtel-generator-vergleich/">Wichtel-Generatoren im Vergleich</a></li><li><a href="/was-ist-ein-wichtel/">Was ist ein Wichtel?</a></li><li><a href="/wichteln-varianten/">Wichtel-Varianten</a></li><li><a href="/wichteln-zu-dritt/">Wichteln zu dritt</a></li><li><a href="/wichteln-per-post/">Wichteln per Post</a></li><li><a href="/geburtstagswichteln/">Geburtstagswichteln</a></li></ul></details>
     <details class="fgroup"><summary>Kinder &amp; Advent</summary><ul><li><a href="/wichteltuer/">Wichteltür</a></li><li><a href="/onni-adventskalender/">Onnis Adventskalender</a></li><li><a href="/wichtel-ausmalbilder/">Ausmalbilder</a></li><li><a href="/wichtel-ausmalbuch/">Ausmalbuch</a></li><li><a href="/wichtel-zubehoer/">Wichtel-Zubehör</a></li><li><a href="/wichteltuer-selber-bauen/">Wichteltür selber bauen</a></li><li><a href="/wichtel-abschied/">Wichtel-Abschied</a></li><li><a href="/plaetzchen-backen-mit-kindern/">Plätzchen backen</a></li><li><a href="/adventskalender-ideen/">Adventskalender-Ideen</a></li><li><a href="/adventskalender-befuellen/">Adventskalender befüllen</a></li><li><a href="/nikolaus-geschenke/">Nikolaus-Geschenke</a></li></ul></details>
   </nav>
@@ -514,7 +514,7 @@ def shop_panel(mit_amazon=True):
              + ''.join(f'<a class="sp-btn sp-eigen" href="{esc(h)}" rel="noopener" target="_blank">{i} {t} →</a>' for i, t, h in _SHOP_EIGEN)
              + '<a class="sp-btn sp-eigen" href="/wichtel-tassen/">☕ Tassen, Shirts &amp; Teddys →</a></div>')
     fuss = ('<p class="sp-fuss">* Amazon-Partnerlinks: Kaufst du dort, bekommen wir eine kleine Provision – für dich ändert sich nichts. '
-            '<a href="/geschenkfinder/">Lieber erst stöbern? Zum Geschenkfinder</a></p>' if mit_amazon else '')
+            '<a href="/geschenke-generator/">Lieber erst stöbern? Zum Geschenkfinder</a></p>' if mit_amazon else '')
     return (f'<div id="shop-panel" class="shop-panel" hidden><div class="shop-inner">{amz}{eigen}{fuss}'
             '<button type="button" class="shop-close" aria-label="Schließen">✕</button></div></div>')
 
@@ -523,7 +523,7 @@ def shop_panel(mit_amazon=True):
 # Aufklapp-Menüs im Kopf (Toni 19.11.: „wie Direkt shoppen, bei allen“) – je Feld zwei Spalten, nur eigene Seiten (keine Werbung)
 MENUE = [
     ('dd-ideen', [
-        [('🎲', 'Geschenke-Generator', '/geschenke-generator/'), ('🎯', 'Gesellschaftsspiele: Top 10', '/gesellschaftsspiele-verschenken/'), ('🔎', 'Geschenkfinder: über 100 Ideen', '/geschenkfinder/'),
+        [('🎁', 'Onnis Geschenkefinder', '/geschenke-generator/'), ('🎯', 'Gesellschaftsspiele: Top 10', '/gesellschaftsspiele-verschenken/'),
          ('😂', 'Lustige Wichtelgeschenke', '/lustige-wichtelgeschenke/'), ('🔤', 'Wichtelgeschenke von A bis Z', '/wichtelgeschenke-mit-buchstaben/'),
          ('⏰', 'Last-Minute-Wichtelgeschenke', '/last-minute-wichtelgeschenke/'), ('✂️', 'Selbst gemacht', '/wichtelgeschenke-selber-machen/')],
         [('👔', 'Geschenke für Männer', '/geschenke-fuer-maenner/'), ('💐', 'Geschenke für Frauen', '/geschenke-fuer-frauen/'), ('💼', 'Wichtelgeschenke für Kollegen', '/wichtelgeschenke-fuer-kollegen/'), ('👵', 'Geschenke für Oma & Opa', '/geschenke-fuer-oma-und-opa/'), ('🎧', 'Wichtelgeschenke für Teenager', '/wichtelgeschenke-fuer-teenager/'), ('🍎', 'Geschenke für Erzieherinnen', '/geschenke-fuer-erzieherin/'),
@@ -954,7 +954,7 @@ def gift_page(budget):
 {chips}
 </div>
 {BF_BANNER}
-<p class="hint">Lieber nach Alter und Interessen filtern? <a href="/geschenkfinder/?budget={budget}">Zum Geschenkfinder →</a> · Lieber 24 kleine Freuden? <a href="/adventskalender-ideen/">Adventskalender-Ideen →</a></p>
+<p class="hint">Lieber nach Alter und Interessen filtern? <a href="/geschenke-generator/?budget={budget}">Zum Geschenkfinder →</a> · Lieber 24 kleine Freuden? <a href="/adventskalender-ideen/">Adventskalender-Ideen →</a></p>
 {CTA}
 {chr(10).join(sections)}
 <h2>Tipps für Wichtelgeschenke unter {budget} Euro</h2>
@@ -1035,7 +1035,7 @@ def gift_page_ausbau(budget):
 {inhalt}
   <li><a href="#tipps">Tipps</a> · <a href="#fragen">Häufige Fragen</a></li>
 </ul></nav>
-<p class="hint">Lieber nach Alter und Interessen filtern? <a href="/geschenkfinder/?budget={budget}">Zum Geschenkfinder →</a> · Lieber 24 kleine Freuden? <a href="/adventskalender-ideen/">Adventskalender-Ideen →</a></p>
+<p class="hint">Lieber nach Alter und Interessen filtern? <a href="/geschenke-generator/?budget={budget}">Zum Geschenkfinder →</a> · Lieber 24 kleine Freuden? <a href="/adventskalender-ideen/">Adventskalender-Ideen →</a></p>
 {CTA}
 {sections}
 <h2 id="tipps">Tipps für Wichtelgeschenke unter {budget} Euro</h2>
@@ -1265,7 +1265,7 @@ def kids_page():
 <div class="idea-grid">
 {cards}
 </div>
-<p><a class="more-link" href="/geschenkfinder/?fuer={age}">Alle Ideen für {esc(AGE_LABELS[age])} im Geschenkfinder →</a></p>''')
+<p><a class="more-link" href="/geschenke-generator/?fuer={age}">Alle Ideen für {esc(AGE_LABELS[age])} im Geschenkfinder →</a></p>''')
     body = f'''<article>
 <h1>Wichtelgeschenke für Kinder und Teenager</h1>
 {ai_photo('wichtel3d-kinder', 'Plüsch-Wichtel sitzt zwischen Holzspielzeug: Schaukelpferd, Bauklötze, Eisenbahn und Teddy')}
@@ -1322,7 +1322,7 @@ def diy_page():
 <div class="idea-grid">
 {cards}
 </div>
-<p><a class="more-link" href="/geschenkfinder/?mag=kreativ">Alle Bastel- und Kreativ-Ideen im Geschenkfinder →</a></p>
+<p><a class="more-link" href="/geschenke-generator/?mag=kreativ">Alle Bastel- und Kreativ-Ideen im Geschenkfinder →</a></p>
 <p class="disclosure">* Werbelinks: Kaufst du darüber ein, bekommen wir eine kleine Provision. Für dich bleibt der Preis gleich – und WichtelLos bleibt kostenlos. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
 </article>'''
     page('/wichtelgeschenke-selber-machen/', f'Wichtelgeschenke selber machen: {len(DIY)} Ideen mit Anleitung',
@@ -1549,7 +1549,7 @@ def office_page():
 
 <h2>Geschenkideen für Kollegen</h2>
 <p><a class="more-link" href="/wichtelgeschenke-fuer-kollegen/">28 Wichtelgeschenke für Kollegen: Schreibtisch, Kaffeepause, lustig &amp; neutral →</a></p>
-<p>Im Geschenkfinder findest du {n_office} bürotaugliche Ideen: <a class="more-link" href="/geschenkfinder/?fuer=office">Alle Ideen für Kollegen ansehen →</a></p>
+<p>Im Geschenkfinder findest du {n_office} bürotaugliche Ideen: <a class="more-link" href="/geschenke-generator/?fuer=office">Alle Ideen für Kollegen ansehen →</a></p>
 <p>Nach Budget: <a href="/wichtelgeschenke-unter-5-euro/">unter 5 Euro</a> · <a href="/wichtelgeschenke-unter-10-euro/">unter 10 Euro</a> · <a href="/wichtelgeschenke-unter-15-euro/">unter 15 Euro</a> · <a href="/wichtelgeschenke-unter-20-euro/">unter 20 Euro</a></p>
 <p>Mit Augenzwinkern: <a href="/wichtel-tassen/">Wichtel-Tassen mit Spruch</a> – vom „Wichtel-Champion“ bis „Bester Wichtel der Abteilung“.</p>
 </article>'''
@@ -1697,7 +1697,7 @@ def whatsapp_page():
 {faq}
 
 <h2>Und jetzt: das passende Geschenk</h2>
-<p>Ideen nach Budget: <a href="/wichtelgeschenke-unter-5-euro/">unter 5 Euro</a> · <a href="/wichtelgeschenke-unter-10-euro/">unter 10 Euro</a> · <a href="/wichtelgeschenke-unter-20-euro/">unter 20 Euro</a> – oder im <a href="/geschenkfinder/">Geschenkfinder</a> nach Alter und Interessen filtern.</p>
+<p>Ideen nach Budget: <a href="/wichtelgeschenke-unter-5-euro/">unter 5 Euro</a> · <a href="/wichtelgeschenke-unter-10-euro/">unter 10 Euro</a> · <a href="/wichtelgeschenke-unter-20-euro/">unter 20 Euro</a> – oder im <a href="/geschenke-generator/">Geschenkfinder</a> nach Alter und Interessen filtern.</p>
 </article>'''
     # 16.11.: Platz 8 (Google) bei 0 Klicks → konkreter Nutzen + „ohne App“ in den Titel
     page('/wichteln-per-whatsapp/', 'Wichteln per WhatsApp: in 1 Minute auslosen – ohne App, gratis',
@@ -2098,7 +2098,7 @@ def advent_page():
   <li><b>Gemeinsam übergeben:</b> Am 30. November oder beim ersten Treffen im Dezember.</li>
 </ul>
 {CTA}
-<p>Mehr Ideen: <a href="/wichtelgeschenke-unter-10-euro/">Wichtelgeschenke unter 10 €</a> · <a href="/wichtelgeschenke-selber-machen/">Geschenke selber machen</a> · <a href="/wichteltuer/">Wichteltür für Kinder</a> · <a href="/geschenkfinder/">Geschenkfinder</a></p>
+<p>Mehr Ideen: <a href="/wichtelgeschenke-unter-10-euro/">Wichtelgeschenke unter 10 €</a> · <a href="/wichtelgeschenke-selber-machen/">Geschenke selber machen</a> · <a href="/wichteltuer/">Wichteltür für Kinder</a> · <a href="/geschenke-generator/">Geschenkfinder</a></p>
 </article>"""
     page('/adventskalender-ideen/', f'Adventskalender-Ideen: {n} Kalender für Kollegen & Kinder',
          f'Adventskalender-Ideen 2026: {n} Kalender für Kollegen, Genießer, Erwachsene und Kinder – plus Kalender zum Selbstbefüllen und Tipps fürs Wichteln.',
@@ -2213,7 +2213,7 @@ def themen_pages():
 {ai_photo(photo, alt)}
 <p class="lead">{esc(lead.format(n=n))}</p>
 <p class="chips-line">Direkt zu: {jump}</p>
-<p class="hint">Lieber nach Budget und Alter filtern? <a href="/geschenkfinder/">Zum Geschenkfinder mit über 100 Ideen →</a></p>
+<p class="hint">Lieber nach Budget und Alter filtern? <a href="/geschenke-generator/">Zum Geschenkfinder mit über 100 Ideen →</a></p>
 
 {klein}
 
@@ -2243,7 +2243,7 @@ def themen_pages():
 {ai_photo('wichtel3d-geschenk', 'Plüsch-Wichtel mit roter Zipfelmütze hält ein Geschenk mit roter Schleife vor dem Weihnachtsbaum')}
 <p class="lead">Am Abend des 5. Dezember werden die Stiefel geputzt und vor die Tür gestellt – und am Morgen des 6. Dezember liegt etwas darin. Hier findest du {n} Nikolaus-Geschenke, die in den Stiefel passen: für Kinder, für Erwachsene und für Kollegen im Büro, dazu den passenden Stiefel.</p>
 <p class="chips-line">Direkt zu: {jump}</p>
-<p class="hint">Mehr Ideen nach Budget und Alter: <a href="/geschenkfinder/">Zum Geschenkfinder mit über 100 Ideen →</a></p>
+<p class="hint">Mehr Ideen nach Budget und Alter: <a href="/geschenke-generator/">Zum Geschenkfinder mit über 100 Ideen →</a></p>
 
 {secs}
 
@@ -2289,7 +2289,7 @@ def themen_pages():
   <li><b>Lieferzeit im Blick:</b> Bestell rechtzeitig vor der Bescherung – gerade in der Black-Friday-Woche kann es länger dauern.</li>
   <li><b>Gleich mit erledigen:</b> Geschenkpapier, Anhänger und den <a href="/adventskalender-befuellen/">Adventskalender</a> kannst du direkt mitbestellen.</li>
 </ul>
-<p>Noch nicht ausgelost, wer wen beschenkt? <a href="/">Jetzt kostenlos auslosen →</a> · Mehr Ideen: <a href="/geschenkfinder/">Geschenkfinder</a> · <a href="/wichtelgeschenke-unter-10-euro/">unter 10 €</a> · <a href="/geschenke-generator/">Geschenke-Generator</a></p>
+<p>Noch nicht ausgelost, wer wen beschenkt? <a href="/">Jetzt kostenlos auslosen →</a> · Mehr Ideen: <a href="/geschenke-generator/">Geschenkfinder</a> · <a href="/wichtelgeschenke-unter-10-euro/">unter 10 €</a> · <a href="/geschenke-generator/">Geschenke-Generator</a></p>
 {CTA}
 </article>"""
     page('/black-friday-wichtelgeschenke/', 'Black Friday 2026: Wichtelgeschenke im Angebot',
@@ -2773,7 +2773,7 @@ ONNI_YT = {}
 ONNI_VORSCHAU = {1}
 # „Für die Großen“ unter dem Video – getrennt von der Geschichte, je nach Tag ein anderes Ziel (Toni 05.11.)
 ONNI_GROSS = [(5, '/nikolaus-geschenke/', 'Nikolaus-Geschenke für den Stiefel'),
-              (19, '/geschenkfinder/', 'Geschenkideen für Weihnachten und zum Wichteln'),
+              (19, '/geschenke-generator/', 'Geschenkideen für Weihnachten und zum Wichteln'),
               (24, '/wichtelgeschenke-unter-10-euro/', 'Schnelle Wichtelgeschenke unter 10 €')]
 ONNI_REIHE = [17, 3, 22, 9, 1, 14, 6, 20, 11, 24, 4, 15, 8, 19, 2, 12, 23, 7, 16, 5, 21, 10, 18, 13]
 ONNI_SHOP = [
@@ -2904,7 +2904,7 @@ def onni_kalender_page():
 </div>
 
 <h2>Für die Großen: Du suchst noch Geschenke?</h2>
-<p class="hint">Hier geht's direkt zu den Ideen (bewusst keine Werbelinks auf dieser Kinderseite): <a href="/nikolaus-geschenke/">Nikolaus-Geschenke</a> · <a href="/adventskalender-befuellen/">Adventskalender befüllen</a> · <a href="/wichtelgeschenke-fuer-kinder/">Geschenke für Kinder</a> · <a href="/geschenkfinder/">Geschenkfinder mit über 100 Ideen</a></p>
+<p class="hint">Hier geht's direkt zu den Ideen (bewusst keine Werbelinks auf dieser Kinderseite): <a href="/nikolaus-geschenke/">Nikolaus-Geschenke</a> · <a href="/adventskalender-befuellen/">Adventskalender befüllen</a> · <a href="/wichtelgeschenke-fuer-kinder/">Geschenke für Kinder</a> · <a href="/geschenke-generator/">Geschenkfinder mit über 100 Ideen</a></p>
 <p class="hint">Geschichten, Bilder und Erzählstimme sind mit Hilfe von KI entstanden.</p>
 </article>'''
     page('/onni-adventskalender/', 'Onnis Adventskalender: 24 Wichtel-Geschichten für Kinder',
@@ -3235,7 +3235,7 @@ def poems_page():
   <li><b>Zum Geschenk passend:</b> Beim <a href="/schrottwichteln/">Schrottwichteln</a> darf es frech sein, bei Kollegen lieber freundlich und neutral.</li>
 </ul>
 <p>Lieber digital? <a href="/wichtelgruss/">Wichtelgruß mit Onni per WhatsApp verschicken →</a></p>
-<p>Noch kein Geschenk? <a href="/geschenkfinder/">Im Geschenkfinder nach Alter und Budget suchen →</a></p>
+<p>Noch kein Geschenk? <a href="/geschenke-generator/">Im Geschenkfinder nach Alter und Budget suchen →</a></p>
 </article>
 <script>
 (() => {{
@@ -3316,7 +3316,7 @@ def gruss_page():
 </div>
 
 <h2>Noch ein Geschenk dazu?</h2>
-<p>Zum Gruß gehört irgendwann auch das Päckchen: <a href="/wichtelgeschenke-unter-5-euro/">Ideen unter 5 €</a> · <a href="/wichtelgeschenke-unter-10-euro/">unter 10 €</a> · <a href="/wichtelgeschenke-unter-20-euro/">unter 20 €</a> · <a href="/geschenkfinder/">Geschenkfinder mit über 100 Ideen</a></p>
+<p>Zum Gruß gehört irgendwann auch das Päckchen: <a href="/wichtelgeschenke-unter-5-euro/">Ideen unter 5 €</a> · <a href="/wichtelgeschenke-unter-10-euro/">unter 10 €</a> · <a href="/wichtelgeschenke-unter-20-euro/">unter 20 €</a> · <a href="/geschenke-generator/">Geschenkfinder mit über 100 Ideen</a></p>
 {supplies_block(GRUSS_SHOP, 'Kleine Grüße zum Anfassen')}
 
 <h2>Wann passt ein Wichtelgruß?</h2>
@@ -3419,7 +3419,7 @@ def generator_page():
   <li><b>Für jeden Anlass:</b><div class="chips">{anl_links}</div></li>
   <li><b>Für jedes Hobby:</b> {hobby_bsp} …</li>
 </ul>
-<p>Zum Wichteln gibt es außerdem den <a href="/geschenkfinder/">Wichtel-Geschenkfinder</a> mit Filtern nach Alter und Budget und die Seiten <a href="/geschenke-fuer-maenner/">Geschenke für Männer</a> und <a href="/geschenke-fuer-frauen/">Geschenke für Frauen</a>.</p>
+<p>Zum Wichteln gibt es außerdem den <a href="/geschenke-generator/">Wichtel-Geschenkfinder</a> mit Filtern nach Alter und Budget und die Seiten <a href="/geschenke-fuer-maenner/">Geschenke für Männer</a> und <a href="/geschenke-fuer-frauen/">Geschenke für Frauen</a>.</p>
 <p class="disclosure">* Werbelinks: Kaufst du darüber ein, bekommen wir eine kleine Provision. Für dich bleibt der Preis gleich – und WichtelLos bleibt kostenlos. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
 </article>'''
     page('/geschenke-generator/', 'Geschenke-Generator: Idee in 3 Klicks für jeden Anlass',
@@ -3541,7 +3541,7 @@ def wunsch_page():
   <li><b>Größen dazuschreiben:</b> Bei Socken, Mützen oder Handschuhen spart das den Umtausch.</li>
   <li><b>„Bitte nicht“ nutzen:</b> Allergien, kein Alkohol, keine Deko – ein Satz verhindert Fehlkäufe.</li>
 </ul>
-<p>Noch keine Idee, was du dir wünschen sollst? Stöbere im <a href="/geschenkfinder/">Geschenkfinder</a>. Mit WichtelLos kann jeder Teilnehmer beim Auslosen auch einen kurzen „💡 Tipp“ bekommen – der steckt direkt im geheimen Link.</p>
+<p>Noch keine Idee, was du dir wünschen sollst? Stöbere im <a href="/geschenke-generator/">Geschenkfinder</a>. Mit WichtelLos kann jeder Teilnehmer beim Auslosen auch einen kurzen „💡 Tipp“ bekommen – der steckt direkt im geheimen Link.</p>
 {CTA}
 <p>Passend dazu: <a href="/wichtelgruss/">Wichtelgruß mit Onni verschicken</a> · <a href="/wichtelgedichte/">Wichtelgedichte</a> · <a href="/wichteln-per-whatsapp/">Wichteln per WhatsApp</a></p>
 </article>
@@ -3608,7 +3608,7 @@ def history_page():
 <h2>Wichteln heute</h2>
 <p>Aus dem Brauch ist ein fester Teil der Adventszeit geworden: im Büro, in der Familie, im Verein und in der <a href="/wichteln-schule-kita/">Schulklasse</a>. Statt Zettel aus dem Hut lost man heute oft online aus – so zieht niemand sich selbst, und auch wer nicht vor Ort ist, kann mitmachen. Beliebte Varianten sind <a href="/schrottwichteln/">Schrottwichteln</a> mit kuriosen Fundstücken und das Würfelspiel auf der <a href="/weihnachtsfeier-ideen/">Weihnachtsfeier</a>.</p>
 {CTA}
-<p>Passende Reime für die Karte: <a href="/wichtelgedichte/">Wichtelgedichte</a> · Ideen fürs Geschenk: <a href="/geschenkfinder/">Geschenkfinder</a></p>
+<p>Passende Reime für die Karte: <a href="/wichtelgedichte/">Wichtelgedichte</a> · Ideen fürs Geschenk: <a href="/geschenke-generator/">Geschenkfinder</a></p>
 </article>'''
     body = body.replace('<p>Passende Reime für die Karte:', '<p>Mehr Wichtel-Wissen: <a href="/was-ist-ein-wichtel/">Was ist ein Wichtel?</a> · '
                         '<a href="/wie-funktioniert-wichteln/">Wie funktioniert Wichteln?</a> · <a href="/wichteln-varianten/">12 Wichtel-Varianten</a></p>\n<p>Passende Reime für die Karte:', 1)
@@ -4028,7 +4028,7 @@ def extras():
          noindex=True)
     shutil.move(OUT / '404' / 'index.html', OUT / '404.html')
     (OUT / '404').rmdir()
-    urls = ['/'] + [f'/wichtelgeschenke-unter-{b}-euro/' for b in GIFT_BUDGETS] + ['/geschenkfinder/', '/wichtelgeschenke-fuer-kinder/', '/wichtelgeschenke-selber-machen/', '/wichteln-wuerfeln-regeln/', '/schrottwichteln/', '/wichteln-im-buero/', '/wichteln-per-whatsapp/', '/wichteln-schule-kita/', '/weihnachtsfeier-ideen/', '/wichtelgedichte/', '/woher-kommt-wichteln/', '/wie-funktioniert-wichteln/', '/was-ist-ein-wichtel/', '/wichteln-varianten/', '/wichteln-zu-dritt/', '/wichteln-per-post/', '/wichteltuer/', '/wichteln-einladung-vorlage/', '/wichtel-ausmalbilder/', '/wichtel-zubehoer/', '/wichtelgruss/', '/wunschzettel/', '/adventskalender-ideen/', '/adventskalender-befuellen/', '/geschenke-fuer-maenner/', '/geschenke-fuer-frauen/', '/onni-adventskalender/', '/nikolaus-geschenke/', '/geschenke-generator/', '/rubbellos/', '/black-friday-wichtelgeschenke/', '/wichtel-tassen/', '/wichteltuer-selber-bauen/', '/plaetzchen-backen-mit-kindern/', '/kuscheldecke-verschenken/', '/wichtelgeschenke-mit-buchstaben/', '/lustige-wichtelgeschenke/', '/last-minute-wichtelgeschenke/', '/wichtelgeschenke-fuer-kollegen/', '/geschenke-fuer-oma-und-opa/', '/wichtelgeschenke-fuer-teenager/', '/gesellschaftsspiele-verschenken/', '/geschenke-fuer-erzieherin/', '/julklapp/', '/wichtel-abschied/', '/wichtel-generator-vergleich/', '/geburtstagswichteln/', '/wichtel-ausmalbuch/', '/onni-verschenken/']
+    urls = ['/'] + [f'/wichtelgeschenke-unter-{b}-euro/' for b in GIFT_BUDGETS] + ['/wichtelgeschenke-fuer-kinder/', '/wichtelgeschenke-selber-machen/', '/wichteln-wuerfeln-regeln/', '/schrottwichteln/', '/wichteln-im-buero/', '/wichteln-per-whatsapp/', '/wichteln-schule-kita/', '/weihnachtsfeier-ideen/', '/wichtelgedichte/', '/woher-kommt-wichteln/', '/wie-funktioniert-wichteln/', '/was-ist-ein-wichtel/', '/wichteln-varianten/', '/wichteln-zu-dritt/', '/wichteln-per-post/', '/wichteltuer/', '/wichteln-einladung-vorlage/', '/wichtel-ausmalbilder/', '/wichtel-zubehoer/', '/wichtelgruss/', '/wunschzettel/', '/adventskalender-ideen/', '/adventskalender-befuellen/', '/geschenke-fuer-maenner/', '/geschenke-fuer-frauen/', '/onni-adventskalender/', '/nikolaus-geschenke/', '/geschenke-generator/', '/rubbellos/', '/black-friday-wichtelgeschenke/', '/wichtel-tassen/', '/wichteltuer-selber-bauen/', '/plaetzchen-backen-mit-kindern/', '/kuscheldecke-verschenken/', '/wichtelgeschenke-mit-buchstaben/', '/lustige-wichtelgeschenke/', '/last-minute-wichtelgeschenke/', '/wichtelgeschenke-fuer-kollegen/', '/geschenke-fuer-oma-und-opa/', '/wichtelgeschenke-fuer-teenager/', '/gesellschaftsspiele-verschenken/', '/geschenke-fuer-erzieherin/', '/julklapp/', '/wichtel-abschied/', '/wichtel-generator-vergleich/', '/geburtstagswichteln/', '/wichtel-ausmalbuch/', '/onni-verschenken/']
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         f'  <url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + ''.join(
         f'  <url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod><priority>0.1</priority></url>\n'
@@ -4048,7 +4048,7 @@ def extras():
     from gifts import IDEAS, CAT_LABELS, AGE_LABELS
     idx = [{'u': '/', 't': 'Wichteln online auslosen', 'd': 'Kostenloser Wichtelgenerator: Namen eintragen, auslosen, geheime Links per WhatsApp – ohne Anmeldung.', 'k': 'Wichtelgenerator Julklapp Secret Santa Lose drucken Ausschlüsse Tipp', 'g': 's'}]
     idx += [dict(e, g='s') for e in SEARCH if e['u'] not in ('/', '/teilen/')]
-    idx += [{'u': '/geschenkfinder/?q=' + quote(i['name']), 't': i['name'], 'd': i['text'],
+    idx += [{'u': '/geschenke-generator/?q=' + quote(i['name']), 't': i['name'], 'd': i['text'],
              'k': f"bis {i['budget']} € " + ' '.join(CAT_LABELS[c] for c in i['cats']) + ' ' + ' '.join(AGE_LABELS[a] for a in i['ages']) + (' Büro Kollegen' if i['office'] else ''),
              'g': 'i'} for i in IDEAS]
     (OUT / 'suche.json').write_text(json.dumps(idx, ensure_ascii=False, separators=(',', ':')), encoding='utf-8')
@@ -4587,7 +4587,7 @@ LINKS_AKTUELL = [
 LINKS_FEST = [
     ('🎲', 'Wichteln auslosen – kostenlos', '/'),
     ('💶', 'Wichtelgeschenke unter 10 €', '/wichtelgeschenke-unter-10-euro/'),
-    ('🎁', 'Geschenkfinder: über 100 Ideen', '/geschenkfinder/'),
+    ('🎁', 'Onnis Geschenkefinder', '/geschenke-generator/'),
     ('💼', 'Wichteln im Büro', '/wichteln-im-buero/'),
     ('🚪', 'Wichteltür & 24 Streiche', '/wichteltuer/'),
     ('☕', 'Unser Shop: Tassen, Pullis & mehr', '/wichtel-tassen/'),
@@ -4628,11 +4628,10 @@ def links_page():
          body, noindex=True)
 
 
-# ---------- Onnis Geschenkefinder, TESTSEITE (Toni 10.12.) ----------
-# Versteckte Adresse: noindex, nicht in Sitemap/Suche/llms.txt, nirgends verlinkt. Eigene Dateien assets/onni-finder.css|js,
-# Ideen in finder_ideen.py → <Testordner>/ideen.json. Menü, style.css, site.js und andere Seiten bleiben unberührt.
-# Umschalten auf die echte Adresse, Menü-Knopf und 301 der alten Adressen erst nach Tonis Freigabe.
-FINDER_TEST_PFAD = '/finder-vorschau-q7m/'
+# ---------- Onnis Geschenkefinder (Toni 10.12.: „soll live gehn“) ----------
+# Läuft auf der alten Generator-Adresse (Rankings behalten). /geschenkfinder/ und /finder-vorschau-q7m/ leiten weiter.
+# Eigene Dateien assets/onni-finder.css|js, Ideen in finder_ideen.py → /geschenke-generator/ideen.json.
+FINDER_TEST_PFAD = '/geschenke-generator/'
 # Eigene Tracking-ID nur für den Finder (Toni 10.12., im PartnerNet anlegen) – leer = AMAZON_TAG. So zeigt das PartnerNet, was der Finder verdient.
 FINDER_TAG = 'wichtellosfinder-21'
 FINDER_MEDIEN = '/fotos/onni-finder/'  # Tonis Bilder/Videos (Rohdateien: marketing/finder-konzept/onni-medien/roh/)
@@ -4707,7 +4706,19 @@ FINDER_FAQ = [
 ]
 
 
-def finder_test_page():
+def weiterleitung(alt, neu):
+    """GitHub Pages kann kein 301: kleine Seite mit canonical + meta refresh; Parameter (?…) und #… werden mitgenommen."""
+    ordner = OUT / alt.strip('/')
+    ordner.mkdir(parents=True, exist_ok=True)
+    (ordner / 'index.html').write_text(f'''<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Weitergeleitet – WichtelLos</title>
+<meta name="robots" content="noindex"><link rel="canonical" href="{DOMAIN}{neu}">
+<meta http-equiv="refresh" content="0; url={neu}">
+<script>location.replace('{neu}' + location.search + location.hash)</script></head>
+<body><p>Diese Seite ist umgezogen: <a href="{neu}">weiter zu Onnis Geschenkefinder</a>.</p></body></html>''', encoding='utf-8')
+
+
+def finder_neu_page():
     from finder_ideen import export as finder_export, STUFEN, GOENN, FINDER_MAG
     from geschenke import ANLAESSE, ANL_HART
     import hashlib
@@ -4759,7 +4770,6 @@ def finder_test_page():
     faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
         {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a}} for q, a in FINDER_FAQ]}
     body = f'''<article class="of-seite">
-<p class="of-testhinweis">🔧 Testseite, nur für Toni. Nicht verlinkt, nicht bei Google.</p>
 <h1>Onnis Geschenkefinder</h1>
 <p class="lead">Keine Idee? Onni hilft dir! Vier kurze Fragen oder ein Stichwort wie „Oma backt gerne“, dann packt er dir passende Geschenke aus, jeweils mit dem Grund, warum sie passen. Für Oma, Kollegen, Teenager und alle anderen, für jedes Budget und jeden Anlass.</p>
 <div id="of" class="of" data-finder>
@@ -4795,8 +4805,8 @@ def finder_test_page():
 <p class="of-werbung">Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
 </article>
 <script src="/assets/onni-finder.js" defer></script>'''.replace('1,600', '1.600')
-    page(FINDER_TEST_PFAD, 'Onnis Geschenkefinder | WichtelLos', 'Onnis Geschenkefinder: vier Fragen, drei passende Geschenkideen mit Begründung. Für jeden Anlass und jedes Budget.',
-         body, extra='<link rel="stylesheet" href="/assets/onni-finder.css">\n' + ld(faq_ld), noindex=True)
+    page(FINDER_TEST_PFAD, 'Geschenke-Generator: Onnis Geschenkefinder mit Bild & Preis', 'Geschenkideen für Oma, Papa, Kollegen & Co.: Für wen, welcher Anlass, welches Budget – Onni zeigt passende Ideen mit Bild und aktuellem Preis. Über 1.700 Ideen, kostenlos, ohne Anmeldung.',
+         body, extra='<link rel="stylesheet" href="/assets/onni-finder.css">\n' + ld(faq_ld), crumb='Geschenke-Generator')
 
 
 def main():
@@ -4824,7 +4834,7 @@ def main():
     for b in GIFT_BUDGETS:
         gift_page(b)
     buchstaben_page()
-    finder_page()
+    weiterleitung('/geschenkfinder/', '/geschenke-generator/')  # alter Wichtel-Finder (10.12.)
     kids_page()
     diy_page()
     dice_page()
@@ -4837,7 +4847,7 @@ def main():
     poems_page()
     gruss_page()
     wunsch_page()
-    generator_page()
+    # generator_page()  # 10.12.: ersetzt durch Onnis Geschenkefinder (finder_neu_page)
     rubbellos_page()
     history_page()
     wissen_pages()
@@ -4866,7 +4876,8 @@ def main():
     share_page()
     onni_geschenk_page()
     onni_verschenken_page()
-    finder_test_page()  # versteckte Testseite (10.12.)
+    finder_neu_page()  # Onnis Geschenkefinder, live seit 10.12.
+    weiterleitung('/finder-vorschau-q7m/', '/geschenke-generator/')
     legal_pages()
     extras()
     amazon_karten()

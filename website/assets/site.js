@@ -355,7 +355,7 @@
       const box = document.createElement('div');
       box.className = 'mehr-box';
       box.innerHTML = `<button type="button" class="btn-secondary">Alle ${karten.length} Ideen zeigen</button>` +
-        (location.pathname.startsWith('/geschenk') ? '' : '<p class="hint">Noch mehr Auswahl: <a href="/geschenkfinder/">🎁 Geschenkfinder</a> · <a href="/geschenke-generator/">🎲 Geschenke-Generator</a></p>');
+        (location.pathname.startsWith('/geschenk') ? '' : '<p class="hint">Noch mehr Auswahl: <a href="/geschenke-generator/">🎁 Onnis Geschenkefinder</a></p>');
       box.querySelector('button').addEventListener('click', (e) => {
         karten.forEach((k) => k.classList.remove('mehr-zu'));
         e.currentTarget.remove();
