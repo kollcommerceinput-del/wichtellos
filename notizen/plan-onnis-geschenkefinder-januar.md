@@ -28,3 +28,11 @@ Entscheidung 10.12.: **kein Umbau vor Weihnachten** (Hochsaison, Risiko für Goo
 - Testseite /finder-vorschau-q7m/ lokal fertig (assets/onni-finder.js|css, finder_ideen.py, build.py `finder_test_page`), getestet Handy+PC. Noch NICHT gepusht (Toni fragen).
 - Bilder/Videos (9 Motive, Video bei hallo + auspacken): Toni hat sie an video-bauen-84 abgegeben (Auftrag 10.12.). Ablage
   marketing/finder-konzept/onni-medien/roh/ → PC wandelt in webp/mp4 nach website/fotos/onni-finder/ (Namen siehe FINDER_MEDIA in build.py).
+
+## LIVE seit 10.12.2026 ~20:30 (Toni: „soll live gehn und keine test seite sein“)
+- Adresse /geschenke-generator/ (alte Rankings behalten), Titel „Geschenke-Generator: Onnis Geschenkefinder mit Bild & Preis“.
+- Alter Generator (generator_page) wird nicht mehr gebaut; /geschenkfinder/ + /finder-vorschau-q7m/ = Weiterleitungsseiten
+  (`weiterleitung()` in build.py, Parameter bleiben). Alte Parameter fuer=k1/k2/office, budget=15, hobby=… rechnet onni-finder.js um.
+- Tracking-ID wichtellosfinder-21 (FINDER_TAG). Nächtliche Abfrage holt alle Finder-Ideen (lieferbar, Rabatt/UVP), Lauf ~70 Min.
+- Search Console 10.12. 20:36 beantragt.
+- Offen: 3 Modelle pro Idee (nur Top-Ideen), Kinder-Altersgruppen, aussortieren; Familien-Planer + Einstiegsseiten im Januar.
