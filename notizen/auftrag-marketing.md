@@ -173,3 +173,4 @@ Vorschlag: neue Reihenfolge Shop, Geschenke, Wichteltür, Zubehör, Kalender, Wi
 - Offen: „Tasse einfarbig“ gibt es bei beiden Motiven nur in Schwarz, Toni fragen. Für weitere Motive einen schnelleren Weg suchen (Vorlage/Kopie) oder nachts laufen lassen.
 - 09.12. abends: Auftrag von wichtellos-53 übernommen (Reichweite neue Leute): Messung je Probe-Reel + Rangliste + TikTok-Suchwörter in marketing/probe-reels-rangliste.md. Umsetzung entscheidet Toni.
 - 10.12.: Onni mit Keks druckfertig (final/onni-keks.png, 1734x4000, harte Maske, Sättigung 1.12 statt 1.45, sonst Keks zu orange). Hochladen auf Spreadshirt wartet auf Tonis Ok im Chat.
+- 10.12.: Toni Ok: sobald Herz von video-bauen kommt und druckfertig ist, Keks und Herz nacheinander hochladen + Produkte wie Onni steht (helle Farben). Tasse einfarbig (nur Schwarz) bei neuen Motiven weglassen.
