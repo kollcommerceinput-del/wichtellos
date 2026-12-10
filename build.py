@@ -2651,6 +2651,37 @@ TASSEN = [
 ]
 
 
+def onni_laden(kampagne, ueberschrift='h2'):
+    """„Onni zum Verschenken“: Onni-Produkte wie im Online-Shop – Reiter (nur CSS), je 11 Produkte + Kachel zum Shop."""
+    from onni_shop import MOTIVE, PRODUKTE, REITER
+    utm = f'utm_source=wichtellos&amp;utm_medium=website&amp;utm_campaign={kampagne}'
+    def karte(code):
+        m, pt = code.split('-')
+        name, pfad, sid = MOTIVE[m]
+        typ, preis, farbe = PRODUKTE[pt]
+        url = f'{SHOP_URL}/{pfad}?sellable={sid}-{pt}' + (f'&amp;appearance={farbe}' if farbe else '') + '&amp;' + utm
+        return (f'<a class="ol-p" href="{url}" target="_blank" rel="noopener"><span class="ol-bild">'
+                f'<img src="/fotos/onni-shop/{sid}-{pt}.webp" alt="{esc(typ)} „{esc(name)}“ aus dem WichtelLos-Shop" width="400" height="400" loading="lazy" decoding="async">'
+                f'<span class="ol-neu">Neu</span></span><span class="ol-info"><b>{esc(name)}</b><span>{esc(typ)}</span>'
+                f'<span class="ol-preis">{preis}<small> inkl. MwSt., zzgl. Versand</small></span><span class="ol-an">Ansehen im Shop →</span></span></a>')
+    shop = (f'<a class="ol-p ol-shop" href="{SHOP_URL}/?{utm}" target="_blank" rel="noopener"><span class="ol-shop-i" aria-hidden="true">🎁</span>'
+            f'<b>Alle Onni-Geschenke</b><span>Tassen, Taschen, Shirts und Hoodies im WichtelLos-Shop</span><span class="ol-an">Zum Shop →</span></a>')
+    radios = ''.join(f'<input type="radio" name="ol-r-{kampagne}" id="ol-{kampagne}-{k}" class="ol-radio ol-r-{k}"{" checked" if i == 0 else ""}>'
+                     for i, (k, _, _) in enumerate(REITER))
+    tabs = ''.join(f'<label for="ol-{kampagne}-{k}" class="ol-tab ol-t-{k}">{esc(t)}</label>' for k, t, _ in REITER)
+    grids = ''.join(f'<div class="ol-grid ol-g-{k}">{"".join(karte(c) for c in codes)}{shop}</div>' for k, _, codes in REITER)
+    held = MOTIVE['herz'][2]
+    return f'''<section class="onni-laden" id="onni-laden" aria-label="Onni zum Verschenken">
+<div class="ol-hero"><div class="ol-hero-text"><{ueberschrift}>Onni zum Verschenken</{ueberschrift}>
+<p>Der kleine Wichtel aus Onnis Adventskalender – auf Tassen, Taschen und Shirts. Für alle, die Onni jeden Tag sehen wollen.</p>
+<a class="ol-cta" href="{SHOP_URL}/?{utm}" target="_blank" rel="noopener">Alle Onni-Geschenke ansehen →</a></div>
+<img src="/fotos/onni-shop/{held}-31.webp" alt="Tasse „Onni mit Herz“ aus dem WichtelLos-Shop" width="400" height="400" loading="lazy" decoding="async"></div>
+<p class="ol-vorteile"><span>🎄 Laut Shop: Lieferung bis Weihnachten</span><span>🖨️ Erst nach deiner Bestellung bedruckt</span><span>✨ Neue Onni-Motive</span></p>
+{radios}<div class="ol-tabs" role="group" aria-label="Produktart">{tabs}</div>{grids}
+<p class="ol-hinweis">Bestellung, Bezahlung und Versand laufen über Spreadshirt (sprd.net AG). Preise Stand 10.12.2026, aktuelle Preise, Lieferzeit und Rückgabe stehen im Shop.</p>
+</section>'''
+
+
 def shop_link(slug, mid, produkt, design=None):
     # 12.11.: Spreadshop braucht die Design-ID im Pfad (/<name>-A<Design-ID>?sellable=…), ohne sie kommt 404
     if design and not slug.endswith(f'-A{design}'):
@@ -2732,9 +2763,10 @@ def tassen_page():
                                 ('31-3283492984258d6f', 'Wichtel-Tasse „Wichtel-Champion“ aus dem WichtelLos-Shop'),
                                 ('6-3283492929305c32', 'T-Shirt „Wichtel-Königin“ aus dem WichtelLos-Shop')))
     body = f"""<article>
+{onni_laden('tassen-seite', 'h1')}
 <section class="ms-hero">
 <div class="ms-hero-text">
-<h1>Wichtelgeschenke mit Spruch</h1>
+<h2>Wichtelgeschenke mit Spruch</h2>
 <p>Tassen, Shirts, Hoodies und Teddys mit unserem Wichtel. {n} Sprüche vom „Wichtel-Champion“ bis „Nächstes Jahr bitte Bargeld“.</p>
 <p class="ms-hero-kn"><a class="ms-hk-rot" href="#ms-wahl">{n} Sprüche ansehen ↓</a> <a class="ms-hk-rand" href="{SHOP_URL}/" target="_blank" rel="noopener">Direkt zum Shop →</a></p>
 <p class="ms-hero-klein">Im Shop auch Pullis, Taschen, Kappen und Kinder-Shirts</p>
@@ -4016,6 +4048,7 @@ def tool_page():
     gift = (SRC / 'grafik' / 'wichtel-geschenk.svg').read_text(encoding='utf-8').strip()
     gift = gift.replace('<svg ', '<svg class="mascot-reveal" aria-hidden="true" width="120" height="152" ', 1)
     html = html.replace('<!--WICHTEL-GESCHENK-->', gift)
+    html = html.replace('<!--ONNI-LADEN-->', onni_laden('startseite'))
     html = html.replace('<!--PERSONEN-->', '<p class="f-label" style="margin-top:14px">Ideen nach Person:</p>' + personen_chips())
     html = html.replace('<!--VERPACKEN-->', supplies_block(WRAP, 'Schön verpacken – und geheim bleiben 🎀', note=False))
     html = html.replace('<!--HEADER-->', HEADER).replace('<!--FOOTER-->', FOOTER).replace('<!--FAQ-->', faq_html())

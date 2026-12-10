@@ -1112,3 +1112,49 @@ table.vergleich tbody th { font-weight: 700; }
 .gift-teaser .gt-shop { margin: 12px 0 0; font-size: .92em; }
 .gift-teaser .gt-shop a { color: #1f6f4a; font-weight: 700; }
 .shop-hint-bis { display: block; margin-top: 4px; color: #1f6f4a; }
+
+/* ---------- Onni-Laden „Onni zum Verschenken“ (10.12., Toni: wie ein Online-Shop) ---------- */
+.onni-laden { margin: 26px 0; }
+.ol-hero { display: grid; grid-template-columns: 1.15fr 1fr; gap: 22px; align-items: center; background: linear-gradient(135deg, #1f6b4f, #2b8a63);
+  color: #fff; border-radius: 22px; padding: 26px; overflow: hidden; }
+.ol-hero h1, .ol-hero h2 { color: #fff; margin: 0 0 8px; font-size: 1.9em; line-height: 1.15; }
+.ol-hero p { margin: 0 0 16px; color: #fff; opacity: .95; }
+.ol-hero img { width: 100%; height: auto; border-radius: 16px; background: #fff; box-shadow: 0 10px 30px #0004; }
+.ol-cta { display: inline-block; background: #d62f2f; color: #fff !important; font-weight: 700; padding: 12px 22px; border-radius: 12px; text-decoration: none; }
+.ol-cta:hover { background: #b82424; }
+.ol-vorteile { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 4px; }
+.ol-vorteile span { background: #fff; border: 1px solid #eadccd; border-radius: 999px; padding: 5px 13px; font-size: .88em; }
+.ol-radio { position: absolute; opacity: 0; pointer-events: none; }
+.ol-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 12px; }
+.ol-tab { cursor: pointer; font-weight: 700; border: 2px solid #1f6b4f; background: #fff; color: #1f6b4f; border-radius: 999px; padding: 6px 15px; }
+.ol-r-alle:checked ~ .ol-tabs .ol-t-alle, .ol-r-tassen:checked ~ .ol-tabs .ol-t-tassen,
+.ol-r-shirts:checked ~ .ol-tabs .ol-t-shirts, .ol-r-kinder:checked ~ .ol-tabs .ol-t-kinder { background: #1f6b4f; color: #fff; }
+.ol-radio:focus-visible ~ .ol-tabs { outline: 3px solid #f2b705; outline-offset: 4px; border-radius: 12px; }
+.ol-grid { display: none; grid-template-columns: repeat(4, 1fr); gap: 14px; }
+.ol-r-alle:checked ~ .ol-g-alle, .ol-r-tassen:checked ~ .ol-g-tassen,
+.ol-r-shirts:checked ~ .ol-g-shirts, .ol-r-kinder:checked ~ .ol-g-kinder { display: grid; }
+.ol-p { background: #fff; border: 1px solid #eadccd; border-radius: 16px; overflow: hidden; text-decoration: none; color: inherit;
+  display: flex; flex-direction: column; transition: transform .2s, box-shadow .2s; }
+.ol-p:hover { transform: translateY(-3px); box-shadow: 0 10px 24px #0001; }
+.ol-bild { position: relative; display: block; aspect-ratio: 1; background: #fff; }
+.ol-bild img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.ol-neu { position: absolute; top: 9px; left: 9px; background: #f2b705; color: #3b2a20; font-weight: 700; font-size: .8em; padding: 2px 9px; border-radius: 8px; }
+.ol-info { padding: 10px 13px 13px; display: flex; flex-direction: column; gap: 1px; flex: 1; border-top: 1px solid #f3ebe2; }
+.ol-info > span { color: #7a6658; font-size: .9em; }
+.ol-info .ol-preis { font-weight: 700; font-size: 1.2em; color: #1f6b4f; margin-top: 5px; }
+.ol-preis small { font-weight: 400; font-size: .58em; color: #7a6658; }
+.ol-an { margin-top: auto; padding-top: 8px; color: #d62f2f !important; font-weight: 700; font-size: .95em !important; }
+.ol-shop { align-items: center; justify-content: center; text-align: center; padding: 18px; gap: 6px;
+  background: linear-gradient(160deg, #fff4dc, #ffe7c2); border: 2px dashed #f2b705; }
+.ol-shop-i { font-size: 2.6em; }
+.ol-shop b { font-size: 1.15em; }
+.ol-shop > span:not(.ol-shop-i) { color: #6b5a50; font-size: .9em; }
+.ol-hinweis { font-size: .82em; color: #7a6658; margin-top: 12px; }
+@media (max-width: 860px) { .ol-grid { grid-template-columns: repeat(3, 1fr); } }
+@media (max-width: 640px) {
+  .ol-hero { grid-template-columns: 1fr; padding: 20px; } .ol-hero h1, .ol-hero h2 { font-size: 1.5em; }
+  .ol-hero img { max-width: 260px; margin: 0 auto; }
+  .ol-grid { grid-template-columns: 1fr 1fr; gap: 10px; } .ol-info { padding: 8px 10px 10px; }
+}
+.onni-laden .ol-hero h1, .onni-laden .ol-hero h2 { color: #fff !important; -webkit-text-fill-color: #fff; background: none; }
+.ol-preis small { display: block; margin-top: 1px; }
