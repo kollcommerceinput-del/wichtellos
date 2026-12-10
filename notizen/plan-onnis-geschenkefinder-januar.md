@@ -23,3 +23,8 @@ Entscheidung 10.12.: **kein Umbau vor Weihnachten** (Hochsaison, Risiko für Goo
 ## Vorher im PartnerNet prüfen (Vergütungskatalog)
 - Provisions-Obergrenze je Artikel (angeblich 10 €, nicht für Bücher/Musik/DVD/Spielzeug) und Satz für Elektronik.
 - Bringen Amazon-Gutscheine Provision? Welche Probeabo-Aktionsseiten zählen (Link-Ziel genau so verwenden).
+
+## Stand 10.12. abends
+- Testseite /finder-vorschau-q7m/ lokal fertig (assets/onni-finder.js|css, finder_ideen.py, build.py `finder_test_page`), getestet Handy+PC. Noch NICHT gepusht (Toni fragen).
+- Bilder/Videos (9 Motive, Video bei hallo + auspacken): Toni hat sie an video-bauen-84 abgegeben (Auftrag 10.12.). Ablage
+  marketing/finder-konzept/onni-medien/roh/ → PC wandelt in webp/mp4 nach website/fotos/onni-finder/ (Namen siehe FINDER_MEDIA in build.py).
