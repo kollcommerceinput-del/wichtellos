@@ -419,6 +419,9 @@ def mehr_inhalt(path, body, extra):
 
 def page(path, title, desc, body, extra='', noindex=False, crumb=None, mascot=None, playful=False, body_class=''):
     body, extra = mehr_inhalt(path, body, extra)
+    if path in ONNI_REIHE_SEITEN and 'onni-reihe' not in body and '</article>' in body:  # Onni-Tassen vor dem Seitenende (10.12.)
+        i = body.rfind('</article>')
+        body = body[:i] + onni_reihe('ratgeber-' + path.strip('/')) + '\n' + body[i:]
     if path in VIDEO_EINBAU and VIDEO_EINBAU[path]['src'] not in body:  # Video direkt unter die Einleitung
         m = re.search(r'<p class="lead">.*?</p>', body, re.S)
         if m:
@@ -2682,6 +2685,27 @@ def onni_laden(kampagne, ueberschrift='h2'):
 </section>'''
 
 
+ONNI_REIHE_SEITEN = {'/geschenke-fuer-oma-und-opa/', '/geschenke-fuer-frauen/', '/wichtelgeschenke-fuer-kollegen/',
+                     '/nikolaus-geschenke/', '/wichtelgeschenke-unter-30-euro/'}
+
+
+def onni_reihe(kampagne):
+    """Kurze Reihe auf Ratgeber-Seiten: 3 Onni-Tassen + Kachel zum Onni-Laden (Toni 10.12.)."""
+    from onni_shop import MOTIVE, PRODUKTE
+    utm = f'utm_source=wichtellos&amp;utm_medium=website&amp;utm_campaign={kampagne}'
+    typ, preis, _ = PRODUKTE['31']
+    karten = ''.join(
+        f'<a class="ol-p" href="{SHOP_URL}/{pfad}?sellable={sid}-31&amp;{utm}" target="_blank" rel="noopener"><span class="ol-bild">'
+        f'<img src="/fotos/onni-shop/{sid}-31.webp" alt="{typ} „{esc(name)}“ aus dem WichtelLos-Shop" width="400" height="400" loading="lazy" decoding="async"></span>'
+        f'<span class="ol-info"><b>{esc(name)}</b><span>{typ}</span><span class="ol-preis">{preis}<small> inkl. MwSt., zzgl. Versand</small></span>'
+        f'<span class="ol-an">Ansehen im Shop →</span></span></a>'
+        for name, pfad, sid in (MOTIVE['herz'], MOTIVE['keks'], MOTIVE['ulla']))
+    return (f'<section class="onni-reihe"><h2>🎁 Von Onni: Tassen aus unserem Shop</h2>'
+            f'<p>Der kleine Wichtel aus Onnis Adventskalender als Geschenk, auf Tasse, Beutel oder Shirt.</p>'
+            f'<div class="ol-grid ol-reihe">{karten}<a class="ol-p ol-shop" href="/wichtel-tassen/#onni-laden"><span class="ol-shop-i" aria-hidden="true">🎁</span>'
+            f'<b>Alle Onni-Geschenke</b><span>Tassen, Taschen, Shirts und Hoodies</span><span class="ol-an">Ansehen →</span></a></div></section>')
+
+
 def shop_link(slug, mid, produkt, design=None):
     # 12.11.: Spreadshop braucht die Design-ID im Pfad (/<name>-A<Design-ID>?sellable=…), ohne sie kommt 404
     if design and not slug.endswith(f'-A{design}'):
@@ -4767,6 +4791,19 @@ def _finder_produkt(ad, q, bis):
     return pr
 
 
+def _onni_finder():
+    """Onni-Produkte aus dem eigenen Shop für die Karte „Von Onni“ im Geschenkefinder (Toni 10.12.)."""
+    from onni_shop import MOTIVE, PRODUKTE
+    utm = 'utm_source=wichtellos&utm_medium=website&utm_campaign=geschenkefinder'
+    out = []
+    for pt, kinder in (('31', 0), ('814', 1)):
+        typ, preis, farbe = PRODUKTE[pt]
+        for name, pfad, sid in MOTIVE.values():
+            out.append([name, typ, preis, float(preis.split()[0].replace(',', '.')), f'/fotos/onni-shop/{sid}-{pt}.webp',
+                        f'{SHOP_URL}/{pfad}?sellable={sid}-{pt}' + (f'&appearance={farbe}' if farbe else '') + '&' + utm, kinder])
+    return out
+
+
 def finder_neu_page():
     from finder_ideen import export as finder_export, STUFEN, GOENN, FINDER_MAG
     from geschenke import ANLAESSE, ANL_HART
@@ -4813,6 +4850,7 @@ def finder_neu_page():
         'tag': FINDER_TAG or AMAZON_TAG, 'stufen': STUFEN, 'hart': ANL_HART,
         'anlaesse': ANLAESSE, 'mag': FINDER_MAG, 'magSatz': FINDER_MAG_SATZ, 'arten': FINDER_ARTEN,
         'personen': FINDER_PERSONEN,
+        'onni': _onni_finder(),
         'media': {k: {'bild': FINDER_MEDIEN + b, 'video': (FINDER_MEDIEN + v) if v else '', 'loop': loop, 'ph': ph, 'name': name}
                   for k, (b, v, loop, ph, name) in FINDER_MEDIA.items()},
         'tiktok': 'https://www.tiktok.com/@wichtellos',

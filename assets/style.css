@@ -1158,3 +1158,6 @@ table.vergleich tbody th { font-weight: 700; }
 }
 .onni-laden .ol-hero h1, .onni-laden .ol-hero h2 { color: #fff !important; -webkit-text-fill-color: #fff; background: none; }
 .ol-preis small { display: block; margin-top: 1px; }
+.onni-reihe { margin: 28px 0; padding: 18px; border-radius: 18px; background: #fff8ec; border: 1px solid #f0dfc4; }
+.onni-reihe h2 { margin-top: 0; }
+.onni-reihe .ol-grid { display: grid; }

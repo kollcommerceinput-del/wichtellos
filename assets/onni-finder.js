@@ -426,6 +426,7 @@
     e.innerHTML = `<h2>${gezeigt.length} Ideen ${st.p ? 'für ' + esc(st.p[4]) : 'für dich'}</h2>`
       + '<p class="of-transparenz">Als Amazon-Partner verdienen wir an qualifizierten Verkäufen. Für dich bleibt der Preis gleich. Links mit * führen zu Amazon.</p>'
       + `<div class="of-ideen">${gezeigt.map((i) => ideeHtml(i, neu)).join('')}</div>`
+      + onniKarte()
       + '<div class="of-reihe"><button type="button" class="of-btn of-btn-hell" data-mischen>🎲 Neue Ideen zeigen</button>'
       + '<button type="button" class="of-btn of-btn-hell" data-aendern>✏️ Antworten ändern</button>'
       + '<button type="button" class="of-btn of-btn-hell" data-teilen>🔗 Link zu diesen Ideen</button></div>'
@@ -437,6 +438,21 @@
       + `Und meine Abenteuer gibt es auf <a href="${esc(C.tiktok)}" target="_blank" rel="noopener">TikTok</a>. Dein Onni</p></div>`;
     if (geheim) e.querySelector('.of-tipp').prepend(media('geheimtipp'));
     zeige('#of-ergebnis'); nachOben(); fokus('#of-ergebnis');
+  };
+
+  // ---------- „Von Onni“: ein Produkt aus dem eigenen Shop unter den Ideen (Toni 10.12.) ----------
+  const onniKarte = () => {
+    const grenze = st.budget && st.budget < 9999 ? st.budget : 1e9;
+    const kind = st.p && ['kind'].includes(st.p[0]);
+    const wahl = (C.onni || []).filter((o) => o[3] <= grenze && (kind ? true : !o[6]));
+    if (!wahl.length) return '';
+    const vorn = kind ? wahl.filter((o) => o[6]) : wahl;
+    const [n, typ, preis, , img, url] = (vorn.length ? vorn : wahl)[Math.floor(Math.random() * (vorn.length || wahl.length))];
+    return `<a class="of-vononni" href="${esc(url)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="${esc(typ)} „${esc(n)}“" width="400" height="400" loading="lazy">`
+      + `<span><span class="of-vo-etikett">🎁 Von Onni</span><b>${esc(n)}, ${esc(typ)}</b>`
+      + `<span>Aus unserem eigenen WichtelLos-Shop. Mit Onni aus dem Adventskalender.</span>`
+      + `<span class="of-vo-preis">${esc(preis)} <small>inkl. MwSt., zzgl. Versand</small></span>`
+      + `<span class="of-vo-knopf">Im Onni-Shop ansehen →</span></span></a>`;
   };
 
   const ANZAHL = 6;
