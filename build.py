@@ -4718,6 +4718,22 @@ def weiterleitung(alt, neu):
 <body><p>Diese Seite ist umgezogen: <a href="{neu}">weiter zu Onnis Geschenkefinder</a>.</p></body></html>''', encoding='utf-8')
 
 
+def _finder_produkt(ad, q, bis):
+    """Erstes passendes Amazon-Produkt (Bild + Preis) zur Suche; Produktname muss ein Suchwort enthalten."""
+    mx = str(bis) if bis < 9999 else ''
+    treffer = [x for x in ad['suche'].get(f'{q}|{mx}', []) or ad['suche'].get(q + '|', []) if x.get('img') and x.get('preis')]
+    woerter = [w[:max(4, len(w) - 2)] for w in re.findall(r'\w{4,}', q.lower())]
+    treffer = [x for x in treffer if any(w in x['titel'].lower() for w in woerter)]
+    if not treffer:
+        return None
+    x = treffer[0]
+    url = re.sub(r'([?&]tag=)[^&]+', r'\g<1>' + (FINDER_TAG or AMAZON_TAG), x['url'])
+    pr = {'url': url, 'img': x['img'], 'preis': x['preis'], 'betrag': x['betrag'], 'titel': x['titel']}
+    if x.get('rabatt'):
+        pr.update(rabatt=x['rabatt'], statt=x['statt'], statt_art=x.get('statt_art', 'Statt:'))
+    return pr
+
+
 def finder_neu_page():
     from finder_ideen import export as finder_export, STUFEN, GOENN, FINDER_MAG
     from geschenke import ANLAESSE, ANL_HART
@@ -4732,29 +4748,35 @@ def finder_neu_page():
         if datetime.now(timezone.utc) - zeit <= timedelta(hours=24):
             stand_iso, stand_text = ad['stand'], _berlin(zeit).strftime('%d.%m.%Y, %H:%M')
             for e in roh:
-                mx = str(e[4]) if e[4] < 9999 else ''
-                treffer = [x for x in ad['suche'].get(f'{e[2]}|{mx}', []) or ad['suche'].get(e[2] + '|', []) if x.get('img') and x.get('preis')]
-                # Passt das Produkt? Mind. ein Suchwort (Stamm) muss im Amazon-Titel stehen; Gutscheine nur als Suchlink (Toni 10.12.)
-                woerter = [w[:max(4, len(w) - 2)] for w in re.findall(r'\w{4,}', e[2].lower())]
-                treffer = [x for x in treffer if any(w in x['titel'].lower() for w in woerter)]
-                if re.search(r'gutschein|erlebnis', e[0].lower()):
-                    treffer = []
-                if treffer and not e[10]:
-                    x = treffer[0]
-                    url = re.sub(r'([?&]tag=)[^&]+', r'\g<1>' + (FINDER_TAG or AMAZON_TAG), x['url'])
-                    pr = {'url': url, 'img': x['img'], 'preis': x['preis'], 'betrag': x['betrag'], 'titel': x['titel']}
-                    if x.get('rabatt'):
-                        pr.update(rabatt=x['rabatt'], statt=x['statt'], statt_art=x.get('statt_art', 'Statt:'))
+                pr = None if e[10] or re.search(r'gutschein|erlebnis', e[0].lower()) else _finder_produkt(ad, e[2], e[4])
+                if pr:
                     e.append(pr)
                     n_prod += 1
     print(f'Geschenkefinder: {len(roh)} Ideen, {n_prod} mit Produktbild/Preis')
+    # Hobby-Ideen (10.12.: 425 Hobbys × Vorlagen wie im alten Generator) – Ideen entstehen im Browser,
+    # Produkte dazu kommen aus hobby-produkte.json (wird erst bei einem Hobby-Treffer geladen)
+    from hobbys import HOBBYS, BAUSTEINE
+    hob_pr = {}
+    if stand_iso:
+        for h in HOBBYS:
+            for b in BAUSTEINE.get(h[3], BAUSTEINE['a']):
+                q = b[2].replace('{L}', h[0])
+                if q not in hob_pr:
+                    pr = _finder_produkt(ad, q, b[3])
+                    if pr:
+                        hob_pr[q] = pr
+    hob_daten = json.dumps(hob_pr, ensure_ascii=False, separators=(',', ':'))
+    print(f'Geschenkefinder: {len(HOBBYS)} Hobbys, {len(hob_pr)} Hobby-Suchen mit Produktbild/Preis')
     daten = json.dumps(roh, ensure_ascii=False, separators=(',', ':'))
     ordner = OUT / FINDER_TEST_PFAD.strip('/')
     ordner.mkdir(parents=True, exist_ok=True)
     (ordner / 'ideen.json').write_text(daten, encoding='utf-8')
+    (ordner / 'hobby-produkte.json').write_text(hob_daten, encoding='utf-8')
     n_ideen = len(json.loads(daten))
     cfg = {
         'src': FINDER_TEST_PFAD + 'ideen.json?v=' + hashlib.md5(daten.encode('utf-8')).hexdigest()[:8],
+        'hobbys': HOBBYS, 'bausteine': BAUSTEINE,
+        'hobbySrc': FINDER_TEST_PFAD + 'hobby-produkte.json?v=' + hashlib.md5(hob_daten.encode('utf-8')).hexdigest()[:8],
         'tag': FINDER_TAG or AMAZON_TAG, 'stufen': STUFEN, 'hart': ANL_HART,
         'anlaesse': ANLAESSE, 'mag': FINDER_MAG, 'magSatz': FINDER_MAG_SATZ, 'arten': FINDER_ARTEN,
         'personen': FINDER_PERSONEN,

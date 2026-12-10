@@ -79,7 +79,18 @@ def main():
     fest = ROOT / 'amazon-fest.json'  # feste ASINs je Suchbegriff (Marketing 08.12.)
     if fest.exists():
         asins |= {v for k, v in json.loads(fest.read_text(encoding='utf-8')).items() if not k.startswith('_')}
-    print(f'{len(such)} Suchbegriffe, {len(asins)} feste ASINs')
+    # Hobby-Ideen des Geschenkefinders (425 Hobbys × Vorlagen) – laufen ZULETZT und zählen nicht zum Abbruch:
+    # wird das Tageskontingent knapp, fehlen nur Hobby-Bilder, die Ratgeber-Karten bleiben vollständig.
+    sys.path.insert(0, str(ROOT))
+    from hobbys import HOBBYS, BAUSTEINE
+    hobby = {}
+    for h in HOBBYS:
+        for b in BAUSTEINE.get(h[3], BAUSTEINE['a']):
+            q = b[2].replace('{L}', h[0])
+            k = schluessel(q, str(b[3]))
+            if k not in such:
+                hobby.setdefault(k, (q, str(b[3])))
+    print(f'{len(such)} Suchbegriffe, {len(hobby)} Hobby-Suchen, {len(asins)} feste ASINs')
     tok, tok_zeit = ca.token(), time.time()
     kopf = lambda: {'Authorization': f'Bearer {tok}', 'Content-Type': 'application/json', 'x-marketplace': ca.MARKT}
     daten = {'stand': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'suche': {}, 'asin': {}}
@@ -111,6 +122,26 @@ def main():
                 if p:
                     daten['asin'][p['asin']] = p
         time.sleep(1.1)
+    hf = hf_folge = 0
+    for i, (k, (q, mx)) in enumerate(sorted(hobby.items()), 1):
+        if time.time() - tok_zeit > 3000:
+            tok, tok_zeit = ca.token(), time.time()
+        code, r = ca.post(ca.BASIS + 'searchItems', {'marketplace': ca.MARKT, 'partnerTag': ca.TAG, 'resources': RES, 'keywords': q,
+                                                      'itemCount': 3, 'maxPrice': int(mx) * 100}, kopf())
+        if code != 200:
+            hf += 1
+            hf_folge += 1
+            if hf_folge >= 25:
+                print(f'  Hobby-Suchen nach {i} abgebrochen (25 Fehler in Folge, Code {code})')
+                break
+        else:
+            hf_folge = 0
+            kand = [p for p in map(produkt, (r.get('searchResult') or {}).get('items', [])) if p]
+            daten['suche'][k] = sorted([p for p in kand if p['betrag'] is None or p['betrag'] <= int(mx)], key=lambda p: p['rang'])
+        if i % 200 == 0:
+            print(f'  Hobby {i}/{len(hobby)}')
+        time.sleep(1.1)
+    print(f'Hobby-Suchen: {hf} Fehler')
     if fehler > len(such) * 0.2:
         sys.exit(f'Abbruch: {fehler} Fehler bei {len(such)} Abfragen – alte Datei bleibt.')
     ziel.write_text(json.dumps(daten, ensure_ascii=False, indent=0), encoding='utf-8')

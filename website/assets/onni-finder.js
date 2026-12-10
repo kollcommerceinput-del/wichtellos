@@ -59,7 +59,32 @@
     $('#of-frage').innerHTML = '<p>Onnis Ideen konnten nicht geladen werden. Bitte lade die Seite neu.</p>';
     return;
   }
-  const NACH_NAME = new Map(IDEEN.map((i) => [i.n, i]));
+  // ---------- Hobbys (425 wie im alten Generator): Ideen aus Vorlagen, Produkte werden nachgeladen ----------
+  const ALLE_PERS = ['mann', 'frau', 'freund', 'teen', 'kollege', 'papa', 'partner', 'mama', 'kind', 'opa', 'oma', 'paar'];
+  let HOBPR = null, hobLaden = null;
+  const hobbyProdukte = () => hobLaden || (hobLaden = fetch(C.hobbySrc).then((r) => r.json()).then((d) => { HOBPR = d; }).catch(() => { HOBPR = {}; }));
+  const HOB = [];
+  for (const [L, K, mag, typ, fl] of C.hobbys) {
+    for (const [n, t, q, b, kindOk] of C.bausteine[typ] || C.bausteine.a) {
+      const w = ALLE_PERS.filter((x) => !(x === 'kind' && !(fl === 'k' && kindOk)) && !(fl === '18' && ['teen', 'kollege'].includes(x)));
+      const i = { n: n.replace(/\{L\}/g, L).replace(/\{K\}/g, K), t: t.replace(/\{L\}/g, L).replace(/\{K\}/g, K), q: q.replace(/\{L\}/g, L),
+        w, b, m: [mag], a: [], r: [], s: '', p: 1, u: '', hob: L.toLowerCase() };
+      Object.defineProperty(i, 'pr', { get() { return HOBPR && HOBPR[this.q]; } });
+      HOB.push(i);
+    }
+  }
+  const NACH_NAME = new Map([...HOB, ...IDEEN].map((i) => [i.n, i]));
+  // Hobby im Suchtext? „Angeln“, „angelt“, „Papa geht gern angeln“, „Modellbahn“ …
+  const HOB_NAMEN = [...new Set(C.hobbys.map((h) => h[0].toLowerCase()))];
+  const findeHobbys = (text) => {
+    const t = text.toLowerCase();
+    const woerter = t.split(/[^\p{L}\d]+/u).filter((w) => w.length >= 3);
+    // Verb-Endungen weg: angeln/angelt → angel, stricken/strickt → strick, backen/backt → back
+    const stamm = (w) => w.replace(/(en|er|st|t|e|n)$/, '');
+    return HOB_NAMEN.filter((h) => (h.includes(' ') || h.includes('-')) ? t.includes(h)
+      : woerter.some((w) => w === h || (stamm(h).length >= 4 && stamm(w) === stamm(h))));
+  };
+  let suchHobbys = [];
 
   // ---------- Zustand ----------
   const heute = new Date(), mon = heute.getMonth() + 1, tag = heute.getDate();
@@ -96,7 +121,8 @@
   const direkt = () => {
     const opt = (v, t, an) => `<option value="${esc(v)}"${an ? ' selected' : ''}>${esc(t)}</option>`;
     $('#of-frage').innerHTML = '<h2>Direkt suchen</h2>'
-      + `<label class="of-feld"><b>Stichwort oder Wunsch</b><input type="search" id="of-q" value="${esc(st.q)}" placeholder="z. B. Oma backt gerne" autocomplete="off" enterkeyhint="search"></label>`
+      + `<label class="of-feld"><b>Stichwort oder Wunsch</b><input type="search" id="of-q" value="${esc(st.q)}" placeholder="z. B. Oma backt gerne, Angeln, Modellbahn" autocomplete="off" enterkeyhint="search" list="of-hobbyliste"></label>`
+      + `<datalist id="of-hobbyliste">${[...new Set(C.hobbys.map((h) => h[0]))].sort((a, b) => a.localeCompare(b, 'de')).map((h) => `<option value="${esc(h)}">`).join('')}</datalist>`
       + '<div class="of-felder">'
       + `<label class="of-feld"><b>Für wen?</b><select data-sel="p">${opt('', 'Alle', !st.p)}${C.personen.map((p) => opt(p[0], p[1], st.p && st.p[0] === p[0])).join('')}</select></label>`
       + `<label class="of-feld"><b>Anlass</b><select data-sel="anlass">${opt('', 'Egal', !st.anlass)}${C.anlaesse.map((a) => opt(a[0], a[1], st.anlass === a[0])).join('')}</select></label>`
@@ -223,8 +249,10 @@
   const wortAnfang = (txt, w) => new RegExp(`(^|[^\\p{L}])${w.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}`, 'iu').test(txt);
   let suchStaemme = [], suchMag = new Set(), suchBonus = [];
   const sucheVorbereiten = () => {
-    suchStaemme = []; suchMag = new Set(); suchBonus = [];
+    suchStaemme = []; suchMag = new Set(); suchBonus = []; suchHobbys = [];
     if (!st.q) return;
+    suchHobbys = findeHobbys(st.q);
+    if (suchHobbys.length && !HOBPR) hobbyProdukte();
     for (const w of st.q.toLowerCase().split(/[^\p{L}\d]+/u)) {
       if (w.length < 3 || STOPP.has(w)) continue;
       if (WER_WORT[w]) { if (!st.p && PERS[WER_WORT[w]]) st.p = PERS[WER_WORT[w]]; continue; }
@@ -248,7 +276,8 @@
   const passend = () => {
     const P = st.p ? st.p[6].split(' ') : null;
     const winterOk = ['weih', 'niko', 'wicht'].includes(st.anlass) || mon >= 11 || (mon === 1 && tag <= 6);
-    return IDEEN.filter((i) => {
+    const hob = suchHobbys.length ? HOB.filter((i) => suchHobbys.includes(i.hob)) : [];
+    return [...hob, ...IDEEN].filter((i) => {
       if (gesperrt.has(i.n)) return false;
       if (P && !P.some((x) => i.w.includes(x))) return false;
       if (st.budget && st.budget < 9999 && i.b > st.budget) return false;
@@ -258,6 +287,7 @@
       if (i.s === 'ostern' && st.anlass !== 'ost') return false;
       if (/ab 18/i.test(i.n) && P && P.some((x) => KINDLICH.includes(x))) return false;
       if (st.art.has('schnell') && i.u) return false; // Shop-Druck dauert, „muss schnell gehen“ = nur Amazon
+      if (i.hob) return true;  // Hobby-Ideen passen zum gesuchten Hobby
       if ((suchStaemme.length || suchMag.size) && !suchTreffer(i)) return false;
       return true;
     });
@@ -275,6 +305,7 @@
     if (d !== null) s += [8, 4, 0][d] ?? -6;
     if (i.m.some((m) => langweilig.has(m))) s -= 3;
     s += suchTreffer(i) * 5;
+    if (i.hob || suchHobbys.some((h) => `${i.n} ${i.q}`.toLowerCase().includes(h.replace(/(en|n)$/, '')))) s += 7;  // genau das Hobby zuerst
     if (suchBonus.length) { const txt = `${i.n} ${i.q}`.toLowerCase(); s += suchBonus.filter((w) => txt.includes(w)).length * 6; }
     if (produkt(i)) s += 1.5;  // mit Bild und Preis lieber zeigen
     return s + i.p * 0.15 + Math.random() * 1.5;
@@ -290,7 +321,7 @@
     if (pool.filter((i) => !gesehen.has(i.n)).length < anzahl) gesehen.clear();
     pool = pool.filter((i) => !gesehen.has(i.n)).map((i) => [punkte(i), i]).sort((x, y) => y[0] - x[0]).map((x) => x[1]);
     const out = [], themen = new Set();
-    const vielfalt = !suchBonus.length && !suchStaemme.length;  // bei Stichwort-Suche lieber genau als bunt
+    const vielfalt = !suchBonus.length && !suchStaemme.length && !suchHobbys.length;  // bei Stichwort-Suche lieber genau als bunt
     for (const i of pool) { if (out.length >= anzahl || !vielfalt) break; if (!themen.has(i.m[0] || i.n)) { out.push(i); themen.add(i.m[0] || i.n); } }
     for (const i of pool) { if (out.length >= anzahl) break; if (!out.includes(i)) out.push(i); }
     out.forEach((i) => gesehen.add(i.n));
@@ -409,9 +440,10 @@
   };
 
   const ANZAHL = 6;
-  const auspacken = () => {
+  const auspacken = async () => {
     maxB = 0;
     sucheVorbereiten();
+    if (suchHobbys.length) await hobbyProdukte();
     gezeigt = waehle(ANZAHL, new Set());
     if (RUHIG || !gezeigt.length) { ergebnis(); return; }
     const a = $('#of-auspacken');
@@ -577,6 +609,6 @@
     } catch { geteilt = null; }
   }
   if (geteilt) { sag('Schau mal, jemand hat dir meinen Geschenkesack geschickt!'); vorher = '#of-frage'; frage(); sackZeigen(); }
-  else if (ausAdresse()) { frage(); sucheVorbereiten(); gezeigt = waehle(ANZAHL, new Set()); ergebnis(false); }
+  else if (ausAdresse()) { frage(); sucheVorbereiten(); if (suchHobbys.length) await hobbyProdukte(); gezeigt = waehle(ANZAHL, new Set()); ergebnis(false); }
   else frage();
 })();
