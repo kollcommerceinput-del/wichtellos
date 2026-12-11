@@ -4812,7 +4812,8 @@ def produkt_feed():
     ChatGPT holt die Datei selbst; spätestens alle 14 Tage muss sie neu erzeugt werden (jeder Build reicht)."""
     import csv, io
     from onni_shop import MOTIVE, PRODUKTE
-    utm = 'utm_source=chatgpt&utm_medium=produktfeed&utm_campaign=onni'
+    # url muss auf der bestätigten Domain liegen (ChatGPT lehnt myspreadshop.de ab) → Onni-Laden auf /wichtel-tassen/,
+    # dort sind alle 28 Produkte (über die 4 Reiter); gekauft wird von dort im Spreadshop.
     art = {  # Produkttyp: (Kategorie, Zusatz zur Beschreibung, Geschlecht, Altersgruppe)
         '31': ('Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs', 'Weiße Keramiktasse, spülmaschinenfest.', '', 'adult'),
         '268': ('Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs', 'Keramiktasse mit farbigem Henkel und Innenseite.', '', 'adult'),
@@ -4838,7 +4839,7 @@ def produkt_feed():
                 f'{typ} mit dem Motiv „{name}“: Onni ist der kleine Wichtel aus den WichtelLos-Geschichten auf Instagram, '
                 f'TikTok und YouTube. {zusatz} Schönes Geschenk zum Wichteln, für Wichtel-Fans und für die Weihnachtszeit. '
                 'Gedruckt und verschickt von Spreadshirt.',
-                f'{SHOP_URL}/{pfad}?sellable={sid}-{pt}' + (f'&appearance={farbe}' if farbe else '') + '&' + utm,
+                f'https://wichtellos.de/wichtel-tassen/?produkt=onni-{m}-{pt}#onni-laden',
                 'WichtelLos', 'Spreadshirt (sprd.net AG)', SHOP_URL + '/',
                 f'https://wichtellos.de/fotos/onni-shop/{sid}-{pt}.jpg', 'in_stock', f'{betrag} EUR', 'new', kat,
                 'Weiß' if farbe == '1' or pt == '31' else '', geschlecht, alter, '["DE"]', 'DE'])
