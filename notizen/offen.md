@@ -964,6 +964,7 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 10.12. ~14:15 Runde: TikTok Socken-Reel sandraganschowrot (❤️❤️❤️) + IG-DM Maria Sommerlath (Herzen auf Story) → je „❤️ Danke, dein Onni“. IG-Kommentare, FB, YT nichts offen.
 - 10.12. ~14:55 Runde (nach Pause): TikTok „Ab morgen…“ susanneschoenig (Emojis) – Herz + „❤️ Danke, dein Onni“. IG, DMs, FB, YT nichts offen.
 - 10.12. ~15:25 Runde: T10 IG blindie042 (Mandarinen-Gesichter, blaue Nase) – Herz + Antwort (53). TikTok gabrielepovoden (Emojis) – Herz + „❤️ Danke, dein Onni“. IG-DM skargen_one: „Als Kuschelwichtel für die Kinder wäre auch toll“ → bedankt, „merken wir uns“ (Produktidee Onni-Plüsch an Toni gemeldet). FB, YT nichts offen.
+- 11.12. ~8:15 Runde: IG T11 lesekatze7 (Brummkasten + Lichtwichtel) – Herz + Antwort. DMs, FB, TikTok, YT nichts offen.
 - 11.12. ~7:45 Runde: IG-DM Sonnenschein (Story-Reaktion 😍) → „❤️ Danke, dein Onni“. IG T11: faeloria26 (blaue Nase), magic_photos_27 (Guten Morgen), bettinavandencruysen (ihr Lichtelwichtel ausgezogen) – Herz + Antwort. FB, TikTok, YT nichts offen.
 - 11.12. ~7:15 Runde: IG T11 roswitha.petri (❤️ → „❤️ Danke, dein Onni“) und _sonnenschein123_ (Onni träumt vom Kühlschrank) – Herz + Antwort. DMs, FB, TikTok, YT nichts offen.
 - 11.12. ~6:45 Runde: IG T11 sillenewyork (Schlaf schön) – Herz + Antwort. DMs, FB, TikTok, YT nichts offen.
