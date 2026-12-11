@@ -964,6 +964,7 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 10.12. ~14:15 Runde: TikTok Socken-Reel sandraganschowrot (❤️❤️❤️) + IG-DM Maria Sommerlath (Herzen auf Story) → je „❤️ Danke, dein Onni“. IG-Kommentare, FB, YT nichts offen.
 - 10.12. ~14:55 Runde (nach Pause): TikTok „Ab morgen…“ susanneschoenig (Emojis) – Herz + „❤️ Danke, dein Onni“. IG, DMs, FB, YT nichts offen.
 - 10.12. ~15:25 Runde: T10 IG blindie042 (Mandarinen-Gesichter, blaue Nase) – Herz + Antwort (53). TikTok gabrielepovoden (Emojis) – Herz + „❤️ Danke, dein Onni“. IG-DM skargen_one: „Als Kuschelwichtel für die Kinder wäre auch toll“ → bedankt, „merken wir uns“ (Produktidee Onni-Plüsch an Toni gemeldet). FB, YT nichts offen.
+- 12.12. ~00:15 Runde: nichts Neues (IG-DMs, IG, FB, TikTok, YT). Regel neu (Toni 11.12.): Dateien nie auf C:/Scratchpad, Logo = marketing/insta-highlights/profil.jpg.
 - 11.12. ~23:45 Runde: IG Schnee-Reel bella_b.77 (große Flocken, nichts liegen geblieben) Herz + Antwort mit wichtellos.de. IG-DMs, FB, TikTok, YT nichts Neues.
 - 11.12. ~23:15 Runde: TikTok Socken-Video piwi0786 („die Borgers borgen Socken“) Herz + Antwort (138 Z., Link im Profil). IG-DMs, IG, FB, YT nichts Neues.
 - 11.12. ~22:45 Runde: IG ältere Posts: „Noch 1x schlafen“ h.mahlke58 (Emojis) + Türchen 10 tanya.oleshchuk (Herzen) je Herz + „❤️ Danke, dein Onni“; „Viel Spaß wünscht euch Onni“ klunkerwerkstatt2024 (freut sich jeden Morgen) Herz + Antwort mit wichtellos.de. IG-DMs, FB, TikTok, YT nichts Neues.
