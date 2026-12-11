@@ -4102,6 +4102,7 @@ def extras():
            'BEGIN:VALARM', 'ACTION:DISPLAY', 'DESCRIPTION:Onnis Adventskalender: neues Türchen', 'TRIGGER:PT0M', 'END:VALARM',
            'END:VEVENT', 'END:VCALENDAR']
     (OUT / 'onni-erinnerung.ics').write_bytes((CRLF.join(ics) + CRLF).encode('utf-8'))
+    produkt_feed()
     # Suchindex (läuft komplett im Browser, keine externen Dienste)
     from gifts import IDEAS, CAT_LABELS, AGE_LABELS
     idx = [{'u': '/', 't': 'Wichteln online auslosen', 'd': 'Kostenloser Wichtelgenerator: Namen eintragen, auslosen, geheime Links per WhatsApp – ohne Anmeldung.', 'k': 'Wichtelgenerator Julklapp Secret Santa Lose drucken Ausschlüsse Tipp', 'g': 's'}]
@@ -4803,6 +4804,45 @@ def _onni_finder():
             out.append([name, typ, preis, float(preis.split()[0].replace(',', '.')), f'/fotos/onni-shop/{sid}-{pt}.webp',
                         f'{SHOP_URL}/{pfad}?sellable={sid}-{pt}' + (f'&appearance={farbe}' if farbe else '') + '&' + utm, kinder])
     return out
+
+
+def produkt_feed():
+    """Produktliste für ChatGPT (Business Hub → Produkte → „Gehostete URL“, Toni 11.12.): /produkte.csv.
+    Quelle = Onni-Laden (onni_shop.py, Preise dort pflegen!). Fotos = JPG-Kopien in fotos/onni-shop/.
+    ChatGPT holt die Datei selbst; spätestens alle 14 Tage muss sie neu erzeugt werden (jeder Build reicht)."""
+    import csv, io
+    from onni_shop import MOTIVE, PRODUKTE
+    utm = 'utm_source=chatgpt&utm_medium=produktfeed&utm_campaign=onni'
+    art = {  # Produkttyp: (Kategorie, Zusatz zur Beschreibung, Geschlecht, Altersgruppe)
+        '31': ('Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs', 'Weiße Keramiktasse, spülmaschinenfest.', '', 'adult'),
+        '268': ('Home & Garden > Kitchen & Dining > Tableware > Drinkware > Mugs', 'Keramiktasse mit farbigem Henkel und Innenseite.', '', 'adult'),
+        '56': ('Apparel & Accessories > Handbags, Wallets & Cases > Handbags', 'Stoffbeutel aus Baumwolle in Weiß.', 'unisex', 'adult'),
+        '813': ('Apparel & Accessories > Clothing > Shirts & Tops', 'Bio-T-Shirt für Frauen in Weiß.', 'female', 'adult'),
+        '812': ('Apparel & Accessories > Clothing > Shirts & Tops', 'Bio-T-Shirt für Männer in Weiß.', 'male', 'adult'),
+        '814': ('Apparel & Accessories > Clothing > Shirts & Tops', 'Bio-T-Shirt für Kinder in Weiß.', 'unisex', 'kids'),
+        '654': ('Apparel & Accessories > Clothing > Activewear > Sweatshirts', 'Bio-Hoodie für Kinder in Weiß.', 'unisex', 'kids'),
+    }
+    felder = ['item_id', 'title', 'description', 'url', 'brand', 'seller_name', 'seller_url', 'image_url', 'availability',
+              'price', 'condition', 'product_category', 'color', 'gender', 'age_group', 'target_countries', 'store_country']
+    buf = io.StringIO()
+    w = csv.writer(buf, lineterminator='\n')
+    w.writerow(felder)
+    for m, (name, pfad, sid) in MOTIVE.items():
+        for pt, (typ, preis, farbe) in PRODUKTE.items():
+            if not (SRC / 'fotos' / 'onni-shop' / f'{sid}-{pt}.jpg').exists():
+                continue
+            kat, zusatz, geschlecht, alter = art[pt]
+            betrag = preis.split()[0].replace(',', '.')
+            w.writerow([
+                f'onni-{m}-{pt}', f'{typ} „{name}“ – Onni, der kleine Wichtel von WichtelLos',
+                f'{typ} mit dem Motiv „{name}“: Onni ist der kleine Wichtel aus den WichtelLos-Geschichten auf Instagram, '
+                f'TikTok und YouTube. {zusatz} Schönes Geschenk zum Wichteln, für Wichtel-Fans und für die Weihnachtszeit. '
+                'Gedruckt und verschickt von Spreadshirt.',
+                f'{SHOP_URL}/{pfad}?sellable={sid}-{pt}' + (f'&appearance={farbe}' if farbe else '') + '&' + utm,
+                'WichtelLos', 'Spreadshirt (sprd.net AG)', SHOP_URL + '/',
+                f'https://wichtellos.de/fotos/onni-shop/{sid}-{pt}.jpg', 'in_stock', f'{betrag} EUR', 'new', kat,
+                'Weiß' if farbe == '1' or pt == '31' else '', geschlecht, alter, '["DE"]', 'DE'])
+    (OUT / 'produkte.csv').write_text(buf.getvalue(), encoding='utf-8')
 
 
 def finder_neu_page():

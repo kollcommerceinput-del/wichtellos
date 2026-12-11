@@ -1,6 +1,6 @@
 # Onni-Produkte aus dem Spreadshop für den „Onni-Laden“ auf wichtellos.de (Toni 10.12.: „wie ein Online-Shop“).
 # Nur die Original-Onnis (gezeichnete Motive vom 05.12. kommen laut Plan aus dem Shop) und nur helle Produkte.
-# Fotos: fotos/onni-shop/<Sellable>.webp (aus dem eigenen Shop über Edge geholt, 10.12.). Preise Stand 10.12.2026.
+# Fotos: fotos/onni-shop/<Sellable>.webp (aus dem eigenen Shop über Edge geholt, 10.12.). Preise Stand 10.12.2026 (live geprüft 11.12.2026).
 MOTIVE = {  # Kürzel: (Name, Artikelpfad mit Design-ID, Sellable-Kennung, neu?)
     'herz': ('Onni mit Herz', 'onni+mit+herz-A32acacbae3a796d8', 'rqpyt1x2qimw'),
     'keks': ('Onni mit Keks', 'onni+mit+keks-A32acac9a403a09db', 'rqpyr9iqp2aj'),
