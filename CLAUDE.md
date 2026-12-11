@@ -54,7 +54,7 @@ wer Analyse, AdSense o. Ä. einbaut, muss Datenschutzerklärung, FAQ-Texte und E
   `msvalidate.01` (in `build.py`). Deckt Edge, DuckDuckGo, Yahoo, Ecosia, ChatGPT-Suche ab. Login: Konto mit KOLL-Logo als Profilbild (das Konto „KU“ hat keine Website – dort nichts anlegen). Stand 09.11.: Bing 1.–6.11. 54 Klicks/906 Aufrufe (mehr Klicks als Google: 26/1.210 in 28 Tagen), Platz 1–2 für „wichtel losen/auslosen“, „wichtelgenerator“; „wichtel-o-mat“ 158 Aufrufe Platz 8, 0 Klicks. AI Performance (Copilot): 156 Zitate in 6 Tagen, v. a. „wichteln auslosen“.
 - YouTube (05.11.): Kanal **@WichtelLos** https://www.youtube.com/@WichtelLos (ID UCBaoI654NB6hH052CYAT08Q, Google-Login
   kollcommerce.input@gmail.com, Dienste nicht verknüpft). Banner `marketing/youtube-banner.jpg` (`node marketing/render-youtube-banner.js`),
-  Logo = `marketing/instagram-profilbild.png`. Zielgruppe immer „nicht speziell für Kinder“ (Toni 04.12.: Publikum 45+, nichts für Kinder), Upload-Standards: Deutsch, Film & Animation,
+  Logo/Profilbild überall = `marketing/insta-highlights/profil.jpg` (3D-Onni grün mit Goldring, Toni 11.12.; alt: instagram-profilbild.png). Zielgruppe immer „nicht speziell für Kinder“ (Toni 04.12.: Publikum 45+, nichts für Kinder), Upload-Standards: Deutsch, Film & Animation,
   Tags, Standard-Beschreibung mit Link + KI-Hinweis. Jedes Video: KI-Verwendung „Ja“. Erstes Short 05.11.: youtube.com/shorts/RHBsgQK2bxk
   (TikTok-Countdown 26). Planen auf 0 Uhr erst nach Telefon-Bestätigung (youtube.com/verify, Toni). Links in Fuß, Onni-Seite, Schema, llms.txt.
 - E-Mail-Adresse der Website seit 05.11.: **wichtellos@mailbox.org** (Alias im mailbox.org-Postfach, Toni) – Impressum, Datenschutz, Schema.
