@@ -964,6 +964,7 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 10.12. ~14:15 Runde: TikTok Socken-Reel sandraganschowrot (❤️❤️❤️) + IG-DM Maria Sommerlath (Herzen auf Story) → je „❤️ Danke, dein Onni“. IG-Kommentare, FB, YT nichts offen.
 - 10.12. ~14:55 Runde (nach Pause): TikTok „Ab morgen…“ susanneschoenig (Emojis) – Herz + „❤️ Danke, dein Onni“. IG, DMs, FB, YT nichts offen.
 - 10.12. ~15:25 Runde: T10 IG blindie042 (Mandarinen-Gesichter, blaue Nase) – Herz + Antwort (53). TikTok gabrielepovoden (Emojis) – Herz + „❤️ Danke, dein Onni“. IG-DM skargen_one: „Als Kuschelwichtel für die Kinder wäre auch toll“ → bedankt, „merken wir uns“ (Produktidee Onni-Plüsch an Toni gemeldet). FB, YT nichts offen.
+- 12.12. ~07:15 Runde: IG Türchen 12 ute_schroter (wünscht mehr vom Wichtelwald) Herz + Antwort mit wichtellos.de. IG-DMs, FB, TikTok, YT nichts Neues.
 - 12.12. ~06:45 Runde: nichts Neues (IG-DM nur „Gefällt“ von Pusteblume auf Onnis Antwort; IG, FB, TikTok, YT).
 - 12.12. ~06:15 Runde: IG-DM Pusteblumes kleine Wunderwelt (2× Story-Reaktion 😍) „❤️ Danke, dein Onni“; TikTok Türchen 12 susanneschoenig (❤️❤️❤️) Herz + „❤️ Danke, dein Onni“. IG-Kommentare, FB, YT nichts Neues.
 - 12.12. ~05:45 Runde: IG Türchen 12 betina.we (nur Emojis) Herz + „❤️ Danke, dein Onni“. IG-DMs, FB, TikTok, YT nichts Neues.
