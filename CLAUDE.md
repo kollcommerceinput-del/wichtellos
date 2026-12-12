@@ -6,6 +6,15 @@ Ratgeber-Seiten mit Amazon-Partnerlinks. Betreiber: KOLL Commerce UG (haftungsbe
 **Eigenständiges Projekt – nie mit dem Shop-Repo `kollstore` oder dem Shop kollcommerce.de vermischen.**
 Antworten auf Deutsch.
 
+## Gemeinsames Team-Wissen (gilt vor allem anderen)
+
+Diese Dateien teilen sich wichtellos, video-bauen und Marketing. Bei Widerspruch zu eigenen Notizen gilt `G:\onni-team\`.
+Neue Regeln/Zuständigkeiten von Toni dort eintragen, nicht nur im eigenen Gedächtnis.
+
+@G:/onni-team/TEAM.md
+@G:/onni-team/REGELN.md
+@G:/onni-team/TAGESPLAN.md
+
 ## Aufbau (Kurzfassung)
 
 **Details zu jeder Seite, jedem Skript und jedem Marketing-Schritt: `notizen/aufbau-details.md`** – vor Arbeit an einer Seite,
