@@ -964,6 +964,7 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 10.12. ~14:15 Runde: TikTok Socken-Reel sandraganschowrot (❤️❤️❤️) + IG-DM Maria Sommerlath (Herzen auf Story) → je „❤️ Danke, dein Onni“. IG-Kommentare, FB, YT nichts offen.
 - 10.12. ~14:55 Runde (nach Pause): TikTok „Ab morgen…“ susanneschoenig (Emojis) – Herz + „❤️ Danke, dein Onni“. IG, DMs, FB, YT nichts offen.
 - 10.12. ~15:25 Runde: T10 IG blindie042 (Mandarinen-Gesichter, blaue Nase) – Herz + Antwort (53). TikTok gabrielepovoden (Emojis) – Herz + „❤️ Danke, dein Onni“. IG-DM skargen_one: „Als Kuschelwichtel für die Kinder wäre auch toll“ → bedankt, „merken wir uns“ (Produktidee Onni-Plüsch an Toni gemeldet). FB, YT nichts offen.
+- 12.12. ~01:45 Runde: IG Türchen 12 sylvietravelluxuslife, manuela.specht.3956, preuss.christine (Gute-Nacht-Grüße) je Herz + Antwort mit wichtellos.de (jetzt 8 Kommentare, alle beantwortet). IG-DMs, FB, TikTok, YT nichts Neues.
 - 12.12. ~01:15 Runde: IG Türchen 12 (online, 00:39) mariasommerlath (Herzen + „schlaf schön“) Herz + Antwort mit wichtellos.de. IG-DMs, FB, TikTok, YT nichts Neues.
 - 12.12. ~00:45 Runde: nichts Neues (IG-DMs, IG, FB, TikTok, YT).
 - 12.12. ~00:30 Indexierung Google: wichtellos.de /wichtel-tassen/ + Startseite; Spreadshop-Property /all (war „nicht auf Google“) + Shop-Startseite – alle „Indexierung wurde beantragt“. Bing nicht von Hand (IndexNow). Toni: beantragte URLs nie doppelt.
