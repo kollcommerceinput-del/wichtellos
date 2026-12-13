@@ -1,4 +1,5 @@
 """Nächtliche Aktualisierung der Amazon-Produktkarten (Marketing, Toni 08.12.: täglich 2:00 Uhr).
+Seit 13.12. (wichtellos): täglich nur Preise (~15 Min.), volle Suche 1× pro Woche (~3 Std.) oder mit --voll.
 
 Ablauf: frische Kopie (git worktree) vom Online-Stand origin/main → Preise über die Creators API holen
 → Seite bauen → prüfen → nur amazon-daten.json + website/ committen → push (GitHub Pages veröffentlicht).
@@ -43,6 +44,8 @@ def pruefen(web):
     karten = 0
     for p in seiten:
         s = p.read_text(encoding='utf-8')
+        if 'http-equiv="refresh"' in s and p.stat().st_size < 2000:
+            continue  # bewusste Weiterleitungsseite (z. B. finder-vorschau-q7m, geschenkfinder)
         if p.stat().st_size < 8000 or '</footer>' not in s:
             raise RuntimeError(f'Seite kaputt: {p}')
         karten += s.count('class="idea pk"')
@@ -51,13 +54,32 @@ def pruefen(web):
     return len(seiten), karten
 
 
+def voll_faellig():
+    """Wochensuche fällig? Ja, wenn --voll, Datei fehlt oder die letzte volle Suche ≥ 6,5 Tage her ist."""
+    if '--voll' in sys.argv:
+        return True
+    f = WT / 'amazon-daten.json'
+    if not f.exists():
+        return True
+    import json
+    from datetime import timezone
+    d = json.loads(f.read_text(encoding='utf-8'))
+    t = datetime.fromisoformat(d.get('suche_stand') or d['stand'])
+    return (datetime.now(timezone.utc) - t).total_seconds() > 6.5 * 86400
+
+
 def main():
     log('Start')
     weg_mit_worktree()
     run(['git', 'fetch', '-q', 'origin'], REPO)
     run(['git', 'worktree', 'add', '-q', '--detach', str(WT), 'origin/main'], REPO)
-    # 1) Preise holen: Suchbegriffe aus dem Online-Stand, Skript + Zugangsdaten aus dem Haupt-Repo
-    r = run([PY, str(REPO / 'tools' / 'amazon_daten.py'), str(WT / 'website'), str(WT / 'amazon-daten.json')], REPO)
+    # 1) Preise holen: Suchbegriffe aus dem Online-Stand, Skript + Zugangsdaten aus dem Haupt-Repo.
+    #    Volle Suche nur 1× pro Woche (oder mit --voll), sonst nur Preise der genutzten Produkte (wichtellos 13.12.)
+    cmd = [PY, str(REPO / 'tools' / 'amazon_daten.py'), str(WT / 'website'), str(WT / 'amazon-daten.json')]
+    if not voll_faellig():
+        cmd.append('--preise')
+    log('Art: ' + ('Preise' if '--preise' in cmd else 'VOLL (Wochensuche)'))
+    r = run(cmd, REPO)
     log(r.stdout.strip().splitlines()[-1])
     daten = (WT / 'amazon-daten.json').read_bytes()
     # 2) bauen + prüfen

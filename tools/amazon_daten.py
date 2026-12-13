@@ -4,6 +4,11 @@ Liest aus dem fertigen Build (website/) alle Amazon-Ideen-Karten (Suchbegriff da
 fragt die Creators API ab und schreibt amazon-daten.json (nur Produktdaten, KEINE Zugangsdaten).
 Ablauf täglich:  python tools/amazon_daten.py website  →  python build.py website  →  prüfen  →  commit + push
 Plan/Regeln: marketing/AMAZON-PRODUKTKARTEN.md
+
+Zwei Arten (wichtellos 13.12., Toni „ok ja“ – der volle Lauf dauerte 3 Std.):
+  python tools/amazon_daten.py WEB ZIEL            → VOLL: alle Suchen neu (~6.400 Abfragen, ~3 Std.), 1× pro Woche
+  python tools/amazon_daten.py WEB ZIEL --preise   → PREISE: nur die Produkte, die auf der Website stehen, gebündelt zu je 10
+                                                     (getItems, ~500 Abfragen, ~15 Min.); braucht eine vorhandene ZIEL-Datei
 """
 import json, re, sys, time, html
 from datetime import datetime, timezone
@@ -66,9 +71,62 @@ def produkt(it):
     return d
 
 
+def genutzte_asins(web):
+    """Alle ASINs, die im fertigen Build wirklich zu sehen sind (Karten, Geschenkefinder-JSON)."""
+    a = set()
+    for f in list(Path(web).rglob('*.html')) + list(Path(web).rglob('*.json')):
+        t = f.read_text(encoding='utf-8', errors='ignore')
+        a |= set(re.findall(r'amazon\.de/dp/(\w{10})', t)) | set(re.findall(r'data-asin="(\w{10})"', t))
+    return a
+
+
+def nur_preise(web, ziel):
+    """Schnell-Lauf: Preise/Lieferbarkeit der genutzten Produkte frisch holen. Listen behalten NUR frisch geprüfte Produkte,
+    damit nie ein alter Preis mit neuem Stand erscheint; ausverkaufte fallen weg (Karte ohne Produkt bis zur nächsten Wochensuche)."""
+    alt = json.loads(ziel.read_text(encoding='utf-8'))
+    asins = genutzte_asins(web) | set(alt.get('asin', {}))
+    fest = ROOT / 'amazon-fest.json'
+    if fest.exists():
+        asins |= {v for k, v in json.loads(fest.read_text(encoding='utf-8')).items() if not k.startswith('_')}
+    print(f'{len(asins)} genutzte ASINs, {(len(asins) + 9) // 10} Abfragen')
+    tok, tok_zeit = ca.token(), time.time()
+    neu, fehler, liste = {}, 0, sorted(asins)
+    for i in range(0, len(liste), 10):
+        if time.time() - tok_zeit > 3000:
+            tok, tok_zeit = ca.token(), time.time()
+        kopf = {'Authorization': f'Bearer {tok}', 'Content-Type': 'application/json', 'x-marketplace': ca.MARKT}
+        code, r = ca.post(ca.BASIS + 'getItems', {'marketplace': ca.MARKT, 'partnerTag': ca.TAG, 'resources': RES,
+                                                   'itemIds': liste[i:i + 10], 'itemIdType': 'ASIN'}, kopf)
+        if code != 200:
+            fehler += 1
+        else:
+            for it in (r.get('itemsResult') or {}).get('items', []):
+                p = produkt(it)
+                if p:
+                    neu[p['asin']] = p
+        if (i // 10) % 100 == 99:
+            print(f'  {i + 10}/{len(liste)}')
+        time.sleep(1.1)
+    abfragen = (len(liste) + 9) // 10
+    if fehler > abfragen * 0.2:
+        sys.exit(f'Abbruch: {fehler} Fehler bei {abfragen} Abfragen – alte Datei bleibt.')
+    daten = {'stand': datetime.now(timezone.utc).isoformat(timespec='seconds'),
+             'suche_stand': alt.get('suche_stand') or alt['stand'], 'suche': {}, 'asin': {}}
+    for k, v in alt['suche'].items():
+        daten['suche'][k] = [dict(neu[p['asin']], rang=neu[p['asin']]['rang']) for p in v if p['asin'] in neu]
+    daten['asin'] = {a: neu[a] for a in alt.get('asin', {}) if a in neu}
+    for a in asins:  # feste ASINs aus amazon-fest.json, die noch nicht drin waren
+        if a in neu and a not in daten['asin'] and not any(a == p['asin'] for v in daten['suche'].values() for p in v):
+            daten['asin'][a] = neu[a]
+    ziel.write_text(json.dumps(daten, ensure_ascii=False, indent=0), encoding='utf-8')
+    print(f'gespeichert (Preise): {ziel}, {len(neu)} Produkte frisch, {len(liste) - len(neu)} weg/ausverkauft, {fehler} Fehler')
+
+
 def main():
     web = sys.argv[1] if len(sys.argv) > 1 else str(ROOT / 'website')
     ziel = Path(sys.argv[2]) if len(sys.argv) > 2 else DATEI  # amazon_nacht.py schreibt in seine Arbeitskopie
+    if '--preise' in sys.argv:
+        return nur_preise(web, ziel)
     such, asins = sammeln(web)
     # Onnis Geschenkefinder (10.12.): alle Ideen mit Suchbegriff, Höchstpreis = „bis … €“ der Idee
     for ij in Path(web).glob('*/ideen.json'):
@@ -93,7 +151,8 @@ def main():
     print(f'{len(such)} Suchbegriffe, {len(hobby)} Hobby-Suchen, {len(asins)} feste ASINs')
     tok, tok_zeit = ca.token(), time.time()
     kopf = lambda: {'Authorization': f'Bearer {tok}', 'Content-Type': 'application/json', 'x-marketplace': ca.MARKT}
-    daten = {'stand': datetime.now(timezone.utc).isoformat(timespec='seconds'), 'suche': {}, 'asin': {}}
+    jetzt = datetime.now(timezone.utc).isoformat(timespec='seconds')
+    daten = {'stand': jetzt, 'suche_stand': jetzt, 'suche': {}, 'asin': {}}
     fehler = 0
     for i, (k, (q, mx)) in enumerate(sorted(such.items()), 1):
         if time.time() - tok_zeit > 3000:

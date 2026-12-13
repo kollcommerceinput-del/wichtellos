@@ -625,9 +625,15 @@ def amazon_karten():
     from html import unescape
     d = json.loads(AMAZON_DATEN.read_text(encoding='utf-8'))
     zeit = datetime.fromisoformat(d['stand'])
-    if datetime.now(timezone.utc) - zeit > timedelta(hours=24):
-        print('!!! amazon-daten.json ist älter als 24 Std. – erst tools/amazon_daten.py laufen lassen. Karten ohne Produkte.')
+    alter = datetime.now(timezone.utc) - zeit
+    # 13.12. (Toni „ok ja“): Website-Änderungen müssen nicht mehr auf den Amazon-Lauf warten. 24–72 Std. alte Daten:
+    # Karten mit Bild + Link, aber OHNE Preis (Regel: Preis höchstens 24 Std. alt). Älter als 72 Std.: keine Produkte.
+    if alter > timedelta(hours=72):
+        print('!!! amazon-daten.json ist älter als 72 Std. – erst tools/amazon_daten.py laufen lassen. Karten ohne Produkte.')
         return
+    ohne_preis = alter > timedelta(hours=24)
+    if ohne_preis:
+        print('Hinweis: amazon-daten.json ist älter als 24 Std. – Produktkarten ohne Preis.')
     stand = _berlin(zeit).strftime('%d.%m.%Y, %H:%M')
     anzahl = 0
     fest_datei = SRC / 'amazon-fest.json'  # Suchbegriff → feste ASIN, wenn die Suche Falsches liefert (Marketing 08.12.)
@@ -667,7 +673,7 @@ def amazon_karten():
                     f'  <a class="pk-bild" {a}><img src="{esc(p["img"])}" alt="{esc(kurz)}" width="500" height="500" loading="lazy" decoding="async" referrerpolicy="no-referrer"></a>\n'
                     f'{text}\n'
                     f'  <p class="pk-titel">{esc(kurz)}</p>\n'
-                    f'  <p class="pk-preis" data-stand="{esc(d["stand"])}">{esc(p["preis"])} <span>inkl. MwSt., Stand {stand}*</span></p>\n'
+                    + ('' if ohne_preis else f'  <p class="pk-preis" data-stand="{esc(d["stand"])}">{esc(p["preis"])} <span>inkl. MwSt., Stand {stand}*</span></p>\n') +
                     f'  <a class="pk-knopf" {a}>Bei Amazon ansehen*</a>{alt}\n'
                     f'</div>')
 
@@ -4863,13 +4869,13 @@ def finder_neu_page():
     from geschenke import ANLAESSE, ANL_HART
     import hashlib
     roh = finder_export()
-    # Bild + Preis aus der Creators API (amazon-daten.json, nachts 02:00), nur wenn höchstens 24 Std. alt; JS prüft das Alter noch einmal
+    # Bild + Preis aus der Creators API (amazon-daten.json, nachts 02:00), bis 72 Std. alt (13.12.); den Preis zeigt das JS nur bis 24 Std.
     from datetime import datetime, timedelta, timezone
     stand_iso, stand_text, n_prod = '', '', 0
     if AMAZON_DATEN.exists():
         ad = json.loads(AMAZON_DATEN.read_text(encoding='utf-8'))
         zeit = datetime.fromisoformat(ad['stand'])
-        if datetime.now(timezone.utc) - zeit <= timedelta(hours=24):
+        if datetime.now(timezone.utc) - zeit <= timedelta(hours=72):
             stand_iso, stand_text = ad['stand'], _berlin(zeit).strftime('%d.%m.%Y, %H:%M')
             for e in roh:
                 pr = None if e[10] or re.search(r'gutschein|erlebnis', e[0].lower()) else _finder_produkt(ad, e[2], e[4])
