@@ -964,6 +964,7 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 10.12. ~14:15 Runde: TikTok Socken-Reel sandraganschowrot (❤️❤️❤️) + IG-DM Maria Sommerlath (Herzen auf Story) → je „❤️ Danke, dein Onni“. IG-Kommentare, FB, YT nichts offen.
 - 10.12. ~14:55 Runde (nach Pause): TikTok „Ab morgen…“ susanneschoenig (Emojis) – Herz + „❤️ Danke, dein Onni“. IG, DMs, FB, YT nichts offen.
 - 10.12. ~15:25 Runde: T10 IG blindie042 (Mandarinen-Gesichter, blaue Nase) – Herz + Antwort (53). TikTok gabrielepovoden (Emojis) – Herz + „❤️ Danke, dein Onni“. IG-DM skargen_one: „Als Kuschelwichtel für die Kinder wäre auch toll“ → bedankt, „merken wir uns“ (Produktidee Onni-Plüsch an Toni gemeldet). FB, YT nichts offen.
+- 13.12. ~08:17 Runde: IG T13 heikelinew (Onnis großes Wichtelherz, Teddy) Herz + Antwort mit wichtellos.de; betina.we (😍) Herz + „❤️ Danke, dein Onni“ (jetzt 16 Kommentare); IG-DM Heike Wiedemann (Story-Reaktion „Wuscheline und ich wünschen dir einen gemütlichen 3. Advent“) beantwortet; FB, TikTok, YouTube nichts Neues.
 - 13.12. ~07:46 Runde: IG T13 sillenewyork („So eine schöne Geschichte… Gute Nacht“) Herz + Antwort mit wichtellos.de (jetzt 12 Kommentare); IG-DMs, FB, TikTok (susi82600 „noch nicht geschneit“ zeigt keine Antwort, wurde aber 12.12. ~20:19 beantwortet – Anzeige verzögert), YouTube nichts Neues.
 - 13.12. ~07:15 Runde: nichts Neues (IG, IG-DMs, FB, TikTok, YouTube).
 - 13.12. ~06:46 Runde: IG T13 sonja_in_hessen („Immer wieder schön“) Herz + Antwort mit wichtellos.de (jetzt 10 Kommentare); IG-DMs, FB, TikTok, YouTube nichts Neues.
