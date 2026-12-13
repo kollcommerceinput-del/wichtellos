@@ -1167,9 +1167,25 @@ table.vergleich tbody th { font-weight: 700; }
 /* ChatGPT-Knopf neben der Lupe (13.12.) */
 .ask-btn { order: 1; margin-left: auto; flex: none; display: inline-flex; align-items: center; gap: 2px; height: 44px; padding: 0 14px; border-radius: 22px; border: 1px solid var(--border); background: var(--soft); color: var(--text); font-weight: 600; font-size: 15px; text-decoration: none; white-space: nowrap; }
 .ask-btn:hover { background: var(--primary); color: #fff; border-color: var(--primary); }
-@media (max-width: 900px) { .ask-btn { order: 1; margin-left: auto; margin-right: 6px; width: 44px; padding: 0; justify-content: center; font-size: 20px; } .ask-btn span { display: none; } .ask-btn + .search-btn { margin-left: 0; } }
+.ask-btn i { font-style: normal; } .ask-btn .ask-k { display: none; }
+.ask-btn[aria-expanded="true"] { background: var(--primary); color: #fff; border-color: var(--primary); }
+@media (max-width: 900px) {
+  .ask-btn { order: 1; margin-left: auto; margin-right: 6px; width: 52px; height: 44px; padding: 0; flex-direction: column; justify-content: center; gap: 0; border-radius: 12px; line-height: 1; }
+  .ask-btn i { font-size: 18px; } .ask-btn .ask-l { display: none; }
+  .ask-btn .ask-k { display: block; font-size: 10px; font-weight: 700; margin-top: 2px; letter-spacing: -.2px; }
+  .ask-btn + .search-btn { margin-left: 0; }
+}
+/* OnniGPT-Fenster (13.12.): sieht aus wie das Such-Fenster */
+.ask-inner { padding: 16px 18px; }
+.ask-inner p { margin: 0 0 8px; }
+.ask-h { font-family: 'Fredoka', system-ui, sans-serif; font-weight: 600; font-size: 20px; padding-right: 40px; }
+.ask-bsp-t { color: var(--muted); font-size: 14px; margin-bottom: 4px !important; }
+.ask-bsp { margin: 0 0 12px; padding-left: 20px; color: var(--muted); font-size: 15px; }
+.ask-go { display: block; text-align: center; background: var(--primary); color: #fff; font-weight: 700; font-size: 17px; padding: 13px 16px; border-radius: 12px; text-decoration: none; margin: 4px 0 10px; }
+.ask-go:hover { filter: brightness(1.08); }
+.ask-hint { color: var(--muted); font-size: 14px; margin: 0 !important; }
 @media (min-width: 901px) { .top nav { order: 2; } }
-@media print { .ask-btn { display: none !important; } }
+@media print { .ask-btn, .ask-panel { display: none !important; } }
 /* Produktkarte: 2 Alternativen als kleine Kacheln nebeneinander (Muster 13.12.) */
 .idea .pk-alt { flex: none; overflow: visible; -webkit-line-clamp: none; display: grid; grid-template-columns: 1fr 1fr; gap: 6px; margin: 8px 0 0; padding-top: 8px; border-top: 1px dashed var(--border); font-size: 13px; }
 .idea .pk-alt-k { grid-column: 1 / -1; color: var(--muted); font-weight: 600; font-size: 12px; }

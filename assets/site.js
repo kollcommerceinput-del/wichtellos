@@ -176,6 +176,26 @@
     const offen = ddBtns.find(([, p]) => !p.hidden);
     if (e.key === 'Escape' && offen) { ddZu(); offen[0].focus(); }
   });
+  // OnniGPT (13.12.): Knopf öffnet erst ein Erklär-Fenster wie die Lupe, darin der Link zu ChatGPT
+  const aBtn = document.querySelector('.ask-btn');
+  const aPanel = document.getElementById('ask-panel');
+  if (aBtn && aPanel) {
+    const aZu = (fokus) => { if (aPanel.hidden) return; aPanel.hidden = true; aBtn.setAttribute('aria-expanded', 'false'); if (fokus) aBtn.focus(); };
+    aBtn.addEventListener('click', (e) => {
+      e.preventDefault(); e.stopPropagation();
+      if (!aPanel.hidden) { aZu(true); return; }
+      ddZu();
+      const sp = document.getElementById('search-panel');
+      if (sp && !sp.hidden) { sp.hidden = true; const sb = document.querySelector('.search-btn'); if (sb) sb.setAttribute('aria-expanded', 'false'); }
+      aPanel.hidden = false; aBtn.setAttribute('aria-expanded', 'true');
+      const go = aPanel.querySelector('.ask-go'); if (go) go.focus();
+    });
+    aPanel.querySelector('.ask-close').addEventListener('click', () => aZu(true));
+    document.addEventListener('click', (e) => { if (!aPanel.contains(e.target) && e.target !== aBtn) aZu(false); });
+    document.addEventListener('keydown', (e) => { if (e.key === 'Escape') aZu(true); });
+    // Suche oder Menü öffnen schließt das OnniGPT-Fenster
+    document.querySelectorAll('.search-btn, .top nav button[aria-controls]').forEach((b) => b.addEventListener('click', () => aZu(false)));
+  }
   const sBtn = document.querySelector('.search-btn');
   const sPanel = document.getElementById('search-panel');
   if (sBtn && sPanel) {

@@ -566,10 +566,24 @@ def menue_panels():
 
 
 # ChatGPT-Knopf neben der Lupe (Toni 13.12.: „besser oben neben der Lupe“), nicht auf Kinderseiten
+# OnniGPT (13.12., Toni): Knopf öffnet erst ein Fenster wie die Lupe; Handy zeigt „OnniGPT“ unter 💬.
+# Ohne JavaScript bleibt es ein normaler Link zu ChatGPT.
 ASK_BTN = ('<a class="ask-btn" href="https://chatgpt.com/b/wichtellos-de" rel="noopener" target="_blank" '
-           'title="Frag OnniGPT – Onnis Assistent in ChatGPT" aria-label="Frag OnniGPT – Onnis Assistent in ChatGPT">💬<span> Frag OnniGPT</span></a>')
+           'aria-controls="ask-panel" aria-expanded="false" title="Frag OnniGPT – Onnis Assistent in ChatGPT">'
+           '<i aria-hidden="true">💬</i><span class="ask-l">Frag OnniGPT</span><span class="ask-k" aria-hidden="true">OnniGPT</span></a>')
+ASK_PANEL = '''<div id="ask-panel" class="search-panel ask-panel" hidden>
+  <div class="search-inner ask-inner" role="dialog" aria-label="Frag OnniGPT">
+    <button type="button" class="search-close ask-close" aria-label="Schließen">✕</button>
+    <p class="ask-h">💬 Frag OnniGPT 🎄</p>
+    <p>Onnis Assistent in ChatGPT beantwortet deine Fragen rund ums Wichteln: Auslosen, Regeln und Geschenkideen.</p>
+    <p class="ask-bsp-t">Zum Beispiel:</p>
+    <ul class="ask-bsp"><li>„Was schenke ich beim Wichteln für 10 €?“</li><li>„Wie funktioniert Schrottwichteln?“</li><li>„Ein Geschenk für einen Kollegen, den ich kaum kenne?“</li></ul>
+    <a class="ask-go" href="https://chatgpt.com/b/wichtellos-de" rel="noopener" target="_blank">Jetzt OnniGPT fragen →</a>
+    <p class="ask-hint">Öffnet sich in ChatGPT. Lieber selbst stöbern? → <a href="/geschenke-generator/">Onnis Geschenkefinder</a></p>
+  </div>
+</div>'''
 HEADER_KIND = HEADER.replace('<!--ASK-->', '').replace('</div></header>', '</div>' + menue_panels() + shop_panel(False) + '</header>')
-HEADER = HEADER.replace('<!--ASK-->', ASK_BTN).replace('</div></header>', '</div>' + menue_panels() + shop_panel(True) + '</header>')
+HEADER = HEADER.replace('<!--ASK-->', ASK_BTN).replace('</div></header>', '</div>' + ASK_PANEL + menue_panels() + shop_panel(True) + '</header>')
 
 def product_links(q, asin=None):
     # Direktlink aufs Produkt + Suchlink als Rückfallebene, falls es mal ausverkauft ist
