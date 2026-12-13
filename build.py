@@ -3969,6 +3969,7 @@ FAQ = [
     ('Muss ich mich anmelden?', 'Nein. Weder du noch die anderen brauchen ein Konto oder eine E-Mail-Adresse.'),
     ('Was unterscheidet WichtelLos von Wichtel-o-mat oder Wichtelator?', 'Alle drei sind kostenlos. Bei WichtelLos braucht aber niemand ein Konto oder eine E-Mail-Adresse: Jeder bekommt einfach seinen eigenen geheimen Link, und nichts wird auf einem Server gespeichert. Den ausführlichen Vergleich findest du unter <a href="/wichtel-generator-vergleich/">Wichtel-Generatoren im Vergleich</a>.'),
     ('Gibt es eine Wichtel-App?', 'Ihr braucht keine App: WichtelLos läuft direkt im Browser, auf jedem Handy, Tablet und Computer. Wer möchte, legt sich die Seite als Lesezeichen oder auf den Startbildschirm.'),
+    ('Kann ich Onni auch in ChatGPT fragen?', 'Ja. Onni hat einen eigenen Assistenten in ChatGPT. Er beantwortet Fragen zum Wichteln, zum Auslosen und zu Geschenkideen: <a href="https://chatgpt.com/b/wichtellos-de" rel="noopener">chatgpt.com/b/wichtellos-de</a>'),
     ('Wie viele Personen können mitmachen?', 'Ab 3 und bis zu 100 Personen – vom kleinen Freundeskreis bis zum großen Team oder Verein.'),
     ('Sieht der Organisator, wer wen zieht?', 'Nein. Nach dem Auslosen siehst du nur die Links, nicht wer wen gezogen hat – das zeigt erst der jeweilige Link. Tipp: Wer selbst mitmacht, öffnet einfach nur den eigenen Link – dann bleibt es auch für ihn eine Überraschung.'),
     ('Werden unsere Namen gespeichert?', 'Nicht auf unserem Server. Die Zuteilung steckt codiert im Link selbst, im Teil nach dem #-Zeichen – den schickt der Browser nicht an den Server. Damit nichts verloren geht, merkt sich nur dein eigener Browser deinen Entwurf und die zuletzt erzeugten Links.'),
@@ -4651,11 +4652,13 @@ LINKS_FEST = [
     ('💼', 'Wichteln im Büro', '/wichteln-im-buero/'),
     ('🚪', 'Wichteltür & 24 Streiche', '/wichteltuer/'),
     ('☕', 'Unser Shop: Tassen, Pullis & mehr', '/wichtel-tassen/'),
+    ('💬', 'Fragen zum Wichteln? Frag Onni in ChatGPT', 'https://chatgpt.com/b/wichtellos-de'),
 ]
 
 
 def links_page():
-    btn = lambda i, t, h: f'<a class="lb-btn" href="{esc(h)}"><span class="lb-ico" aria-hidden="true">{i}</span><span class="lb-txt">{esc(t)}</span></a>'
+    ext = lambda h: ' rel="noopener"' if h.startswith('http') else ''
+    btn = lambda i, t, h: f'<a class="lb-btn" href="{esc(h)}"{ext(h)}><span class="lb-ico" aria-hidden="true">{i}</span><span class="lb-txt">{esc(t)}</span></a>'
     def hbtn(i, t, h):
         rel = ' rel="sponsored nofollow noopener"' if 'amazon.' in h else (' rel="noopener"' if h.startswith('http') else '')
         return f'<a class="lb-btn lb-haupt" href="{esc(h)}"{rel}><span class="lb-ico" aria-hidden="true">{i}</span><span class="lb-txt">{esc(t)}</span></a>'
