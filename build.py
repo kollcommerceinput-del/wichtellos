@@ -584,7 +584,7 @@ ASK_PANEL = '''<div id="ask-panel" class="search-panel ask-panel" hidden>
 </div>'''
 HEADER_KIND = HEADER.replace('<!--ASK-->', '').replace('</div></header>', '</div>' + menue_panels() + shop_panel(False) + '</header>')
 # Onni-Elternseiten (Toni 13.12.): OnniGPT-Knopf ja, Amazon weiter nein. Nur echte Kinderseiten ganz ohne Knopf.
-KINDER_OHNE_ASK = {'/onni-adventskalender/', '/wichtel-ausmalbilder/'}
+KINDER_OHNE_ASK = {'/wichtel-ausmalbilder/'}  # Adventskalender seit 13.12. mit Knopf (Toni: „nichts mit Kindern am Hut“)
 HEADER_ELTERN = HEADER.replace('<!--ASK-->', ASK_BTN).replace('</div></header>', '</div>' + ASK_PANEL + menue_panels() + shop_panel(False) + '</header>')
 HEADER = HEADER.replace('<!--ASK-->', ASK_BTN).replace('</div></header>', '</div>' + ASK_PANEL + menue_panels() + shop_panel(True) + '</header>')
 
@@ -2982,23 +2982,22 @@ def onni_kalender_page():
   <div class="share-row ak-share"></div>
 </section>
 <h3>Onnis Adventskalender weiterschicken</h3>
-<p>Kennst du Kinder, die sich über Onni freuen? <b>🎁 <a href="/onni-verschenken/">Onni verschenken</a></b> – mit fertigem Text, der Empfänger wählt nur noch seinen Lieblingsplatz (Browser, Spotify, YouTube, Tonie …). Oder direkt weiterschicken:</p>
+<p>Kennst du jemanden, der sich über Onni freut? <b>🎁 <a href="/onni-verschenken/">Onni verschenken</a></b> – mit fertigem Text, der Empfänger wählt nur noch seinen Lieblingsplatz (Browser, Spotify, YouTube, Tonie …). Oder direkt weiterschicken:</p>
 {share_row(AK_SHARE, 'Onnis Adventskalender 🎄')}
 <p class="follow-row">Folge Onni, dann verpasst du keine Folge:<br>
     {social_links()}</p>
 
 <h2 id="was-ist-ein-wichtel">Was ist eigentlich ein Wichtel?</h2>
-<p>Bis das erste Türchen aufgeht: Hier erfahren Kinder, wie ein Wichtel aussieht, wo er wohnt und was er nachts macht, wenn alle schlafen.</p>
+<p>Hier erfährst du, wie ein Wichtel aussieht, wo er wohnt und was er nachts macht, wenn alle schlafen.</p>
 {video_block(VIDEO_KINDER)}
 {erkl_box('kind', link=False)}
-<p class="erkl-gross-link">Für die Großen: <a href="/woher-kommt-wichteln/">Wichtel &amp; Julklapp – Video und Geschichte (3 Min.)</a></p>
+<p class="erkl-gross-link">Mehr dazu: <a href="/woher-kommt-wichteln/">Wichtel &amp; Julklapp – Video und Geschichte (3 Min.)</a></p>
 
 <h2 id="so-gehts">So funktioniert Onnis Adventskalender</h2>
 <ul>
   <li><b>Jeden Abend eine Folge:</b> etwa anderthalb Minuten, mit Bildern, Erzählstimme und kleinen Geräuschen – genau richtig vor dem Schlafengehen.</li>
   <li><b>Ruhiges Ende:</b> Jede Geschichte endet mit Onnis „Gute Nacht. Bis morgen.“ – keine Spannung, die wach hält.</li>
   <li><b>Passt zur Wichteltür:</b> Onni wohnt hinter der Wichteltür – die Geschichten erzählen, was er nachts erlebt.</li>
-  <li><b>Ohne Werbung in den Geschichten:</b> Onni verkauft nichts. Die Folgen sind für Kinder ab etwa 3 Jahren gedacht.</li>
 </ul>
 
 <h2 id="vorbereiten">Damit Onni auch bei euch einziehen kann</h2>
@@ -3021,8 +3020,8 @@ def onni_kalender_page():
   </div>
 </div>
 
-<h2>Für die Großen: Du suchst noch Geschenke?</h2>
-<p class="hint">Hier geht's direkt zu den Ideen (bewusst keine Werbelinks auf dieser Kinderseite): <a href="/nikolaus-geschenke/">Nikolaus-Geschenke</a> · <a href="/adventskalender-befuellen/">Adventskalender befüllen</a> · <a href="/wichtelgeschenke-fuer-kinder/">Geschenke für Kinder</a> · <a href="/geschenke-generator/">Geschenkfinder mit über 100 Ideen</a></p>
+<h2>Du suchst noch Geschenke?</h2>
+<p class="hint">Hier geht's direkt zu den Ideen: <a href="/nikolaus-geschenke/">Nikolaus-Geschenke</a> · <a href="/adventskalender-befuellen/">Adventskalender befüllen</a> · <a href="/wichtelgeschenke-fuer-kinder/">Geschenke für Kinder</a> · <a href="/geschenke-generator/">Geschenkfinder mit über 100 Ideen</a></p>
 <p class="hint">Geschichten, Bilder und Erzählstimme sind mit Hilfe von KI entstanden.</p>
 </article>'''
     page('/onni-adventskalender/', 'Onnis Adventskalender: 24 Geschichten vom Wichtel Onni',
