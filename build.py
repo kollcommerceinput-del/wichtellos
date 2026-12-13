@@ -567,7 +567,7 @@ def menue_panels():
 
 # ChatGPT-Knopf neben der Lupe (Toni 13.12.: „besser oben neben der Lupe“), nicht auf Kinderseiten
 ASK_BTN = ('<a class="ask-btn" href="https://chatgpt.com/b/wichtellos-de" rel="noopener" target="_blank" '
-           'title="Frag Onni in ChatGPT" aria-label="Frag Onni in ChatGPT">💬<span> Frag Onni</span></a>')
+           'title="Frag OnniGPT – Onnis Assistent in ChatGPT" aria-label="Frag OnniGPT – Onnis Assistent in ChatGPT">💬<span> Frag OnniGPT</span></a>')
 HEADER_KIND = HEADER.replace('<!--ASK-->', '').replace('</div></header>', '</div>' + menue_panels() + shop_panel(False) + '</header>')
 HEADER = HEADER.replace('<!--ASK-->', ASK_BTN).replace('</div></header>', '</div>' + menue_panels() + shop_panel(True) + '</header>')
 
