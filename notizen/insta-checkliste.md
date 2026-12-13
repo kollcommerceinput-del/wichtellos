@@ -25,6 +25,17 @@ Geprüft im eigenen Konto am 05.12. abends; Recherche-Quellen unten. Gilt für P
 8. Story mit Link-Sticker direkt auf das gezeigte Motiv + Highlight „Shop“ ergänzen.
 9. Wer im Kommentar ein Motiv nennt: Antwort + (nach Tonis Ja) Direktnachricht mit dem direkten Produktlink (DM-Links sind anklickbar).
 
+## Story in der App (Toni) – Spickzettel (13.12.)
+Pro Story höchstens 1 „Mitmach“-Sticker + 1 Link-Sticker, sonst wirkt es voll. Sticker oben/mittig, nie unten (Antwortfeld).
+- **Link-Sticker** → passende Seite (Türchen: wichtellos.de/onni-adventskalender/, Shop: wichtellos.myspreadshop.de, Geschenke: wichtellos.de/geschenke-generator/). Text des Stickers ändern, z. B. „Alle Türchen 🎄“.
+- **Umfrage** (2 Antworten) – einfachster Mitmacher, Antworten kommen ins Postfach-Ergebnis.
+- **Emoji-Slider** – noch einfacher (1 Wisch), gut für „Wie gemütlich ist es bei euch?“.
+- **„Dein Beitrag“ (Add Yours)** – Leute posten eigenes Foto in IHRER Story mit Verweis auf uns → bringt neue Leute. Z. B. „Zeig deinen Adventskranz 🕯️“.
+- **Countdown** (z. B. „Heiligabend“) – Leute können sich erinnern lassen.
+- **Fragen-Sticker** – „Was soll Onni als Nächstes erleben?“ → Ideen + Antwort-Storys.
+- **Musik** – nur Toni entscheidet.
+- Danach: **Zum Highlight hinzufügen** (Kalender/Geschenke/Shop) und **„Auch auf Facebook teilen“** an.
+
 ## Einmalig (offen)
 - Bio: Shop-Link als 2. Link (bis 5 Links) – App, Toni.
 - Story-Highlight „Shop“ mit Link-Stickern.
