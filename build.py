@@ -458,7 +458,7 @@ def page(path, title, desc, body, extra='', noindex=False, crumb=None, mascot=No
 {head(title, desc, path, extra, noindex)}
 </head>
 <body{(' class="' + ' '.join(c for c in ('verspielt' if playful else '', body_class) if c) + '"') if (playful or body_class) else ''}>
-{HEADER_KIND if path in KINDER_OHNE_AMAZON else HEADER}
+{(HEADER_KIND if path in KINDER_OHNE_ASK else HEADER_ELTERN) if path in KINDER_OHNE_AMAZON else HEADER}
 <main>
 {body}
 </main>
@@ -583,6 +583,9 @@ ASK_PANEL = '''<div id="ask-panel" class="search-panel ask-panel" hidden>
   </div>
 </div>'''
 HEADER_KIND = HEADER.replace('<!--ASK-->', '').replace('</div></header>', '</div>' + menue_panels() + shop_panel(False) + '</header>')
+# Onni-Elternseiten (Toni 13.12.): OnniGPT-Knopf ja, Amazon weiter nein. Nur echte Kinderseiten ganz ohne Knopf.
+KINDER_OHNE_ASK = {'/onni-adventskalender/', '/wichtel-ausmalbilder/'}
+HEADER_ELTERN = HEADER.replace('<!--ASK-->', ASK_BTN).replace('</div></header>', '</div>' + ASK_PANEL + menue_panels() + shop_panel(False) + '</header>')
 HEADER = HEADER.replace('<!--ASK-->', ASK_BTN).replace('</div></header>', '</div>' + ASK_PANEL + menue_panels() + shop_panel(True) + '</header>')
 
 def product_links(q, asin=None):
