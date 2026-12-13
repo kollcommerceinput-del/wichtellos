@@ -37,8 +37,6 @@ O: Warte auf mich!
 
 E: Kichernd lief Onni hinterher, so schnell ihn seine Wichtelbeine trugen.
 
-[Geräusch: Schritte auf Holzboden]
-
 E: Die Rolle wurde kleiner und kleiner. Und genau vor seiner roten Tür blieb sie liegen.
 
 O: Na so was. Du wolltest wohl auch zu meiner Tür.

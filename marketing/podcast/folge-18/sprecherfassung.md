@@ -49,8 +49,6 @@ O: So gehört ihr zusammen.
 
 E: Onni blieb noch einen Augenblick sitzen und schaute die beiden an. Dann kletterte er hinunter und lief zurück.
 
-[Geräusch: Schritte auf Holzboden, leise]
-
 E: Was Onni nicht merkte: Ganz tief in der Socke, unten in der Spitze, steckte noch etwas. Ein kleiner, fest zusammengefalteter Zettel. Sein Wunschzettel.
 
 E: Zurück an seiner Tür holte Onni sein kleines Notizbuch hervor und schrieb einen Brief.
