@@ -93,7 +93,7 @@ HEADER = '''<header class="top"><div class="bar">
     <button type="button" class="nav-dd" aria-expanded="false" aria-controls="dd-advent"><span class="nav-l">🚪 Advent &amp; Kinder ▾</span><span class="nav-k"><i>🚪</i>Advent</span></button>
     <button type="button" class="nav-shop shop-dd-btn" aria-expanded="false" aria-controls="shop-panel"><span class="nav-l">🛒 Direkt shoppen</span><span class="nav-k"><i>🛒</i>Shoppen</span></button>
   </nav>
-  <button type="button" class="search-btn" aria-label="Suche öffnen" aria-expanded="false" aria-controls="search-panel" title="Suchen">
+  <!--ASK--><button type="button" class="search-btn" aria-label="Suche öffnen" aria-expanded="false" aria-controls="search-panel" title="Suchen">
     <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M15.5 15.5 21 21" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg>
   </button>
 </div>
@@ -104,12 +104,11 @@ HEADER = '''<header class="top"><div class="bar">
       role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="search-list">
     <button type="button" class="search-close" aria-label="Suche schließen">✕</button>
     <ul id="search-list" class="search-list" role="listbox" aria-label="Suchtreffer"></ul>
-    <p class="search-empty" hidden>Nichts gefunden – probier ein anderes Wort oder den <a href="/geschenke-generator/">Geschenkfinder</a>.</p>
+    <p class="search-empty" hidden>Nichts gefunden – probier ein anderes Wort, den <a href="/geschenke-generator/">Geschenkfinder</a> oder <a href="https://chatgpt.com/b/wichtellos-de" rel="noopener" target="_blank">frag Onni in ChatGPT</a>.</p>
   </div>
 </div></header>'''
 
 FOOTER = '''<footer>
-  <!--CHATGPT-->
   <p class="kofi"><a class="kofi-btn" href="https://ko-fi.com/wichtellos" rel="noopener" target="_blank">💛 WichtelLos unterstützen</a><br><span class="kofi-sub">Freiwillig – hilft, WichtelLos kostenlos zu halten.</span></p>
   <nav class="footer-groups" aria-label="Alle Seiten">
     <details class="fgroup"><summary>Wichteln organisieren</summary><ul><li><a href="/">Wichteln auslosen</a></li><li><a href="/wichteln-per-whatsapp/">Wichteln per WhatsApp</a></li><li><a href="/wichteln-einladung-vorlage/">Einladung zum Aushängen</a></li><li><a href="/wunschzettel/">Wunschzettel</a></li><li><a href="/wichtelgruss/">Wichtelgruß verschicken</a></li><li><a href="/wichtelgedichte/">Wichtelgedichte</a></li></ul></details>
@@ -152,10 +151,6 @@ def social_links(nur=None):
 
 
 FOOTER = FOOTER.replace('<!--SOCIAL-->', social_links())
-# ChatGPT-Assistent im Fuß jeder Seite (Toni 13.12.), nicht auf Kinderseiten (KINDER_OHNE_AMAZON → FOOTER_KIND)
-CHATGPT_URL = 'https://chatgpt.com/b/wichtellos-de'
-FOOTER_KIND = FOOTER.replace('  <!--CHATGPT-->\n', '')
-FOOTER = FOOTER.replace('<!--CHATGPT-->', f'<p class="chatgpt-line"><a href="{CHATGPT_URL}" rel="noopener" target="_blank">💬 Fragen zum Wichteln? Frag Onni in ChatGPT</a></p>')
 
 # Unterstützen-Zeile unter Gratis-Downloads (einmal pro Seite, dezent – Toni 03.11.)
 KOFI_LINE = ('<p class="kofi-line">Gefällt dir das? <a class="kofi-btn" href="https://ko-fi.com/wichtellos" rel="noopener" target="_blank">'
@@ -472,8 +467,6 @@ def page(path, title, desc, body, extra='', noindex=False, crumb=None, mascot=No
 </body>
 </html>
 '''
-    if path in KINDER_OHNE_AMAZON:
-        html = html.replace(FOOTER, FOOTER_KIND)
     target = OUT / path.strip('/') / 'index.html' if path != '/' else OUT / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(asset_v(html), encoding='utf-8')
@@ -572,8 +565,11 @@ def menue_panels():
     return ''.join(out)
 
 
-HEADER_KIND = HEADER.replace('</div></header>', '</div>' + menue_panels() + shop_panel(False) + '</header>')
-HEADER = HEADER.replace('</div></header>', '</div>' + menue_panels() + shop_panel(True) + '</header>')
+# ChatGPT-Knopf neben der Lupe (Toni 13.12.: „besser oben neben der Lupe“), nicht auf Kinderseiten
+ASK_BTN = ('<a class="ask-btn" href="https://chatgpt.com/b/wichtellos-de" rel="noopener" target="_blank" '
+           'title="Frag Onni in ChatGPT" aria-label="Frag Onni in ChatGPT">💬<span> Frag Onni</span></a>')
+HEADER_KIND = HEADER.replace('<!--ASK-->', '').replace('</div></header>', '</div>' + menue_panels() + shop_panel(False) + '</header>')
+HEADER = HEADER.replace('<!--ASK-->', ASK_BTN).replace('</div></header>', '</div>' + menue_panels() + shop_panel(True) + '</header>')
 
 def product_links(q, asin=None):
     # Direktlink aufs Produkt + Suchlink als Rückfallebene, falls es mal ausverkauft ist
