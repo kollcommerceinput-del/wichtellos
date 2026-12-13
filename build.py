@@ -2902,7 +2902,7 @@ ONNI_SHOP = [
 
 
 AK_URL = 'https://wichtellos.de/onni-adventskalender/'
-AK_SHARE = f'Onnis Adventskalender: 24 Wichtel-Geschichten für Kinder, jeden Tag ein neues Türchen 🎄 {AK_URL}'
+AK_SHARE = f'Onnis Adventskalender: 24 Geschichten vom Wichtel Onni, jeden Tag ein neues Türchen 🎄 {AK_URL}'
 
 
 def share_row(text, betreff):
@@ -2930,7 +2930,7 @@ def onni_kalender_page():
     # Türchen durcheinander wie bei einem echten Adventskalender (Toni 05.11.) – feste Reihenfolge, damit sie sich nicht ändert
     doors = '\n'.join(doors[t - 1] for t in ONNI_REIHE)
     body = f'''<article>
-<h1>Onnis Adventskalender: 24 Wichtel-Geschichten für kleine und große Kinder</h1>
+<h1>Onnis Adventskalender: 24 Geschichten vom Wichtel Onni</h1>
 {ai_photo('wichtel3d-onni-kekse', 'Plüsch-Wichtel Onni steht unter dem Weihnachtsbaum neben einem Teddy vor einem Teller mit riesigen Keksen')}
 <p class="lead">Onni ist der kleine Wichtel, der hinter der Wichteltür wohnt. Jede Nacht im Advent erlebt er ein kleines Abenteuer: Er wäscht seine Wäsche in einer Teetasse, findet Kekse so groß wie Wagenräder und schreibt jeden Abend einen Brief. <b>Ab dem 1. Dezember öffnet sich hier jeden Tag ein Türchen mit einer neuen Geschichte als kurzes Video</b> – kostenlos und ohne Anmeldung.</p>
 <p class="tip">🎧 <b>Onni zum Hören:</b> Ab dem 1. Dezember gibt es jede Geschichte zusätzlich als Gute-Nacht-Geschichte zum Hören (ca. 6 Minuten) – zum Einschlafen und für unterwegs, für Kleine und Große. <b>Folge 1 könnt ihr schon jetzt hören:</b> <a href="https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE" rel="noopener" target="_blank">auf Spotify</a> oder <a href="https://music.amazon.de/podcasts/cad99cfb-d856-4dfc-ac25-3b03c2c006ab" rel="noopener" target="_blank">bei Amazon Music</a> (beide kostenlos, auch auf dem iPhone).</p>
@@ -3025,7 +3025,7 @@ def onni_kalender_page():
 <p class="hint">Hier geht's direkt zu den Ideen (bewusst keine Werbelinks auf dieser Kinderseite): <a href="/nikolaus-geschenke/">Nikolaus-Geschenke</a> · <a href="/adventskalender-befuellen/">Adventskalender befüllen</a> · <a href="/wichtelgeschenke-fuer-kinder/">Geschenke für Kinder</a> · <a href="/geschenke-generator/">Geschenkfinder mit über 100 Ideen</a></p>
 <p class="hint">Geschichten, Bilder und Erzählstimme sind mit Hilfe von KI entstanden.</p>
 </article>'''
-    page('/onni-adventskalender/', 'Onnis Adventskalender: 24 Wichtel-Geschichten für Kinder',
+    page('/onni-adventskalender/', 'Onnis Adventskalender: 24 Geschichten vom Wichtel Onni',
          'Onnis Adventskalender: Ab 1. Dezember jeden Tag ein Türchen mit einer kurzen Wichtel-Geschichte als Video – kostenlos, ohne Anmeldung, passend zur Wichteltür.',
          body, crumb='Onnis Adventskalender', playful=True)
 
