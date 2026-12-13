@@ -487,6 +487,10 @@
 (function () {
   document.querySelectorAll('.pk-preis[data-stand]').forEach(function (p) {
     var t = Date.parse(p.getAttribute('data-stand'));
-    if (!t || Date.now() - t > 24 * 3600 * 1000) p.remove();
+    if (!t || Date.now() - t > 24 * 3600 * 1000) {
+      var k = p.closest('.pk');  // auch die Preise der Alternativen (13.12.)
+      if (k) k.querySelectorAll('.pk-alt b').forEach(function (b) { b.remove(); });
+      p.remove();
+    }
   });
 })();

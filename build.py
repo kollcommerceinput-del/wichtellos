@@ -585,6 +585,8 @@ def product_links(q, asin=None):
 # Jede Ideen-Karte mit Amazon-Link bekommt Produktbild, Preis mit Stand und Direktlink; je Abschnitt stehen die
 # meistgekauften (Verkaufsrang) oben – ohne „Bestseller“-Etikett (Toni). Preise > 24 Std. blendet site.js aus.
 AMAZON_DATEN = SRC / 'amazon-daten.json'
+# 13.12. Muster (Toni): je Karte 2 Alternativen (günstiger/hochwertiger per Preisvergleich) – erst auf diesen Seiten
+ALT_SEITEN = {'/wichtelgeschenke-unter-10-euro/'}
 _IDEA_KARTE = re.compile(r'<div class="idea">\n(.*?)\n</div>', re.S)
 _JEDE_KARTE = re.compile(r'\n?(?:<!--r:(\d+)-->)?<div class="idea[^"]*"[^>]*>\n.*?\n</div>', re.S)
 
@@ -615,6 +617,24 @@ def _berlin(t):
     t = t.astimezone(timezone.utc)
     sommer = letzter_so(t.year, 3) <= t < letzter_so(t.year, 10)
     return t + timedelta(hours=2 if sommer else 1)
+
+
+def _pk_alternativen(p, alts, ohne_preis):
+    """Zeile „Alternativen:“ mit 2 Mini-Produkten; Etikett nur per Preisvergleich mit dem Hauptprodukt."""
+    if not alts:
+        return ''
+    alts = sorted(alts, key=lambda k: k.get('betrag') or 0)
+    teile = []
+    for k in alts:
+        et = ''
+        if k.get('betrag') and p.get('betrag'):
+            et = 'günstiger' if k['betrag'] < p['betrag'] else 'hochwertiger' if k['betrag'] > p['betrag'] else ''
+        kurz = k['titel'][:60] + ('…' if len(k['titel']) > 60 else '')
+        preis = '' if ohne_preis else f'<b>{esc(k["preis"])}</b>'
+        teile.append(f'<a class="pk-alt-p" href="{esc(k["url"])}" rel="sponsored nofollow noopener" target="_blank" title="{esc(kurz)}">'
+                     f'<img src="{esc(k["img"])}" alt="{esc(kurz)}" width="48" height="48" loading="lazy" decoding="async" referrerpolicy="no-referrer">'
+                     f'<span>{preis}{f"<small>{et}</small>" if et else ""}</span></a>')
+    return f'  <p class="pk-alt"><span class="pk-alt-k">Alternativen:</span>{"".join(teile)}</p>\n'
 
 
 def amazon_karten():
@@ -662,6 +682,13 @@ def amazon_karten():
             if not p:
                 return m.group(0)
             genutzt.add(p['asin'])
+            alts = []
+            if pfad in ALT_SEITEN:
+                for k in kand:
+                    if k['asin'] != p['asin'] and k['asin'] not in genutzt and k['asin'] not in {x['asin'] for x in alts}:
+                        alts.append(k)
+                    if len(alts) == 2:
+                        break
             anzahl += 1
             text = '\n'.join(z for z in b.split('\n') if 'amazon.de' not in z)
             alt = (f' <span class="alt-link">{amazon_link(unescape(q.group(1)), "weitere Modelle*", int(q.group(2)) if q.group(2) else None)}</span>'
@@ -675,9 +702,14 @@ def amazon_karten():
                     f'  <p class="pk-titel">{esc(kurz)}</p>\n'
                     + ('' if ohne_preis else f'  <p class="pk-preis" data-stand="{esc(d["stand"])}">{esc(p["preis"])} <span>inkl. MwSt., Stand {stand}*</span></p>\n') +
                     f'  <a class="pk-knopf" {a}>Bei Amazon ansehen*</a>{alt}\n'
+                    + _pk_alternativen(p, alts, ohne_preis) +
                     f'</div>')
 
         neu = _karten_sortieren(_IDEA_KARTE.sub(karte, s))
+        if pfad in ALT_SEITEN:  # Überschrift „– mit über N Produkten zur Auswahl“ (Toni 13.12.), N wird jedes Mal neu gezählt
+            n_pr = neu.count('<div class="idea pk"') + neu.count('class="pk-alt-p"')
+            if n_pr >= 100:
+                neu = neu.replace('</h1>', f' – mit über {n_pr // 10 * 10} Produkten zur Auswahl</h1>', 1)
         if neu != s:
             f.write_text(neu, encoding='utf-8')
     print(f'Amazon-Produktkarten: {anzahl} Karten mit Produkt (Stand {stand})')
