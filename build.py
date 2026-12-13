@@ -28,7 +28,7 @@ ORG = {'@type': 'Organization', 'name': 'KOLL Commerce UG (haftungsbeschränkt)'
                   'https://www.tiktok.com/@wichtellos', 'https://www.youtube.com/@WichtelLos',
                   'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z', 'https://www.facebook.com/profile.php?id=61596539466842',
                   'https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE', 'https://wichtellos.myspreadshop.de',
-                  'https://ko-fi.com/wichtellos']}
+                  'https://ko-fi.com/wichtellos', 'https://x.com/WichtelLos']}
 
 
 def ld(*objs):
@@ -109,6 +109,7 @@ HEADER = '''<header class="top"><div class="bar">
 </div></header>'''
 
 FOOTER = '''<footer>
+  <!--CHATGPT-->
   <p class="kofi"><a class="kofi-btn" href="https://ko-fi.com/wichtellos" rel="noopener" target="_blank">💛 WichtelLos unterstützen</a><br><span class="kofi-sub">Freiwillig – hilft, WichtelLos kostenlos zu halten.</span></p>
   <nav class="footer-groups" aria-label="Alle Seiten">
     <details class="fgroup"><summary>Wichteln organisieren</summary><ul><li><a href="/">Wichteln auslosen</a></li><li><a href="/wichteln-per-whatsapp/">Wichteln per WhatsApp</a></li><li><a href="/wichteln-einladung-vorlage/">Einladung zum Aushängen</a></li><li><a href="/wunschzettel/">Wunschzettel</a></li><li><a href="/wichtelgruss/">Wichtelgruß verschicken</a></li><li><a href="/wichtelgedichte/">Wichtelgedichte</a></li></ul></details>
@@ -132,6 +133,7 @@ ICONS = {
     'mail': _SV + '<rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5l8.5 6.5 8.5-6.5"/></svg>',
     'spotify': _SV + '<circle cx="12" cy="12" r="9.5"/><path d="M7 9.5c3.5-1 7-.6 10 1"/><path d="M7.8 12.6c2.8-.7 5.6-.4 8 .9"/><path d="M8.6 15.5c2-.5 4-.3 5.8.6"/></svg>',
     'facebook': _SV + '<circle cx="12" cy="12" r="9.5"/><path d="M13.2 21.4V13.5h2.6l.4-3h-3V8.8c0-.9.3-1.5 1.5-1.5h1.6V4.6a20 20 0 0 0-2.3-.1c-2.3 0-3.9 1.4-3.9 4v2h-2.6v3h2.6v7.9"/></svg>',
+    'x': _SV + '<path d="M4 4l16 16"/><path d="M20 4L4 20"/></svg>',
     'link': _SV + '<path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>',
 }
 SOCIAL = [('instagram', 'Instagram', 'https://www.instagram.com/wichtellos/'),
@@ -140,7 +142,8 @@ SOCIAL = [('instagram', 'Instagram', 'https://www.instagram.com/wichtellos/'),
           ('tiktok', 'TikTok', 'https://www.tiktok.com/@wichtellos'),
           ('youtube', 'YouTube', 'https://www.youtube.com/@WichtelLos'),
           ('spotify', 'Spotify', 'https://open.spotify.com/show/4SlLvid9eFpSNhi5XHzcTE'),
-          ('whatsapp', 'WhatsApp', 'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z')]
+          ('whatsapp', 'WhatsApp', 'https://whatsapp.com/channel/0029VbEUIyQ2v1Ivl9hGmF2Z'),
+          ('x', 'X', 'https://x.com/WichtelLos')]
 
 
 def social_links(nur=None):
@@ -149,6 +152,10 @@ def social_links(nur=None):
 
 
 FOOTER = FOOTER.replace('<!--SOCIAL-->', social_links())
+# ChatGPT-Assistent im Fuß jeder Seite (Toni 13.12.), nicht auf Kinderseiten (KINDER_OHNE_AMAZON → FOOTER_KIND)
+CHATGPT_URL = 'https://chatgpt.com/b/wichtellos-de'
+FOOTER_KIND = FOOTER.replace('  <!--CHATGPT-->\n', '')
+FOOTER = FOOTER.replace('<!--CHATGPT-->', f'<p class="chatgpt-line"><a href="{CHATGPT_URL}" rel="noopener" target="_blank">💬 Fragen zum Wichteln? Frag Onni in ChatGPT</a></p>')
 
 # Unterstützen-Zeile unter Gratis-Downloads (einmal pro Seite, dezent – Toni 03.11.)
 KOFI_LINE = ('<p class="kofi-line">Gefällt dir das? <a class="kofi-btn" href="https://ko-fi.com/wichtellos" rel="noopener" target="_blank">'
@@ -465,6 +472,8 @@ def page(path, title, desc, body, extra='', noindex=False, crumb=None, mascot=No
 </body>
 </html>
 '''
+    if path in KINDER_OHNE_AMAZON:
+        html = html.replace(FOOTER, FOOTER_KIND)
     target = OUT / path.strip('/') / 'index.html' if path != '/' else OUT / 'index.html'
     target.parent.mkdir(parents=True, exist_ok=True)
     target.write_text(asset_v(html), encoding='utf-8')
@@ -855,8 +864,8 @@ GIFT_BAND = {5: (0, 5), 10: (0, 10), 15: (6, 15), 20: (11, 20), 30: (16, 30)}
 GIFT_JAHR = 2026
 GIFT_AUSBAU_TEXT = {
     5: dict(
-        title='{n} Wichtelgeschenke unter 5 Euro ({j}): kleine Ideen mit Wirkung',
-        desc='{n} Wichtelgeschenke unter 5 Euro: Naschereien, Gemütliches und kleine Spaßmacher – ideal für Büro, Schule und kleine Budgets.',
+        title='Wichtelgeschenke unter 5 Euro: {n} Ideen, die nicht billig wirken',
+        desc='{n} Wichtelgeschenke unter 5 Euro, über die sich trotzdem jeder freut: Naschereien, Gemütliches, kleine Spaßmacher – für Büro, Schule und Verein. Auch last minute.',
         faq=[
             ('Was kann man zum Wichteln für 5 Euro verschenken?', 'Kakao am Stiel, Glückskekse, Duft-Teelichter, Handcreme oder ein witziger Notizblock – kleine Dinge, die trotzdem Freude machen. Oben findest du alle Ideen nach Themen sortiert.'),
             ('Ist ein Budget von 5 Euro nicht zu wenig?', 'Nein. Gerade in Schulklassen, Vereinen oder großen Teams ist 5 Euro beliebt, weil es für alle machbar ist. Bei kleinem Budget zählt die Idee mehr als der Preis.'),
@@ -887,7 +896,7 @@ GIFT_AUSBAU_TEXT = {
     ),
     30: dict(
         title='{n} Wichtelgeschenke unter 30 Euro ({j}): Ideen mit Wow-Effekt',
-        desc='{n} Wichtelgeschenke unter 30 Euro: vom Krimidinner über den Bluetooth-Lautsprecher bis zum Pizzastein – für Familie und gute Freunde.',
+        desc='{n} Wichtelgeschenke unter 30 Euro mit Wow-Effekt: vom Krimidinner über den Bluetooth-Lautsprecher bis zum Pizzastein. Für Familie und Freunde – jetzt noch rechtzeitig bestellen.',
         faq=[
             ('Was kann man zum Wichteln für 30 Euro verschenken?', 'Für 30 Euro passen ein Brettspiel, ein Krimidinner für zu Hause, ein kleiner Bluetooth-Lautsprecher, ein Pizzastein oder ein Wellness-Set. Oben findest du alle Ideen nach Themen sortiert.'),
             ('Für wen passt ein Wichtel-Budget von 30 Euro?', 'Für die Familie und gute Freunde, bei denen du weißt, was ihnen gefällt. Bei 30 Euro lohnt sich ein Blick auf Hobbys – das macht das Geschenk persönlich.'),
@@ -1165,7 +1174,7 @@ def buchstaben_page():
   }});
 }})();
 </script>'''
-    page(path, f'Wichtelgeschenke mit Buchstaben: {n} Ideen von A bis Z ({GIFT_JAHR})',
+    page(path, f'Wichtelgeschenke mit Buchstaben: {n} Ideen von A bis Z – auch Q, X & Y',
          'Buchstaben-Wichteln: Zu jedem Buchstaben von A bis Z fünf Wichtelgeschenke für 5 bis 30 Euro – auch für Q, X und Y. Mit Regeln und Buchstaben-Los.',
          body, crumb='Wichtelgeschenke mit Buchstaben', extra=ld(faq_ld))
 
@@ -2622,8 +2631,8 @@ def zubehoer_page():
 <p>Während der Wichtel bei den Kindern Quatsch macht, können die Erwachsenen selbst wichteln: Namen eintragen, auslosen, jeder bekommt seinen geheimen Link – kostenlos und ohne Anmeldung.</p>
 {CTA}
 </article>"""
-    page('/wichtel-zubehoer/', f'Wichtel-Zubehör: {n} Ideen für Wichteltür & Wichtelhaus (2026)',
-         f'Wichtelzubehör für die Wichteltür: Mini-Möbel, Licht, Wichtel-Post, Essen und Deko. {n} Ideen mit aktuellen Preisen, viele unter 10 Euro.',
+    page('/wichtel-zubehoer/', f'Wichtel-Zubehör für die Wichteltür: {n} Ideen, viele unter 10 €',
+         f'Neues für die Wichteltür bis Heiligabend: Mini-Möbel, Licht, Wichtel-Post, Essen und Deko. {n} Ideen mit aktuellen Preisen, viele unter 10 Euro.',
          body, crumb='Wichtel-Zubehör', playful=True, extra=ld(faq_ld))
 
 
@@ -3940,7 +3949,7 @@ def legal_pages():
 <p>Die Links auf der Seite „Wichtel-Tassen“ (/wichtel-tassen/) führen zu unserem Shop bei Spreadshirt (wichtellos.myspreadshop.de). Auch das sind einfache Links: Auf unserer Website wird nichts von Spreadshirt geladen. Erst wenn du einen Link anklickst, gilt die Datenschutzerklärung von Spreadshirt. Bestellst du dort, ist die sprd.net AG (Leipzig) dein Vertragspartner und verarbeitet deine Bestelldaten; wir erhalten keine Daten von dir.</p>
 
 <h2>7. Links zu Instagram, Pinterest, TikTok, YouTube, Spotify und Amazon Music</h2>
-<p>Im Fußbereich und auf der Seite „Onnis Adventskalender“ verlinken wir auf unsere Profile bei Instagram, Pinterest, TikTok, YouTube und Spotify sowie auf unseren Podcast bei Amazon Music. Das sind einfache Links: Auf unserer Website werden keine Inhalte, Skripte oder Schaltflächen dieser Dienste geladen, und es werden keine Daten an sie übertragen. Erst wenn du einen Link anklickst, gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
+<p>Im Fußbereich und auf der Seite „Onnis Adventskalender“ verlinken wir auf unsere Profile bei Instagram, Pinterest, Facebook, TikTok, YouTube, Spotify, WhatsApp und X sowie auf unseren Podcast bei Amazon Music, außerdem auf unseren Assistenten „Onni“ in ChatGPT (OpenAI). Das sind einfache Links: Auf unserer Website werden keine Inhalte, Skripte oder Schaltflächen dieser Dienste geladen, und es werden keine Daten an sie übertragen. Erst wenn du einen Link anklickst, gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
 
 <h2>8. Kontakt per E-Mail</h2>
 <p>Wenn du uns per E-Mail schreibst, verarbeiten wir deine Angaben, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Die Daten werden gelöscht, sobald sie dafür nicht mehr benötigt werden.</p>
@@ -4202,6 +4211,7 @@ def lustig_page():
 
 # /last-minute-wichtelgeschenke/ (Toni 19.11.: „mach“ – Suche steigt ab Anfang Dezember; Suchbegriffe 19.11. bei Amazon geprüft)
 LASTMINUTE_FAQ = [
+    ('Bis wann muss ich bestellen, damit es vor Weihnachten ankommt?', 'Eine feste Frist gibt es nicht. Bei Amazon siehst du das Lieferdatum für deine Postleitzahl direkt beim Artikel; mit Prime sind viele Kleinigkeiten bis kurz vor Heiligabend am nächsten Tag da. Die Paketdienste nehmen Pakete für Heiligabend bis etwa 21. Dezember an. Danach bleiben Geschenke zum Ausdrucken oder selbst gemacht.'),
     ('Was schenke ich, wenn das Wichteln schon morgen ist?', 'Am sichersten ist alles, was heute noch fertig wird: ein Gutschein zum Ausdrucken, ein selbst gemachtes Gutscheinheft oder eine Backmischung im Glas. Mit Prime kommen viele Kleinigkeiten außerdem schon am nächsten Tag.'),
     ('Kommt eine Amazon-Bestellung bis morgen an?', 'Bei vielen Artikeln ja – mit Prime oft schon am nächsten Tag. Das genaue Lieferdatum steht beim Artikel direkt über dem Warenkorb-Knopf. Darauf achten, bevor du bestellst.'),
     ('Ist ein Gutschein als Wichtelgeschenk unpersönlich?', 'Nicht, wenn du ihn nett verpackst: in ein Glas mit Süßigkeiten, mit einem Reim auf der Karte oder als Rubbellos per WhatsApp. Dann ist er eine kleine Überraschung statt Notlösung.'),
@@ -4220,7 +4230,9 @@ def lastminute_page():
 <h1>Last-Minute-Wichtelgeschenke: {n} Ideen für heute &amp; morgen</h1>
 {ai_photo('wichtel3d-geschenk', 'Plüsch-Wichtel hält ein Geschenk mit roter Schleife vor einem leuchtenden Weihnachtsbaum')}
 <p class="lead">Morgen ist Wichteln und du hast noch nichts? Kein Problem. Hier findest du {n} Last-Minute-Wichtelgeschenke: zum Ausdrucken für heute, mit Prime oft schon morgen da – und Ideen, die du in zehn Minuten selbst machst.</p>
-<p class="hint">Stand: November {GIFT_JAHR}</p>
+<p class="hint">Stand: Dezember {GIFT_JAHR}</p>
+<div class="lm-frist"><p><b>Kommt es noch vor Weihnachten an?</b><br>Bei Amazon steht das Lieferdatum für deine Postleitzahl direkt beim Artikel, über dem Knopf „In den Einkaufswagen“. Steht dort ein Tag vor dem 24. Dezember, passt es. Die Paketdienste nehmen Pakete für Heiligabend nur bis etwa 19. Dezember (Hermes) bzw. 21. Dezember (DHL, DPD, GLS) an. Wer später dran ist: Unten findest du Ideen, die ganz ohne Versand auskommen.</p>
+<p>Noch gar keine Idee? <a href="/geschenke-generator/"><b>Onnis Geschenkefinder</b></a> sucht dir in einer Minute etwas Passendes – mit Bild und Preis.</p></div>
 <p class="chips-line">Direkt zu: <a href="#lm-sofort">Ohne Bestellen</a> · {jump} · <a href="#fragen">Fragen</a></p>
 
 <h2 id="lm-sofort">Ganz ohne Bestellen: in fünf Minuten fertig</h2>
@@ -4248,7 +4260,7 @@ def lastminute_page():
 {CTA}
 </article>"""
     page(path, f'Last-Minute-Wichtelgeschenke: {n} Ideen für heute & morgen',
-         f'Last-Minute-Wichtelgeschenke: {n} Ideen zum Ausdrucken, mit Prime oft morgen da oder in 10 Minuten selbst gemacht – plus Tipps fürs Verpacken.',
+         f'Last-Minute-Wichtelgeschenke für die Tage vor Weihnachten: {n} Ideen zum Ausdrucken, mit Prime oft morgen da oder in 10 Minuten selbst gemacht. Plus: So siehst du, ob es noch rechtzeitig ankommt.',
          body, crumb='Last-Minute-Wichtelgeschenke', playful=True, extra=ld(faq_ld))
 
 
@@ -4337,7 +4349,7 @@ def omaopa_page():
 {faq}
 {CTA}
 </article>"""
-    page(path, f'Geschenke für Oma & Opa: {n} Ideen zum Wichteln & zu Weihnachten',
+    page(path, f'Geschenke für Oma & Opa: {n} Ideen, die wirklich Freude machen',
          f'Geschenke für Oma & Opa: {n} Ideen zum Wichteln – gemütlich, mit Familienfotos, für Garten und Rätselfreunde. Plus Tipps für Großeltern, die schon alles haben.',
          body, crumb='Geschenke für Oma & Opa', playful=True, extra=ld(faq_ld))
 
@@ -4391,8 +4403,8 @@ def teens_page():
 {CTA}
 </article>"""
     # 09.12. (Marketing): Google „wichtelgeschenk mädchen 13/14 jahre“, „junge 13 bis 16 jahre“ Platz 7 bis 9 → Mädchen/Jungen + Alter in Titel und H2
-    page(path, f'Wichtelgeschenke für Teenager: {n} Ideen für Mädchen & Jungen (13 bis 17)',
-         f'Wichtelgeschenke für Teenager: {n} Ideen für Mädchen und Jungen von 13 bis 17 Jahren. Technik, Zimmer-Deko, Spiele und Kreatives, auch bis 5 und 10 Euro.',
+    page(path, f'Wichtelgeschenke für Teenager: {n} Ideen, die wirklich ankommen (13–17)',
+         f'{n} Wichtelgeschenke für Mädchen und Jungen von 13 bis 17, die nicht peinlich sind: Technik, Zimmer-Deko, Spiele. Viele unter 10 € – und jetzt noch schnell bestellt.',
          body, crumb='Wichtelgeschenke für Teenager', playful=True, extra=ld(faq_ld))
 
 

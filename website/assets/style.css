@@ -1161,3 +1161,8 @@ table.vergleich tbody th { font-weight: 700; }
 .onni-reihe { margin: 28px 0; padding: 18px; border-radius: 18px; background: #fff8ec; border: 1px solid #f0dfc4; }
 .onni-reihe h2 { margin-top: 0; }
 .onni-reihe .ol-grid { display: grid; }
+/* Last-Minute: Kasten „Kommt es noch vor Weihnachten an?“ (13.12.) */
+.lm-frist { background: #fff7e6; border: 2px solid #f2b705; border-radius: 14px; padding: 14px 18px; margin: 14px 0 18px; }
+.lm-frist p { margin: 0 0 8px; } .lm-frist p:last-child { margin: 0; }
+/* ChatGPT-Assistent im Fuß (13.12.) */
+footer .chatgpt-line { margin: 0 0 12px; font-weight: 600; }
