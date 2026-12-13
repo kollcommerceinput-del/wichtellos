@@ -26,6 +26,7 @@ einem Video, Pin, Shop- oder Podcast-Thema dort den passenden Abschnitt lesen (g
   (ein abgebrochener Build ging einmal halb leer live). Nach dem Deploy `tests/live-check.py`, erst dann „online“ melden.
 - Tests: Playwright in `tests/` (Server vorher: `cd website && python3 -m http.server 8766`).
 - Amazon-Partner-ID steht **nur** in `build.py` (`AMAZON_TAG`). Preise/Amazon-Bilder nur aus der Schnittstelle (`marketing/creators_api.py`, Toni 08.12.): Bild-URL verlinken (nie speichern), Preis mit „Stand TT.MM.JJJJ, HH:MM“, höchstens 24 Std. alt (sonst Preis per JS ausblenden), kein „Bestseller“-Etikett; Plan `marketing/AMAZON-PRODUKTKARTEN.md`. Nie Preise/Fotos von Hand.
+  Seit 13.12.: Nachtlauf `tools/amazon_nacht.py` (2:00) holt täglich nur Preise der genutzten ASINs (~13 Min., `--preise`), volle Suche nur 1×/Woche (~3 Std., `--voll`). Bauen geht jederzeit: Daten 24–72 Std. alt → Karten ohne Preis, > 72 Std. → ohne Produkte.
 - Neue Seite = Sitemap + og-Bild (`marketing/render-og.js`) + Fuß-Link; Suche (`/suche.json`) und `/llms.txt` füllen sich selbst.
 - Nie umbenennen (Pins/Animation hängen daran): Sprungmarken `#briefe`, `#wichtelname`, `#sticker`, `#streiche`; Gruppe `class="lid"`.
 - Fredoka ist selbst gehostet – auf der Website nie Google Fonts (Datenschutz). Kein Tracking/Analyse ohne Datenschutz + Banner.
