@@ -189,7 +189,7 @@ BF_BANNER = ('<a class="bf-banner" href="/black-friday-wichtelgeschenke/" data-z
 GRUSS_LIVE = True  # Toni 14.12. ok, Ko-fi online 18:30; nach Bestellschluss 20.12. wieder False
 GRUSS_URL = 'https://ko-fi.com/c/ad04cdf88f'
 GRUSS_KASTEN = ('<aside class="gruss-kasten"><p class="gruss-titel"><b>Onni grüßt dich persönlich ❤️</b></p>'
-                '<p>Persönlicher Videogruß mit Namen und eigenem Wunschtext. 9,90 €, nur 24 Grüße, Bestellschluss 20.12.</p>'
+                '<p><b>24 Türchen, 24 Briefchen:</b> Persönlicher Videogruß mit Namen und eigenem Wunschtext. 9,90 €, nur 24 Grüße, Bestellschluss 20.12.</p>'
                 f'<p><a class="kofi-btn" href="{GRUSS_URL}" rel="noopener" target="_blank">💌 Gruß bestellen</a></p></aside>')
 
 
