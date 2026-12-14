@@ -4894,6 +4894,11 @@ def produkt_feed():
     buf = io.StringIO()
     w = csv.writer(buf, lineterminator='\n')
     w.writerow(felder)
+    # Pinterest-Katalog (Marketing 14.12., Toni „mach“): gleiche Produkte, Pinterest-Spaltennamen → /pinterest-produkte.csv
+    pbuf = io.StringIO()
+    pw = csv.writer(pbuf, lineterminator='\n')
+    pw.writerow(['id', 'title', 'description', 'link', 'image_link', 'price', 'availability', 'condition',
+                 'google_product_category', 'brand', 'gender', 'age_group', 'color'])
     for m, (name, pfad, sid) in MOTIVE.items():
         for pt, (typ, preis, farbe) in PRODUKTE.items():
             if not (SRC / 'fotos' / 'onni-shop' / f'{sid}-{pt}.jpg').exists():
@@ -4909,7 +4914,15 @@ def produkt_feed():
                 'WichtelLos', 'Spreadshirt (sprd.net AG)', SHOP_URL + '/',
                 f'https://wichtellos.de/fotos/onni-shop/{sid}-{pt}.jpg', 'in_stock', f'{betrag} EUR', 'new', kat,
                 'Weiß' if farbe == '1' or pt == '31' else '', geschlecht, alter, '["DE"]', 'DE'])
+            pw.writerow([
+                f'onni-{m}-{pt}', f'{typ} „{name}“ – Onni, der kleine Wichtel',
+                f'{typ} mit dem Motiv „{name}“: Onni ist der kleine Wichtel aus den WichtelLos-Gute-Nacht-Geschichten. '
+                f'{zusatz} Schönes Geschenk zum Wichteln und für die Weihnachtszeit. Gedruckt und verschickt von Spreadshirt.',
+                f'https://wichtellos.de/wichtel-tassen/?produkt=onni-{m}-{pt}#onni-laden',
+                f'https://wichtellos.de/fotos/onni-shop/{sid}-{pt}.jpg', f'{betrag} EUR', 'in stock', 'new', kat,
+                'WichtelLos', geschlecht or 'unisex', alter, 'Weiß' if farbe == '1' or pt == '31' else ''])
     (OUT / 'produkte.csv').write_text(buf.getvalue(), encoding='utf-8')
+    (OUT / 'pinterest-produkte.csv').write_text(pbuf.getvalue(), encoding='utf-8')
 
 
 def finder_neu_page():
