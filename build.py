@@ -186,7 +186,7 @@ BF_BANNER = ('<a class="bf-banner" href="/black-friday-wichtelgeschenke/" data-z
 # Hinweis-Kasten auf die Spiele-Seite (Toni 19.11.) – eigene Seite, keine Werbung; nie auf KINDER_OHNE_AMAZON-Seiten
 # Ko-fi-Videogruß von Onni (Toni 14.12. „ja mach“): erst live, wenn die Kundenberatung „Gruß ist online“ meldet.
 # Vorschau: GRUSS_LIVE=1 python build.py _upload/vorschau. Nie auf KINDER_OHNE_AMAZON-Seiten.
-GRUSS_LIVE = os.environ.get('GRUSS_LIVE') == '1'
+GRUSS_LIVE = True  # Toni 14.12. ok, Ko-fi online 18:30; nach Bestellschluss 20.12. wieder False
 GRUSS_URL = 'https://ko-fi.com/c/ad04cdf88f'
 GRUSS_KASTEN = ('<aside class="gruss-kasten"><p class="gruss-titel"><b>Onni grüßt dich persönlich ❤️</b></p>'
                 '<p>Persönlicher Videogruß mit Namen und eigenem Wunschtext. 9,90 €, nur 24 Grüße, Bestellschluss 20.12.</p>'
