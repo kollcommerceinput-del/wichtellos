@@ -1,5 +1,6 @@
 """Baut die statische Seite WichtelLos in den Ordner, der als erstes Argument übergeben wird."""
 import json
+import os
 import re
 import shutil
 import sys
@@ -183,6 +184,15 @@ PRAEMIE_SEITEN = {
 BF_BANNER = ('<a class="bf-banner" href="/black-friday-wichtelgeschenke/" data-zeit-von="2026-11-16" data-zeit-bis="2026-11-30" hidden>'
              '🏷️ <b>Black-Friday-Woche 19.–30.11.:</b> Wichtelgeschenke im Angebot <span aria-hidden="true">→</span></a>')
 # Hinweis-Kasten auf die Spiele-Seite (Toni 19.11.) – eigene Seite, keine Werbung; nie auf KINDER_OHNE_AMAZON-Seiten
+# Ko-fi-Videogruß von Onni (Toni 14.12. „ja mach“): erst live, wenn die Kundenberatung „Gruß ist online“ meldet.
+# Vorschau: GRUSS_LIVE=1 python build.py _upload/vorschau. Nie auf KINDER_OHNE_AMAZON-Seiten.
+GRUSS_LIVE = os.environ.get('GRUSS_LIVE') == '1'
+GRUSS_URL = 'https://ko-fi.com/c/ad04cdf88f'
+GRUSS_KASTEN = ('<aside class="gruss-kasten"><p class="gruss-titel"><b>Onni grüßt dich persönlich ❤️</b></p>'
+                '<p>Persönlicher Videogruß mit Namen und eigenem Wunschtext. 9,90 €, nur 24 Grüße, Bestellschluss 20.12.</p>'
+                f'<p><a class="kofi-btn" href="{GRUSS_URL}" rel="noopener" target="_blank">💌 Gruß bestellen</a></p></aside>')
+
+
 SPIELE_HINWEIS = ('<aside class="praemie spiele-hinweis"><p><b>🎲 Auf der Suche nach Gesellschaftsspielen?</b> '
                   'Unsere Top 10 für den Spieleabend – dazu Spiele für Kinder, Jugendliche und Erwachsene.</p>'
                   '<p><a class="btn-secondary" href="/gesellschaftsspiele-verschenken/">Zu den Top 10 →</a></p></aside>\n')
@@ -4124,6 +4134,7 @@ def faq_html():
       </ul>
     </section>
 
+    {GRUSS_KASTEN if GRUSS_LIVE else ''}
     <section class="personen-box">
       <h2>🎁 Geschenkideen für jeden</h2>
       <p class="hint">Ausgelost – und jetzt? Ideen für jede Person in eurer Wichtelrunde:</p>
@@ -4305,6 +4316,7 @@ def lastminute_page():
 <p class="hint">Stand: Dezember {GIFT_JAHR}</p>
 <div class="lm-frist"><p><b>Kommt es noch vor Weihnachten an?</b><br>Bei Amazon steht das Lieferdatum für deine Postleitzahl direkt beim Artikel, über dem Knopf „In den Einkaufswagen“. Steht dort ein Tag vor dem 24. Dezember, passt es. Die Paketdienste nehmen Pakete für Heiligabend nur bis etwa 19. Dezember (Hermes) bzw. 21. Dezember (DHL, DPD, GLS) an. Wer später dran ist: Unten findest du Ideen, die ganz ohne Versand auskommen.</p>
 <p>Noch gar keine Idee? <a href="/geschenke-generator/"><b>Onnis Geschenkefinder</b></a> sucht dir in einer Minute etwas Passendes – mit Bild und Preis.</p></div>
+{GRUSS_KASTEN if GRUSS_LIVE else ''}
 <p class="chips-line">Direkt zu: <a href="#lm-sofort">Ohne Bestellen</a> · {jump} · <a href="#fragen">Fragen</a></p>
 
 <h2 id="lm-sofort">Ganz ohne Bestellen: in fünf Minuten fertig</h2>
@@ -4719,6 +4731,7 @@ def abschied_page():
 LINKS_HAUPT = [
     ('🎄', 'Alle Türchen kostenlos ansehen', '/onni-adventskalender/'),
     ('☕', 'Onnis Tassen & Geschenke (Shop)', 'https://wichtellos.myspreadshop.de'),
+    *([('💌', 'Persönlicher Gruß von Onni', GRUSS_URL)] if GRUSS_LIVE else []),
     ('🎁', 'Onnis Geschenkideen bei Amazon*', 'https://www.amazon.de/shop/wichtellos'),
     ('💛', 'Onni unterstützen (Ko-fi)', 'https://ko-fi.com/wichtellos'),
 ]

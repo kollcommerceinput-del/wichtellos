@@ -1194,3 +1194,8 @@ table.vergleich tbody th { font-weight: 700; }
 .idea .pk-alt-p img { width: 48px; height: 48px; object-fit: contain; }
 .idea .pk-alt-p span { display: flex; flex-direction: column; line-height: 1.15; }
 .idea .pk-alt-p small { color: var(--muted); font-size: 11px; }
+/* Ko-fi-Videogruß (14.12.) */
+.gruss-kasten { border: 2px solid #f2b705; border-radius: var(--radius); padding: 12px 14px; margin: 18px 0; background: var(--card); text-align: center; }
+.gruss-kasten p { margin: 0 0 8px; }
+.gruss-kasten p:last-child { margin: 0; }
+.gruss-kasten .gruss-titel { font-size: 18px; }
