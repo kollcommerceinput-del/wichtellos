@@ -118,7 +118,7 @@ FOOTER = '''<footer>
   </nav>
   <p class="disclosure">* Werbelinks: Kaufst du darüber ein, bekommen wir eine kleine Provision. Für dich bleibt der Preis gleich – und WichtelLos bleibt kostenlos. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
   <p class="social">Folge uns: <!--SOCIAL--></p>
-  <p class="legal">© 2026 WichtelLos · Powered by KOLL Commerce · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a></p>
+  <p class="legal">© 2026 WichtelLos · Powered by KOLL Commerce · <a href="/impressum/">Impressum</a> · <a href="/datenschutz/">Datenschutz</a> · <a href="/widerruf/">Widerruf</a></p>
 </footer>'''
 
 # Eigene schlichte Symbole (inline-SVG, currentColor, nichts von fremden Servern) – Toni 06.11.
@@ -188,7 +188,7 @@ SPIELE_HINWEIS = ('<aside class="praemie spiele-hinweis"><p><b>🎲 Auf der Such
                   '<p><a class="btn-secondary" href="/gesellschaftsspiele-verschenken/">Zu den Top 10 →</a></p></aside>\n')
 SPIELE_HINWEIS_SEITEN = {'/wichtelgeschenke-fuer-kinder/', '/nikolaus-geschenke/', '/adventskalender-befuellen/', '/geschenke-fuer-oma-und-opa/',
                          '/wichtelgeschenke-fuer-teenager/', '/lustige-wichtelgeschenke/', '/last-minute-wichtelgeschenke/', '/weihnachtsfeier-ideen/'}
-BF_OHNE = {'/onni-adventskalender/', '/wichtel-abschied/', '/wichtel-ausmalbilder/', '/was-ist-ein-wichtel/', '/black-friday-wichtelgeschenke/', '/impressum/', '/datenschutz/', '/teilen/', '/onni/', '/onni-verschenken/'}
+BF_OHNE = {'/onni-adventskalender/', '/wichtel-abschied/', '/wichtel-ausmalbilder/', '/was-ist-ein-wichtel/', '/black-friday-wichtelgeschenke/', '/impressum/', '/datenschutz/', '/widerruf/', '/teilen/', '/onni/', '/onni-verschenken/'}
 
 # Wichtel-Posen in grafik/: Datei -> (Breite, Höhe) fürs img-Tag
 POSES = {'winkt': (132, 152), 'geschenk': (120, 152), 'lupe': (132, 152), 'wuerfel': (132, 152), 'schlaeft': (152, 162)}
@@ -3973,6 +3973,24 @@ def legal_pages():
 </article>"""
     page('/impressum/', 'Impressum | WichtelLos', 'Impressum von WichtelLos.', impressum)
 
+    widerruf = """<article>
+<h1>Widerrufsbelehrung</h1>
+<p><strong>Widerrufsbelehrung für digitale Inhalte (persönlicher Videogruß von Onni)</strong></p>
+<h2>Widerrufsrecht</h2>
+<p>Sie haben das Recht, binnen vierzehn Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen. Die Widerrufsfrist beträgt vierzehn Tage ab dem Tag des Vertragsabschlusses.</p>
+<p>Um Ihr Widerrufsrecht auszuüben, müssen Sie uns (KOLL Commerce UG (haftungsbeschränkt), Edisonstraße 63, 12459 Berlin, Telefon +49 151 29522767, E-Mail <a href="mailto:wichtellos@mailbox.org">wichtellos@mailbox.org</a>) mittels einer eindeutigen Erklärung (z. B. ein mit der Post versandter Brief oder eine E-Mail) über Ihren Entschluss, diesen Vertrag zu widerrufen, informieren. Sie können dafür das unten stehende Muster-Widerrufsformular verwenden, das jedoch nicht vorgeschrieben ist.</p>
+<p>Zur Wahrung der Widerrufsfrist reicht es aus, dass Sie die Mitteilung über die Ausübung des Widerrufsrechts vor Ablauf der Widerrufsfrist absenden.</p>
+<h2>Folgen des Widerrufs</h2>
+<p>Wenn Sie diesen Vertrag widerrufen, haben wir Ihnen alle Zahlungen, die wir von Ihnen erhalten haben, unverzüglich und spätestens binnen vierzehn Tagen ab dem Tag zurückzuzahlen, an dem die Mitteilung über Ihren Widerruf dieses Vertrags bei uns eingegangen ist. Für diese Rückzahlung verwenden wir dasselbe Zahlungsmittel, das Sie bei der ursprünglichen Transaktion eingesetzt haben, es sei denn, mit Ihnen wurde ausdrücklich etwas anderes vereinbart; in keinem Fall werden Ihnen wegen dieser Rückzahlung Entgelte berechnet.</p>
+<h2>Vorzeitiges Erlöschen des Widerrufsrechts</h2>
+<p>Ihr Widerrufsrecht erlischt vorzeitig, wenn wir mit der Erstellung des Videogrußes begonnen haben, nachdem Sie ausdrücklich zugestimmt haben, dass wir vor Ablauf der Widerrufsfrist beginnen, Sie Ihre Kenntnis davon bestätigt haben, dass Sie durch Ihre Zustimmung mit Beginn der Vertragserfüllung Ihr Widerrufsrecht verlieren, und wir Ihnen eine Bestätigung des Vertrags zur Verfügung gestellt haben.</p>
+<h2>Muster-Widerrufsformular</h2>
+<p>(Wenn Sie den Vertrag widerrufen wollen, dann füllen Sie bitte dieses Formular aus und senden Sie es zurück.)</p>
+<p>An KOLL Commerce UG (haftungsbeschränkt), Edisonstraße 63, 12459 Berlin, E-Mail <a href="mailto:wichtellos@mailbox.org">wichtellos@mailbox.org</a>:</p>
+<p>Hiermit widerrufe(n) ich/wir (*) den von mir/uns (*) abgeschlossenen Vertrag über die Bereitstellung der folgenden digitalen Inhalte: ______<br>Bestellt am (*) / erhalten am (*): ______<br>Name des/der Verbraucher(s): ______<br>Anschrift des/der Verbraucher(s): ______<br>Unterschrift des/der Verbraucher(s) (nur bei Mitteilung auf Papier): ______<br>Datum: ______<br>(*) Unzutreffendes streichen.</p>
+</article>"""
+    page('/widerruf/', 'Widerrufsbelehrung | WichtelLos', 'Widerrufsbelehrung für den persönlichen Videogruß von Onni (digitale Inhalte).', widerruf)
+
     datenschutz = f"""<article>
 <h1>Datenschutzerklärung</h1>
 <h2>1. Verantwortlicher</h2>
@@ -3999,15 +4017,18 @@ def legal_pages():
 <p>Der Knopf „WichtelLos unterstützen“ ist ein einfacher Link zu Ko-fi (Ko-fi Labs Limited, Vereinigtes Königreich). Auf unserer Website wird dabei nichts von Ko-fi geladen. Erst wenn du den Link anklickst und dort bezahlst, verarbeiten Ko-fi und der gewählte Zahlungsdienst (z. B. PayPal) deine Daten nach ihren eigenen Datenschutzerklärungen.</p>
 <p>Die Links auf der Seite „Wichtel-Tassen“ (/wichtel-tassen/) führen zu unserem Shop bei Spreadshirt (wichtellos.myspreadshop.de). Auch das sind einfache Links: Auf unserer Website wird nichts von Spreadshirt geladen. Erst wenn du einen Link anklickst, gilt die Datenschutzerklärung von Spreadshirt. Bestellst du dort, ist die sprd.net AG (Leipzig) dein Vertragspartner und verarbeitet deine Bestelldaten; wir erhalten keine Daten von dir.</p>
 
-<h2>7. Links zu Instagram, Pinterest, TikTok, YouTube, Spotify und Amazon Music</h2>
+<h2>7. Bestellungen über Ko-fi (persönlicher Videogruß)</h2>
+<p>Wenn du bei uns über Ko-fi einen persönlichen Videogruß bestellst, verarbeiten wir die Angaben aus deiner Bestellung: deinen Namen und deine E-Mail-Adresse (übermittelt von Ko-fi), den Vornamen des Empfängers, die Anrede und deinen Wunschtext. Zweck ist die Erstellung und Lieferung des Videos (Art. 6 Abs. 1 lit. b DSGVO). Ko-fi Labs Limited (Vereinigtes Königreich) betreibt die Bestellseite, die Zahlung läuft über PayPal oder Stripe; es gelten zusätzlich deren Datenschutzhinweise. Für die Sprachausgabe übermitteln wir Vorname und Wunschtext an einen KI-Dienst von Google (Google Ireland Limited). Wunschtext und Video löschen wir spätestens 60 Tage nach der Lieferung; Rechnungsdaten bewahren wir wegen gesetzlicher Pflichten bis zu 10 Jahre auf.</p>
+
+<h2>8. Links zu Instagram, Pinterest, TikTok, YouTube, Spotify und Amazon Music</h2>
 <p>Im Fußbereich und auf der Seite „Onnis Adventskalender“ verlinken wir auf unsere Profile bei Instagram, Pinterest, Facebook, TikTok, YouTube, Spotify, WhatsApp und X sowie auf unseren Podcast bei Amazon Music, außerdem auf unseren Assistenten „Onni“ in ChatGPT (OpenAI). Das sind einfache Links: Auf unserer Website werden keine Inhalte, Skripte oder Schaltflächen dieser Dienste geladen, und es werden keine Daten an sie übertragen. Erst wenn du einen Link anklickst, gelten die Datenschutzbestimmungen des jeweiligen Anbieters.</p>
 
-<h2>8. Kontakt per E-Mail</h2>
+<h2>9. Kontakt per E-Mail</h2>
 <p>Wenn du uns per E-Mail schreibst, verarbeiten wir deine Angaben, um deine Anfrage zu beantworten (Art. 6 Abs. 1 lit. b bzw. f DSGVO). Die Daten werden gelöscht, sobald sie dafür nicht mehr benötigt werden.</p>
 
-<h2>9. Deine Rechte</h2>
+<h2>10. Deine Rechte</h2>
 <p>Du hast das Recht auf Auskunft (Art. 15 DSGVO), Berichtigung (Art. 16), Löschung (Art. 17), Einschränkung der Verarbeitung (Art. 18), Datenübertragbarkeit (Art. 20) und Widerspruch (Art. 21). Außerdem kannst du dich bei einer Datenschutz-Aufsichtsbehörde beschweren (Art. 77 DSGVO). Für uns zuständig ist die Berliner Beauftragte für Datenschutz und Informationsfreiheit, Alt-Moabit 59–61, 10555 Berlin, <a href="https://www.datenschutz-berlin.de/" rel="noopener">datenschutz-berlin.de</a>.</p>
-<p>Stand: November 2026</p>
+<p>Stand: Dezember 2026</p>
 </article>"""
     page('/datenschutz/', 'Datenschutzerklärung | WichtelLos', 'Datenschutzerklärung von WichtelLos.', datenschutz)
 
@@ -4152,7 +4173,7 @@ def extras():
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         f'  <url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + ''.join(
         f'  <url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod><priority>0.1</priority></url>\n'
-        for u in ('/impressum/', '/datenschutz/')) + '</urlset>\n'  # Rechtstexte indexierbar (Toni 03.11., Gemini fand sie nicht)
+        for u in ('/impressum/', '/datenschutz/', '/widerruf/')) + '</urlset>\n'  # Rechtstexte indexierbar (Toni 03.11., Gemini fand sie nicht)
     (OUT / 'sitemap.xml').write_text(sitemap, encoding='utf-8')
     # Kalender-Erinnerung Onnis Adventskalender (Toni 07.11.): 24× täglich 18:30 Uhr deutsche Zeit (Dezember = UTC+1)
     CRLF = chr(13) + chr(10)
