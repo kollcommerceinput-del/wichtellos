@@ -31,7 +31,7 @@ b{position:absolute;border-radius:50%;background:#f2c46b;filter:blur(2px)}
 .p{position:absolute;filter:drop-shadow(0 10px 14px rgba(10,15,30,.35))}
 </style></head><body>
 <div class="glow"></div>${schnee}${lichter}
-<div class="txt"><div class="h">Onni von WichtelLos</div><div class="s">Liebevolle Geschenke<br>für deine Lieblingsmenschen</div></div>
+<div class="txt"><div class="h">Onnis Wichtelkiste</div><div class="s">Ausmalbilder, Briefe und Sticker<br>zum Ausdrucken, kostenlos</div></div>
 <img class="p" src="${img('onni-ulla')}" style="left:880px;top:230px;width:300px">
 <img class="p" src="${img('onni-keks')}" style="left:50px;top:200px;height:370px">
 <img class="p" src="${img('onni-herz')}" style="left:200px;top:215px;height:360px">
