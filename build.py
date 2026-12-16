@@ -4732,7 +4732,7 @@ def abschied_page():
 LINKS_HAUPT = [
     ('🎄', 'Alle Türchen kostenlos ansehen', '/onni-adventskalender/'),
     ('☕', 'Onnis Tassen & Geschenke (Shop)', 'https://wichtellos.myspreadshop.de'),
-    *([('💌', 'Persönlicher Gruß von Onni', GRUSS_URL)] if GRUSS_LIVE else []),
+    *([('💌', 'Persönlicher Brief von Onni (Video-Gruß)', GRUSS_URL)] if GRUSS_LIVE else []),
     ('🎁', 'Onnis Geschenkideen bei Amazon*', 'https://www.amazon.de/shop/wichtellos'),
     ('💛', 'Onni unterstützen (Ko-fi)', 'https://ko-fi.com/wichtellos'),
 ]
