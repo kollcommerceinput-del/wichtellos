@@ -2895,7 +2895,8 @@ def tassen_page():
 ONNI_FOLGEN = ['Onni zieht ein', 'Onni und das Kuscheltier', 'Onni und der Keks', 'Onnis Waschtag', 'Onni im Sockenkorb', 'Onni und der Nikolaus', 'Ein Lied für Onni', 'Onni und der Spiegel-Wichtel',
                'Onni, der Baumeister', 'Onni und die Mandarinen-Gesichter', 'Onni und das Licht im Kühlschrank', 'Onni und der Nordstern', 'Onni und das Lichterfest', 'Onni im Schuhchaos',
                'Onni und der Wunschzettel', 'Onni hat Schnupfen', 'Onni und die Klopapier-Girlande', 'Onni hält sein Versprechen',
-               'Onni und die Mehlwolke', 'Onni packt ein Geschenk ein', 'Eine Feder von Ulla', 'Onni und der Kakao-Bart']
+               'Onni und die Mehlwolke', 'Onni packt ein Geschenk ein', 'Eine Feder von Ulla', 'Onni und der Kakao-Bart',
+               'Onni sagt allen Gute Nacht']
 # YouTube-Links je Folge (Tag: URL), sobald der Kanal steht – Knopf „Auf YouTube ansehen“ erscheint dann automatisch
 ONNI_YT = {}
 # Türchen, die schon vor ihrem Tag offen sind (Toni 22.11.: Folge 1 als Kostprobe zum Anlocken)
