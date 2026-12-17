@@ -27,8 +27,6 @@ O: Jetzt brauche ich dich endlich.
 
 E: Leise öffnete er seine rote Tür und lief los, immer der Nase nach. Der warme Duft führte ihn ins Wohnzimmer. Und dort, neben dem Sofa, stand eine große Tasse auf dem Boden. Sie war leer. Aber daneben lag ein Löffel. Und in dem Löffel glänzte noch ein Rest Kakao.
 
-[Geräusch: Schritte auf Holzboden, leise]
-
 O: Kakao! Nur für mich.
 
 E: Onni kniete sich neben den Löffel und tauchte seinen Fingerhut vorsichtig hinein. Mit beiden Händen hob er ihn hoch und trank einen großen Schluck. Der Kakao war längst kalt geworden. Aber er schmeckte herrlich. Süß und schokoladig und ein bisschen nach Zuhause.
@@ -43,15 +41,15 @@ E: Sein langer weißer Bart tunkte mitten hinein in den Kakao.
 
 O: Oh nein!
 
-E: Onni richtete sich erschrocken auf. Von seinem Bart tropfte es. Er beugte sich vor, aber er konnte nicht richtig sehen, wie es aussah. Also lief er schnell in den Flur, zu dem großen Spiegel. Und da stand ein Wichtel vor ihm, der sah fast genauso aus wie Onni. Nur der Bart war nicht weiß. Der Bart war braun. Schokoladenbraun.
+E: Onni richtete sich erschrocken auf. Von seinem Bart tropfte es. Er beugte sich vor, aber er konnte nicht richtig sehen, wie es aussah. Also flitzte er schnell zum Weihnachtsbaum, dorthin, wo der Teddy saß. Ganz unten am Baum hing eine große rote Kugel, die glänzte wie ein kleines Zwillingsfenster. Und als Onni hineinschaute, schaute ein Wichtel heraus, der sah fast genauso aus wie Onni. Nur der Bart war nicht weiß. Der Bart war braun. Schokoladenbraun.
 
 O: Ein Kakao-Bart!
 
-E: Onni musste so lachen, dass er sich mit beiden Händen den Bauch hielt. Und der Wichtel im Spiegel lachte fröhlich mit.
+E: Onni musste so lachen, dass er sich mit beiden Händen den Bauch hielt. Und der Wichtel in der Kugel lachte fröhlich mit. Sogar der Teddy schien zu schmunzeln. Onni war ganz sicher: Der lachte heimlich auch ein bisschen.
 
 [Geräusch: kichern]
 
-E: Dann fing er an zu rubbeln. Mit beiden Händen rubbelte er an seinem Bart, so fest er konnte. Er rubbelte und rubbelte. Doch als er wieder in den Spiegel sah, war immer noch ein bisschen Braun übrig. Ganz unten, an der Spitze.
+E: Dann fing er an zu rubbeln. Mit beiden Händen rubbelte er an seinem Bart, so fest er konnte. Er rubbelte und rubbelte. Doch als er wieder in die Kugel sah, war immer noch ein bisschen Braun übrig. Ganz unten, an der Spitze.
 
 O: Na gut. Dann bleibt eben ein bisschen Kakao zur Erinnerung.
 
@@ -73,5 +71,5 @@ E (leise): Dann schlief Onni ein.
 
 ## Abweichungen von der Vorlage
 - Keine Lautmalerei („Schlürf“, „Mmmh“, „Platsch“), stattdessen erzählt und Geräusch kleines Platschen.
-- Mitmach-Frage nach der Bartfarbe ersetzt durch Erzählung am Spiegel (Folge 8).
+- Mitmach-Frage nach der Bartfarbe ersetzt durch Erzählung an der Weihnachtskugel beim Teddy (Toni 15.12., wie im Video).
 - Brief ergänzt um „Und jetzt habe ich einen Kakao-Bart.“
