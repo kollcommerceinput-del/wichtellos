@@ -3,6 +3,15 @@
 Alle offenen und erledigten Punkte mit Verlauf. Kurzliste steht in der CLAUDE.md.
 
 
+## Neuer Anfang (Haken) F18 bis F23 getauscht (17.12. abends, PC)
+
+Toni: „o fang an“ (T18) + „-23 kannst du es ändern“. Neue Fassungen „… – mit Anfang und Schluss.mp4“ (video-bauen) überall eingeplant, alte gelöscht.
+- TikTok T18 bis T23: neu (KI an, 0:00), alte gelöscht.
+- IG + FB T18 bis T23: neue Reels je 0:01 mit FB-Titel, Text, Titelblatt, FB-Story + Umfrage; alte gelöscht (Suche danach je 1 FB + 1 IG).
+- YouTube-Shorts neu (je 0:00, beide Playlists „alle Türchen der Reihe nach“ + „vom Wichtel“, KI ja, nicht für Kinder): T18 0APkDaDyFks, T19 LZ2FjVKTFI0, T20 QdXS1r2CTDE, T21 CIntDMzvUAk, T22 VKlZq3-MAC8, T23 j_PFajuEo2Y. Alte endgültig gelöscht (OX9tIihV1vw, rVjOYJITqVA, h8RAT14RqZE, AoC0MYRJP28, v1NJhclfIfA).
+- Unverändert: Pinterest, Spotify, lange Hörfassungen, Website.
+- Rest: privater Entwurf „Onni Tuerchen 18 Onni haelt sein Versprechen“ (Upload-Überbleibsel) im YouTube Studio, unsichtbar; Teil-Dateien _upload/tNN/neu/ können weg.
+
 ## Insta-Geldquellen (Recherche 04.12. abends, PC)
 - „Produkte hinzufügen“ im Reel (Meta, seit 24.03.2026, DE dabei): nur Produkte aus einem **Meta-Commerce-Katalog**, keine beliebige URL. Amazon-Anbindung bisher nur USA.
 - Weg für uns: Spreadshop-Partnerbereich → Marketing → Meta-Produktfeed → Business Suite/Commerce Manager Katalog anlegen → dann Tassen im Reel markierbar (mit „Werbung“). Quelle https://www.spreadshop.com/blog/?p=27450
