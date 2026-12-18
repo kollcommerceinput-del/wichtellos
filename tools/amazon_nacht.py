@@ -55,11 +55,11 @@ def pruefen(web):
 
 
 def voll_faellig():
-    """Volle Suche fällig? Ja, wenn --voll, Datei fehlt, bis 26.12.2026 jede Nacht (Marketing 18.12.: im Weihnachtsgeschäft
-    fielen täglich 120 bis 190 Produkte weg, 864 → 801 Karten in 4 Tagen), sonst wenn die letzte volle Suche ≥ 3 Tage her ist."""
+    """Volle Suche fällig? Ja, wenn --voll, Datei fehlt, Nacht 18.12. einmalig, sonst wenn die letzte volle Suche ≥ 6,5 Tage her ist.
+    Ausverkaufte Produkte füllt seit 18.12. der tägliche Preislauf selbst nach (amazon_daten.py, Nachfüllen, Marketing)."""
     if '--voll' in sys.argv:
         return True
-    if datetime.now() < datetime(2026, 12, 27):
+    if datetime.now() < datetime(2026, 12, 18, 12):  # nur Nacht 18.12. einmal voll (Toni „ok heute auf jeden Fall“)
         return True
     f = WT / 'amazon-daten.json'
     if not f.exists():
@@ -68,7 +68,7 @@ def voll_faellig():
     from datetime import timezone
     d = json.loads(f.read_text(encoding='utf-8'))
     t = datetime.fromisoformat(d.get('suche_stand') or d['stand'])
-    return (datetime.now(timezone.utc) - t).total_seconds() > 3 * 86400
+    return (datetime.now(timezone.utc) - t).total_seconds() > 6.5 * 86400
 
 
 def main():

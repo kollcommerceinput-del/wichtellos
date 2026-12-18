@@ -118,8 +118,43 @@ def nur_preise(web, ziel):
     for a in asins:  # feste ASINs aus amazon-fest.json, die noch nicht drin waren
         if a in neu and a not in daten['asin'] and not any(a == p['asin'] for v in daten['suche'].values() for p in v):
             daten['asin'][a] = neu[a]
+    # Nachfüllen (Marketing 18.12., Toni: „muss automatischer laufen“): nur die Suchen neu, die heute ein Produkt verloren haben
+    # (ausverkauft/weg), statt 3 Std. alles. Höchstens 1.500 Suchen (~30 Min.), Rest beim nächsten Mal/Wochensuche.
+    luecken = [k for k, v in alt['suche'].items() if len(daten['suche'].get(k, [])) < len(v)][:1500]
+    nf = nf_fehler = 0
+    for k in luecken:
+        if time.time() - tok_zeit > 3000:
+            tok, tok_zeit = ca.token(), time.time()
+        q, _, mx = k.rpartition('|')
+        kand = suchen(tok, q, mx or None)
+        if kand is None:
+            nf_fehler += 1
+            if nf_fehler >= 25:
+                print('  Nachfüllen abgebrochen (25 Fehler)')
+                break
+            continue
+        if len(kand) >= len(daten['suche'].get(k, [])):
+            daten['suche'][k] = kand
+            nf += 1
+        time.sleep(1.1)
     ziel.write_text(json.dumps(daten, ensure_ascii=False, indent=0), encoding='utf-8')
-    print(f'gespeichert (Preise): {ziel}, {len(neu)} Produkte frisch, {len(liste) - len(neu)} weg/ausverkauft, {fehler} Fehler')
+    print(f'gespeichert (Preise): {ziel}, {len(neu)} Produkte frisch, {len(liste) - len(neu)} weg/ausverkauft, {fehler} Fehler, '
+          f'nachgefüllt {nf} von {len(luecken)} Suchen')
+
+
+def suchen(tok, q, mx):
+    """Eine Suche (wie in der Wochensuche): Top 3, nur lieferbar, Höchstpreis, sortiert nach Verkaufsrang. None bei Fehler."""
+    d = {'marketplace': ca.MARKT, 'partnerTag': ca.TAG, 'resources': RES, 'keywords': q, 'itemCount': 3}
+    if mx:
+        d['maxPrice'] = int(mx) * 100
+    code, r = ca.post(ca.BASIS + 'searchItems', d, {'Authorization': f'Bearer {tok}', 'Content-Type': 'application/json',
+                                                     'x-marketplace': ca.MARKT})
+    if code != 200:
+        return None
+    kand = [p for p in map(produkt, (r.get('searchResult') or {}).get('items', [])) if p]
+    if mx:
+        kand = [p for p in kand if p['betrag'] is None or p['betrag'] <= int(mx)]
+    return sorted(kand, key=lambda p: p['rang'])
 
 
 def main():
