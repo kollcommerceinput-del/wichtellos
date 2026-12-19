@@ -106,16 +106,23 @@ def luecke(t):
 
 # Türchen 8: Spiegel-Pointe „INNO“ passt nur zu Onni – im Heft schreiben die Kinder den Namen ihres Wichtels rückwärts (§R§ = Rückwärts-Lücke)
 HEFT_ERSATZ = {8: [
-    ('Im Spiegel stand: INNO!', 'Im Spiegel stand sein Name – aber verkehrt herum: §R§!'),
+    ('Im Zwillingsfenster stand: INNO!', 'Im Zwillingsfenster stand sein Name, aber verkehrt herum: §R§!'),
     ('„Inno?“, kicherte er.', '„§R§?“, kicherte er.'),
     ('„Hallo, ich bin INNO!', '„Hallo, ich bin §R§!'),
 ]}
-HEFT_TIPP = {8: '✏️ Tipp: In die gestrichelten Lücken schreibt ihr den Namen eures Wichtels rückwärts – wie im Spiegel!'}
+HEFT_TIPP = {8: '✏️ Tipp: In die gestrichelten Lücken schreibt ihr den Namen eures Wichtels rückwärts, wie im Spiegel!'}
+
+
+ENDFASSUNG = HIER / 'endfassung'  # Endfassungen aus dem gerenderten Video (Video-Bauen 19.12.), haben Vorrang
 
 
 def kurztext(nr):
-    roh = QUELLE.read_text(encoding='utf-8')
-    teil = re.split(r'^## Folge ', roh, flags=re.M)[nr].split('\n', 1)[1]
+    ef = ENDFASSUNG / f'geschichte-{nr:02d}.txt'
+    if ef.exists():
+        teil = ef.read_text(encoding='utf-8')
+    else:
+        roh = QUELLE.read_text(encoding='utf-8')
+        teil = re.split(r'^## Folge ', roh, flags=re.M)[nr].split('\n', 1)[1]
     for a, b in HEFT_ERSATZ.get(nr, []):
         assert a in teil, a
         teil = teil.replace(a, b)
@@ -128,14 +135,29 @@ def mitmach(nr):
     txt = ''.join(f'<p>{luecke(a)}</p>' for a in kurztext(nr)).replace('§R§', '<span class="luecke rueck"></span>')
     if nr in HEFT_TIPP:
         txt += f'<p class="tipp">{html.escape(HEFT_TIPP[nr])}</p>'
-    s1 = f'<section class="s mm">{LOCH}{k}<div class="text">{txt}</div>{fuss("")}</section>'
+    absaetze = kurztext(nr)
+    if sum(len(a) for a in absaetze) > 2000:  # langer Text (Türchen 24): auf zwei Textseiten verteilen
+        ges, lauf, cut = sum(len(a) for a in absaetze), 0, len(absaetze)
+        for i, a in enumerate(absaetze):
+            lauf += len(a)
+            if lauf > ges * 0.47:
+                cut = i + 1
+                break
+        t1 = ''.join(f'<p>{luecke(a)}</p>' for a in absaetze[:cut])
+        t2 = ''.join(f'<p>{luecke(a)}</p>' for a in absaetze[cut:])
+        s1 = (f'<section class="s mm">{LOCH}{k}<div class="text">{t1}</div>{fuss("1/2")}</section>'
+              f'<section class="s mm">{LOCH}<div class="text">{t2}</div>{fuss("2/2")}</section>')
+    else:
+        eng = ' eng' if sum(len(a) for a in absaetze) > 1500 else ''  # knapp zu lang: etwas kleinere Schrift
+        s1 = f'<section class="s mm{eng}">{LOCH}{k}<div class="text">{txt}</div>{fuss("")}</section>'
     s2 = (f'<section class="s bild">{LOCH}{k}<img src="../probe/ausmal-{nr:02d}-druck.png" alt="">'
           f'<p class="satz">Male das Bild aus!</p>{fuss("")}</section>')
     return s1 + s2
 
 
 CSS += '''.luecke{display:inline-block;width:20mm;border-bottom:.45mm solid #111;margin:0 .8mm;vertical-align:-.6mm}
-.kopf h1 .luecke{width:30mm}.luecke.rueck{width:26mm;border-bottom-style:dashed}.mm .text p.tipp{margin-top:4mm;font-family:Fredoka,sans-serif;font-size:4.2mm;color:#333}.mm .text{font-size:4.25mm;line-height:1.5}.mm .text p{margin:0 0 2.1mm}'''
+.kopf h1 .luecke{width:30mm}.luecke.rueck{width:26mm;border-bottom-style:dashed}.mm .text p.tipp{margin-top:4mm;font-family:Fredoka,sans-serif;font-size:4.2mm;color:#333}.mm .text{font-size:4.25mm;line-height:1.5}.mm .text p{margin:0 0 2.1mm}
+.mm.eng .text{font-size:3.9mm;line-height:1.38}.mm.eng .text p{margin:0 0 1.7mm}'''
 
 def titelblatt(von, bis):
     return (f'<section class="s titel">{LOCH}<p class="t1">Wichtel-Geschichten zum Mitmachen</p>'
