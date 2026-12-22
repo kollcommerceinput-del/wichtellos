@@ -1302,3 +1302,8 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - Offen bei Toni: taegliche Runde fremde Konten (5 TikTok + 3 IG)?; PartnerNet-Zahlen Dezember; offizielle Linie "kommt Onni wieder?"; KI-Label WhatsApp-Kanal T22 in der Handy-App.
 - 23.12.: Ko-fi-Brief Bestellschluss. 24.12.: WhatsApp-Kanal-Post 0:00 (Toni), KI-Label F24-Reel pruefen.
 - manu___kika: nichts schreiben.
+
+### Kommentar-Runde 22.12. ~11:00 (neue Sitzung, Browser erst nach /chrome-Neustart verbunden)
+- TikTok: h7a8b3txs/Sandra (T22 „Hallöchen onni“), jule34096 (T22 „Geschichten nach Weihnachten werd ich vermissen“; Antwort: Geschichten bleiben auf wichtellos.de, keine Zusage), susanneschoenig (T21 Herzen; Gruß an Teddy) je Herz + Antwort, alle sichtbar. Tipp: TikTok-Feld verschluckt nach Klick die ersten Buchstaben → nach Klick 2 s warten, Strg+A, Text neu, Wert prüfen; 150 Zeichen inkl. Emoji.
+- IG T22: faeloria26, enibas254, leumannp, gabi_elisabeth_b, zuebbellinchen, mariasommerlath, tanya.oleshchuk, ch.ew.58 (Enkelin schaut mit), heikelinew, _sonnenschein123_, gismocouchpotatoe, anecsa61 (Feder von Ulla?), blindie042 je Herz + Antwort → 30 Komm., 291 Likes nach ~11 Std. Achtung: Klick auf „Gefällt 1 Mal“ öffnet Likes-Fenster statt Antworten.
+- IG andere Beiträge, IG-DMs (manu___kika unverändert), FB, Messenger, YouTube: nichts Neues.
