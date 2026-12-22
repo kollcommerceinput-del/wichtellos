@@ -15,6 +15,20 @@ Neue Regeln/Zuständigkeiten von Toni dort eintragen, nicht nur im eigenen Gedä
 @G:/onni-team/REGELN.md
 @G:/onni-team/TAGESPLAN.md
 
+## Gemeinsames Gedächtnis (Obsidian-Tresor G:\onni-team\Erinnerungen, Toni 18.12.: „alle wissen alles von allen“)
+Nicht automatisch geladen (Kontext klein halten). Vor einer Aufgabe zum Thema die passende Datei LESEN. Neues Wissen dort eintragen, nicht nur im eigenen Gedächtnis; Widersprüche in WIDERSPRUECHE.md sammeln, nicht selbst auflösen.
+- arbeitsweise-mit-toni.md: Feinheiten der Zusammenarbeit
+- onni-figur-und-sprache.md: Onnis Aussehen, Verhalten, Wortwahl, Stimme, Kulissen
+- videos-und-bilder.md: Ablauf/Freigaben, Längen, Schluss-Blatt, Schrift, Flow/Veo, Stimme, Geräusche, Podcast
+- posten-und-kanaele.md: alle Kanäle, Uhrzeiten, Storys, WhatsApp-Kanal
+- kommentare-und-dms.md: Antwort-Regeln, Technik der Plattformen
+- website-und-seo.md: Website bauen, Indexierung, SEO
+- shop-und-geld.md: Amazon, Spreadshop, Ko-fi
+- projektstand.md: laufende Projekte und Stände
+- zugaenge-und-werkzeuge.md: Ordner, Browser, Programme, Upload-Wege
+- WIDERSPRUECHE.md: offene Fragen an Toni
+
+
 ## Aufbau (Kurzfassung)
 
 **Details zu jeder Seite, jedem Skript und jedem Marketing-Schritt: `notizen/aufbau-details.md`** – vor Arbeit an einer Seite,
