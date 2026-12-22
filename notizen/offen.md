@@ -1313,3 +1313,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - IG T22 unverändert 30 Komm., 301 Likes nach 11 Std. IG-DMs: 11:08 bis 11:09 gingen „Grüße von Onni“-Antworten an Daniela Moog, Sandra M., S.C., Susanne Hintz raus (nicht von dieser Sitzung, vermutlich Toni in der App). manu___kika unverändert. FB, Messenger, YouTube nichts Neues.
 - 22.12. ~12:05 Kommentar-Runde (PC): TikTok, IG (T22 30 Kommentare, 320 Likes), IG-DMs, FB, Messenger, YouTube: nichts Neues.
 - 22.12. ~13:35 Kommentar-Runde (PC): TikTok korli.mi (T22 „Ojee … kann ausgewaschen werden“) Herz + Antwort (Bart braun vom Kakao, im Schnee waschen), sichtbar. Messenger: Ursula Bastian 12:55 🔥 (erste Nachricht entfernt) → Antwort mit Fäustlingen + Adventskalender-Link. IG (T22 30 Kommentare, 333 Likes), IG-DMs, FB, YouTube: nichts Neues.
+- 22.12. ~14:05 Kommentar-Runde (PC): TikTok, IG (T22 30 Kommentare, 344 Likes), IG-DMs, FB, Messenger, YouTube: nichts Neues.
