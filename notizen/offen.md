@@ -1307,3 +1307,7 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - TikTok: h7a8b3txs/Sandra (T22 „Hallöchen onni“), jule34096 (T22 „Geschichten nach Weihnachten werd ich vermissen“; Antwort: Geschichten bleiben auf wichtellos.de, keine Zusage), susanneschoenig (T21 Herzen; Gruß an Teddy) je Herz + Antwort, alle sichtbar. Tipp: TikTok-Feld verschluckt nach Klick die ersten Buchstaben → nach Klick 2 s warten, Strg+A, Text neu, Wert prüfen; 150 Zeichen inkl. Emoji.
 - IG T22: faeloria26, enibas254, leumannp, gabi_elisabeth_b, zuebbellinchen, mariasommerlath, tanya.oleshchuk, ch.ew.58 (Enkelin schaut mit), heikelinew, _sonnenschein123_, gismocouchpotatoe, anecsa61 (Feder von Ulla?), blindie042 je Herz + Antwort → 30 Komm., 291 Likes nach ~11 Std. Achtung: Klick auf „Gefällt 1 Mal“ öffnet Likes-Fenster statt Antworten.
 - IG andere Beiträge, IG-DMs (manu___kika unverändert), FB, Messenger, YouTube: nichts Neues.
+
+### Kommentar-Runde 22.12. ~11:35 (Cron)
+- TikTok T22: sandraganschowrot (❤️❤️❤️) Herz + Antwort (Herzen am klebrigen Fingerhut), sichtbar.
+- IG T22 unverändert 30 Komm., 301 Likes nach 11 Std. IG-DMs: 11:08 bis 11:09 gingen „Grüße von Onni“-Antworten an Daniela Moog, Sandra M., S.C., Susanne Hintz raus (nicht von dieser Sitzung, vermutlich Toni in der App). manu___kika unverändert. FB, Messenger, YouTube nichts Neues.
