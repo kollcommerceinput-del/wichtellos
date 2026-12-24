@@ -1350,3 +1350,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - 24.12. Amazon-Nachtlauf: 7:39 abgebrochen (kein Netz nach dem Aufwachen), um 7:42 neu gestartet, Ergebnis im Log prüfen.
 - Technik IG: bei sylvietravelluxuslife scheitert jede Antwort mit @-Erwähnung („Kommentar konnte nicht gepostet werden“); „Antworten“ klicken, Name mit Strg+A überschreiben, dann geht es. WhatsApp-Kanal > 10 MB: Teile in ein eigenes Datei-Feld laden, zusammensetzen, SHA prüfen, per DataTransfer ins abgefangene Feld setzen.
 - 24.12. 08:20 **Weihnachtsgruß live auf allen Kanälen geprüft:** TikTok 8:15, IG (DhUpbCyFMkT), FB, YouTube-Short (sLsHucDknc0) 8:17, WhatsApp-Kanal 8:17 (Video mit Ton, 1080x1920). IG-KI-Label gesetzt und nach Neuladen geprüft.
+- 24.12. ERLEDIGT johanssonfriederike (IG): Antwort mit Ko-fi-Link gesendet (Toni-Ja), kein Lieferdatum genannt. Ko-fi-Auftrag + GRUSS_LIVE bleiben an, bis Toni etwas anderes sagt. Bestellt sie: Toni melden.
