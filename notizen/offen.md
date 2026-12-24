@@ -1365,3 +1365,4 @@ TikTok-Upload im Browser klappt (nur Folgen nicht).
 - Technik: IG-Rückantworten von Leuten stecken in zugeklappten Fäden, „Antworten ansehen“ vor dem Prüfen aufklappen. TikTok Studio: vor dem Tippen prüfen, dass das Antwortfeld den Fokus hat, sonst springt die Seite.
 - 24.12. 12:22 (Toni ja): TikTok-DM an Andrea: Bild privat für eigene Meditation erlaubt, nicht veröffentlichen/verkaufen. 12:23 IG-DM an johanssonfriederike mit Ko-fi-Link gesendet (geprüft, Vorschau 9,90 € sichtbar). Bestellt sie, Toni melden.
 - 24.12. Toni: alle BEZAHLTEN Onni-Grüße sind verschickt, Angela war die letzte. Tine = 5-€-Spenderin, ihr Gruß war als Geschenk geplant (14.12.), nicht bezahlt; Toni gefragt, ob er noch raus soll. Gloria (IG-Anfrage): von Toni noch nicht geöffnet.
+- 24.12. Toni: Gloria (IG-Anfrage glorias881954) wird NICHT beantwortet, Tine ist erledigt. Beide Punkte zu, nicht mehr melden oder erinnern.
