@@ -6,7 +6,7 @@ Aufruf:
   python creators_api.py suche "Wichtelgeschenk unter 10 Euro" [anzahl]
   python creators_api.py asin B0XXXXXXX B0YYYYYYY
 """
-import csv, json, sys, urllib.request, urllib.error
+import csv, json, sys, time, urllib.request, urllib.error
 from pathlib import Path
 
 CSV = Path(__file__).with_name("creators-api.csv")
@@ -25,6 +25,17 @@ def zugang():
 
 
 def post(url, daten, kopf):
+    """Kurzer Netz-Aussetzer (24. + 25.12.: Lauf abgebrochen) wird bis zu 10x wiederholt, zusammen rund 7 Minuten."""
+    for versuch in range(10):
+        try:
+            return _post(url, daten, kopf)
+        except (urllib.error.URLError, TimeoutError, ConnectionError):
+            if versuch == 9:
+                raise
+            time.sleep(min(60, 5 * 2 ** versuch))
+
+
+def _post(url, daten, kopf):
     req = urllib.request.Request(url, json.dumps(daten).encode(), kopf, method="POST")
     try:
         with urllib.request.urlopen(req, timeout=30) as r:

@@ -59,6 +59,8 @@ def voll_faellig():
     Ausverkaufte Produkte füllt seit 18.12. der tägliche Preislauf selbst nach (amazon_daten.py, Nachfüllen, Marketing)."""
     if '--voll' in sys.argv:
         return True
+    if '--preise' in sys.argv:  # von Hand: nur Preise, volle Suche bleibt für die nächste Nacht fällig
+        return False
     if datetime.now() < datetime(2026, 12, 18, 12):  # nur Nacht 18.12. einmal voll (Toni „ok heute auf jeden Fall“)
         return True
     f = WT / 'amazon-daten.json'
