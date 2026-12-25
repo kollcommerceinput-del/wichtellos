@@ -9,8 +9,9 @@ def get(u):
     except Exception as e: return str(e), b''
 st,sm=get(B+'/sitemap.xml'); pages=re.findall(r'<loc>([^<]+)',sm.decode())+[B+'/impressum/',B+'/datenschutz/']
 res=set(); refs={}
-for p in pages:
-    s,h=get(p); h=h.decode('utf-8','ignore')
+with cf.ThreadPoolExecutor(12) as ex: geladen=list(ex.map(get,pages))  # parallel, sonst dauert es Minuten
+for p,(s,h) in zip(pages,geladen):
+    h=h.decode('utf-8','ignore')
     if s!=200: print('SEITE',s,p)
     urls=re.findall(r'(?:src|href|poster|data-video|content)="([^"]+)"',h)
     for ss in re.findall(r'srcset="([^"]+)"',h): urls+= [x.strip().split(' ')[0] for x in ss.split(',')]
