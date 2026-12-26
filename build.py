@@ -430,6 +430,31 @@ def mehr_inhalt(path, body, extra):
     return body, extra + ld(ld_)
 
 
+# Amazon-Bestsellerliste (Toni 26.12.: „das ganze Jahr über Geld sammeln“): Knopf auf /links/ + Zeile nach den Karten der
+# Geschenke-Ratgeber. Nur der Name der Amazon-Liste, weiter KEIN „Bestseller“-Etikett an Produkten. Nie auf Kinder-/Onni-Seiten.
+BESTSELLER_URL = f'https://www.amazon.de/gp/bestsellers?tag={AMAZON_TAG}'
+BESTSELLER_SEITEN = {f'/{p}/' for p in (
+    'adventskalender-befuellen', 'adventskalender-ideen', 'black-friday-wichtelgeschenke', 'geschenke-fuer-erzieherin',
+    'geschenke-fuer-frauen', 'geschenke-fuer-maenner', 'geschenke-fuer-oma-und-opa', 'gesellschaftsspiele-verschenken',
+    'kuscheldecke-verschenken', 'last-minute-wichtelgeschenke', 'lustige-wichtelgeschenke', 'nikolaus-geschenke',
+    'wichtelgeschenke-fuer-kollegen', 'wichtelgeschenke-fuer-teenager', 'wichtelgeschenke-mit-buchstaben',
+    'wichtelgeschenke-unter-5-euro', 'wichtelgeschenke-unter-10-euro', 'wichtelgeschenke-unter-15-euro',
+    'wichtelgeschenke-unter-20-euro', 'wichtelgeschenke-unter-30-euro')}
+
+
+def mit_bestseller(path, body):
+    """Zeile direkt über den Partner-Hinweis nach der letzten Produktkarte (sonst über den letzten Hinweis)."""
+    if path not in BESTSELLER_SEITEN:
+        return body
+    i = body.find('<p class="disclosure">', max(body.rfind('class="idea'), 0))
+    i = i if i >= 0 else body.rfind('<p class="disclosure">')
+    if i < 0:
+        raise SystemExit(f'Bestseller-Zeile: kein Partner-Hinweis auf {path}')
+    zeile = (f'<p class="bf-cta">Noch nichts gefunden? <a href="{esc(BESTSELLER_URL)}" rel="sponsored nofollow noopener" '
+             f'target="_blank"><strong>Schau in die aktuellen Amazon-Bestseller*</strong></a></p>\n')
+    return body[:i] + zeile + body[i:]
+
+
 def page(path, title, desc, body, extra='', noindex=False, crumb=None, mascot=None, playful=False, body_class=''):
     body, extra = mehr_inhalt(path, body, extra)
     if path in ONNI_REIHE_SEITEN and 'onni-reihe' not in body and '</article>' in body:  # Onni-Tassen vor dem Seitenende (10.12.)
@@ -447,6 +472,7 @@ def page(path, title, desc, body, extra='', noindex=False, crumb=None, mascot=No
     body = re.sub(r'(<figure class="photo photo-ai(?: hochkant)?">.*?</figure>)\s*(<p class="lead">.*?</p>)', r'<div class="intro">\1\2</div>', body, count=1, flags=re.S)
     if mascot and 'photo-ai' not in body:  # 3D-Bild ersetzt den gezeichneten Wichtel
         body = body.replace('<article>\n<h1>', f'<article>\n{pose_img(mascot)}\n<h1>', 1)
+    body = mit_bestseller(path, body)
     if path in PRAEMIE_SEITEN:
         i = body.rfind('<div class="cta-box">')  # vor dem Auslosen-Kasten, sonst vor dem Seitenende
         i = i if i >= 0 else body.rfind('</article>')
@@ -4736,6 +4762,7 @@ LINKS_HAUPT = [
     ('☕', 'Onnis Tassen & Geschenke (Shop)', 'https://wichtellos.myspreadshop.de'),
     *([('💌', 'Persönlicher Brief von Onni (Video-Gruß)', GRUSS_URL)] if GRUSS_LIVE else []),
     ('🎁', 'Onnis Geschenkideen bei Amazon*', 'https://www.amazon.de/shop/wichtellos'),
+    ('🔥', 'Das kaufen gerade viele: Amazon-Bestseller*', BESTSELLER_URL),
     ('💛', 'Onni unterstützen (Ko-fi)', 'https://ko-fi.com/wichtellos'),
 ]
 LINKS_AKTUELL = [
