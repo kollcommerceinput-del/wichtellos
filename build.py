@@ -113,7 +113,7 @@ FOOTER = '''<footer>
   <p class="kofi"><a class="kofi-btn" href="https://ko-fi.com/wichtellos" rel="noopener" target="_blank">💛 WichtelLos unterstützen</a><br><span class="kofi-sub">Freiwillig – hilft, WichtelLos kostenlos zu halten.</span></p>
   <nav class="footer-groups" aria-label="Alle Seiten">
     <details class="fgroup"><summary>Wichteln organisieren</summary><ul><li><a href="/">Wichteln auslosen</a></li><li><a href="/wichteln-per-whatsapp/">Wichteln per WhatsApp</a></li><li><a href="/wichteln-einladung-vorlage/">Einladung zum Aushängen</a></li><li><a href="/wunschzettel/">Wunschzettel</a></li><li><a href="/wichtelgruss/">Wichtelgruß verschicken</a></li><li><a href="/wichtelgedichte/">Wichtelgedichte</a></li></ul></details>
-    <details class="fgroup"><summary>Geschenkideen</summary><ul><li><a href="/geschenke-generator/">Geschenke-Generator</a></li><li><a href="/geschenke-generator/">Geschenkfinder</a></li><li><a href="/black-friday-wichtelgeschenke/">Black Friday</a></li><li><a href="/wichtelgeschenke-unter-10-euro/">Wichtelgeschenke</a></li><li><a href="/wichtelgeschenke-mit-buchstaben/">Geschenke von A bis Z</a></li><li><a href="/lustige-wichtelgeschenke/">Lustige Wichtelgeschenke</a></li><li><a href="/last-minute-wichtelgeschenke/">Last-Minute-Geschenke</a></li><li><a href="/wichtelgeschenke-fuer-kollegen/">Für Kollegen</a></li><li><a href="/geschenke-fuer-oma-und-opa/">Für Oma &amp; Opa</a></li><li><a href="/wichtelgeschenke-fuer-teenager/">Für Teenager</a></li><li><a href="/geschenke-fuer-erzieherin/">Für Erzieherinnen</a></li><li><a href="/gesellschaftsspiele-verschenken/">Gesellschaftsspiele</a></li><li><a href="/wichtelgeschenke-fuer-kinder/">Für Kinder</a></li><li><a href="/wichtelgeschenke-selber-machen/">Selbst gemacht</a></li><li><a href="/geschenke-fuer-maenner/">Für Männer</a></li><li><a href="/geschenke-fuer-frauen/">Für Frauen</a></li><li><a href="/rubbellos/">Rubbellos verschicken</a></li><li><a href="/wichtel-tassen/">Wichtel-Tassen</a></li><li><a href="/kuscheldecke-verschenken/">Kuscheldecken</a></li></ul></details>
+    <details class="fgroup"><summary>Geschenkideen</summary><ul><li><a href="/onnis-favoriten/">Onnis Favoriten</a></li><li><a href="/geschenke-generator/">Geschenke-Generator</a></li><li><a href="/geschenke-generator/">Geschenkfinder</a></li><li><a href="/black-friday-wichtelgeschenke/">Black Friday</a></li><li><a href="/wichtelgeschenke-unter-10-euro/">Wichtelgeschenke</a></li><li><a href="/wichtelgeschenke-mit-buchstaben/">Geschenke von A bis Z</a></li><li><a href="/lustige-wichtelgeschenke/">Lustige Wichtelgeschenke</a></li><li><a href="/last-minute-wichtelgeschenke/">Last-Minute-Geschenke</a></li><li><a href="/wichtelgeschenke-fuer-kollegen/">Für Kollegen</a></li><li><a href="/geschenke-fuer-oma-und-opa/">Für Oma &amp; Opa</a></li><li><a href="/wichtelgeschenke-fuer-teenager/">Für Teenager</a></li><li><a href="/geschenke-fuer-erzieherin/">Für Erzieherinnen</a></li><li><a href="/gesellschaftsspiele-verschenken/">Gesellschaftsspiele</a></li><li><a href="/wichtelgeschenke-fuer-kinder/">Für Kinder</a></li><li><a href="/wichtelgeschenke-selber-machen/">Selbst gemacht</a></li><li><a href="/geschenke-fuer-maenner/">Für Männer</a></li><li><a href="/geschenke-fuer-frauen/">Für Frauen</a></li><li><a href="/rubbellos/">Rubbellos verschicken</a></li><li><a href="/wichtel-tassen/">Wichtel-Tassen</a></li><li><a href="/kuscheldecke-verschenken/">Kuscheldecken</a></li></ul></details>
     <details class="fgroup"><summary>Spiele &amp; Anlässe</summary><ul><li><a href="/wichteln-wuerfeln-regeln/">Wichteln mit Würfeln</a></li><li><a href="/schrottwichteln/">Schrottwichteln</a></li><li><a href="/julklapp/">Julklapp</a></li><li><a href="/wichteln-im-buero/">Wichteln im Büro</a></li><li><a href="/wichteln-schule-kita/">Schule &amp; Kita</a></li><li><a href="/weihnachtsfeier-ideen/">Weihnachtsfeier-Ideen</a></li><li><a href="/woher-kommt-wichteln/">Woher kommt Wichteln?</a></li><li><a href="/wie-funktioniert-wichteln/">Wie funktioniert Wichteln?</a></li><li><a href="/wichtel-generator-vergleich/">Wichtel-Generatoren im Vergleich</a></li><li><a href="/was-ist-ein-wichtel/">Was ist ein Wichtel?</a></li><li><a href="/wichteln-varianten/">Wichtel-Varianten</a></li><li><a href="/wichteln-zu-dritt/">Wichteln zu dritt</a></li><li><a href="/wichteln-per-post/">Wichteln per Post</a></li><li><a href="/geburtstagswichteln/">Geburtstagswichteln</a></li></ul></details>
     <details class="fgroup"><summary>Kinder &amp; Advent</summary><ul><li><a href="/wichteltuer/">Wichteltür</a></li><li><a href="/onni-adventskalender/">Onnis Adventskalender</a></li><li><a href="/wichtel-ausmalbilder/">Ausmalbilder</a></li><li><a href="/wichtel-ausmalbuch/">Ausmalbuch</a></li><li><a href="/wichtel-zubehoer/">Wichtel-Zubehör</a></li><li><a href="/wichteltuer-selber-bauen/">Wichteltür selber bauen</a></li><li><a href="/wichtel-abschied/">Wichtel-Abschied</a></li><li><a href="/plaetzchen-backen-mit-kindern/">Plätzchen backen</a></li><li><a href="/adventskalender-ideen/">Adventskalender-Ideen</a></li><li><a href="/adventskalender-befuellen/">Adventskalender befüllen</a></li><li><a href="/nikolaus-geschenke/">Nikolaus-Geschenke</a></li></ul></details>
   </nav>
@@ -2525,6 +2525,56 @@ def plaetzchen_page():
          body, extra=ld(rezept_ld), crumb='Plätzchen backen mit Kindern', playful=True)
 
 
+# /onnis-favoriten/ (Toni 26.12., Plan aus der ChatGPT-Beratung): dauerhafte Seite, Ziel für Bio + Storys. Adresse bleibt,
+# Produkte + Einleitung (FAVORITEN_INTRO) je Jahreszeit tauschen; höchstens 9 bis 12 Produkte. Keine Google-Seite (kein SEO-Ausbau).
+# (Titel, Onni-Satz, warum es praktisch ist, Amazon-Suchbegriff, Höchstpreis) – Bild + Preis setzt amazon_karten() ein.
+FAVORITEN_INTRO = 'Pssst, ich habe mich für euch umgesehen! Das hier sind meine {n} Lieblinge für gemütliche Wintertage.'
+FAVORITEN = [
+    ('Gemütlichkeit für Zuhause', [
+        ('Flauschige Kuscheldecke', 'Darunter findet mich so schnell keiner.', 'Groß genug für den ganzen Abend auf dem Sofa.', 'Fleecedecke kuschelig', None),
+        ('Wärmflasche mit Bezug', 'Warme Füße, warmer Bauch, gute Laune.', 'Füllen, einkuscheln, fertig. Ganz ohne Strom.', 'Wärmflasche mit Bezug', None),
+        ('Leselampe fürs Buch', 'Nur noch eine Seite. Na gut, zwei.', 'Wird ans Buch geklemmt und stört neben dir niemanden.', 'Leselampe Buch Klemme', None),
+        ('Thermobecher', 'Der Kakao bleibt warm, bis ich zu Hause bin.', 'Für unterwegs und für lange Lesestunden.', 'Thermobecher to go', None),
+    ]),
+    ('Praktische Alltagshelfer', [
+        ('Vorratsdose mit Deckel', 'Für die letzten Kekse. Falls welche übrig bleiben.', 'Hält Reste und Gebäck frisch.', 'Vorratsdose', 10),
+        ('Beschriftungsgerät', 'Jetzt steht überall drauf, was drin ist. Auch auf meiner Kekskiste.', 'So findest du alle Kisten sofort wieder.', 'Etikettendrucker Handgerät', 30),
+        ('Klebestreifen ohne Bohren', 'Zack, hängt! Und kein Loch in der Wand.', 'Für Bilder und Haken.', 'tesa Powerstrips', None),
+        ('Lupe mit Licht', 'Damit finde ich sogar den kleinsten Krümel.', 'Für Beipackzettel, Rezepte und Handarbeit.', 'Leselupe LED', 30),
+    ]),
+    ('Kleine Geschenkefreuden', [
+        ('Tee für ruhige Abende', 'Ich halte die Tasse mit beiden Fäustlingen fest.', 'Ein schönes kleines Mitbringsel.', 'Tee Geschenkset Winter', 10),
+        ('Handcreme', 'Vom Schneeschippen werden die Hände ganz rau.', 'Klein genug für die Handtasche.', 'Handcreme', 5),
+        ('Handwärmer', 'Für alle, die keine Fäustlinge wie ich haben.', 'Klein genug für die Jackentasche.', 'Handwärmer wiederverwendbar', None),
+        ('Futterhaus fürs Fenster', 'Psst, nicht bewegen! Da sitzt ein Vogel.', 'So siehst du die Vögel ganz nah, direkt von drinnen.', 'Vogelfutterhaus Fenster Saugnapf', 20),
+    ]),
+]
+
+
+def favoriten_page():
+    n = sum(len(x) for _, x in FAVORITEN)
+    teile = []
+    for titel, items in FAVORITEN:
+        cards = '\n'.join(f'<div class="idea">\n  <h3>{esc(t)}</h3>\n  <p style="display:block;overflow:visible">„{esc(o)}“<br>{esc(w)}</p>\n  {amazon_link(q, "Bei Amazon ansehen*", mx)}\n</div>'
+                          for t, o, w, q, mx in items)
+        teile.append(f'<h2>{esc(titel)}</h2>\n<div class="idea-grid">\n{cards}\n</div>')
+    sections = '\n\n'.join(teile)
+    body = f"""<article>
+<h1>Onnis Favoriten</h1>
+<p style="text-align:center"><img src="/fotos/onni-finder/onni-daumen.webp" alt="Wichtel Onni mit roter Mütze hält den Daumen hoch" width="200" height="200" decoding="async"></p>
+<p class="lead">{esc(FAVORITEN_INTRO.format(n=n))}</p>
+<p class="hint"><b>Werbung:</b> Links mit * führen zu Amazon. Kaufst du dort ein, bekommen wir eine kleine Provision. Für dich bleibt der Preis gleich.</p>
+
+{sections}
+
+<p class="bf-cta">Noch etwas anderes auf dem Zettel? <a href="{esc(BESTSELLER_URL)}" rel="sponsored nofollow noopener" target="_blank"><strong>Zu den Amazon-Bestsellern*</strong></a></p>
+<p class="disclosure">* Werbelinks. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
+</article>"""
+    page('/onnis-favoriten/', 'Onnis Favoriten: schöne Fundstücke für Zuhause',
+         f'{n} schöne Dinge, ausgesucht von Wichtel Onni: Gemütliches für Zuhause, praktische Alltagshelfer und kleine Geschenke, die Freude machen.',
+         body, crumb='Onnis Favoriten', playful=True)
+
+
 # /kuscheldecke-verschenken/ (Toni 13.11.: „Kekse und Kuscheldecke sind Onnis Liebling“; Begriffe bei Amazon geprüft)
 DECKEN = [
     ('Die Klassiker fürs Sofa', 'Weich, warm und groß genug zum Einkuscheln.', [
@@ -4209,7 +4259,7 @@ def extras():
          noindex=True)
     shutil.move(OUT / '404' / 'index.html', OUT / '404.html')
     (OUT / '404').rmdir()
-    urls = ['/'] + [f'/wichtelgeschenke-unter-{b}-euro/' for b in GIFT_BUDGETS] + ['/wichtelgeschenke-fuer-kinder/', '/wichtelgeschenke-selber-machen/', '/wichteln-wuerfeln-regeln/', '/schrottwichteln/', '/wichteln-im-buero/', '/wichteln-per-whatsapp/', '/wichteln-schule-kita/', '/weihnachtsfeier-ideen/', '/wichtelgedichte/', '/woher-kommt-wichteln/', '/wie-funktioniert-wichteln/', '/was-ist-ein-wichtel/', '/wichteln-varianten/', '/wichteln-zu-dritt/', '/wichteln-per-post/', '/wichteltuer/', '/wichteln-einladung-vorlage/', '/wichtel-ausmalbilder/', '/wichtel-zubehoer/', '/wichtelgruss/', '/wunschzettel/', '/adventskalender-ideen/', '/adventskalender-befuellen/', '/geschenke-fuer-maenner/', '/geschenke-fuer-frauen/', '/onni-adventskalender/', '/nikolaus-geschenke/', '/geschenke-generator/', '/rubbellos/', '/black-friday-wichtelgeschenke/', '/wichtel-tassen/', '/wichteltuer-selber-bauen/', '/plaetzchen-backen-mit-kindern/', '/kuscheldecke-verschenken/', '/wichtelgeschenke-mit-buchstaben/', '/lustige-wichtelgeschenke/', '/last-minute-wichtelgeschenke/', '/wichtelgeschenke-fuer-kollegen/', '/geschenke-fuer-oma-und-opa/', '/wichtelgeschenke-fuer-teenager/', '/gesellschaftsspiele-verschenken/', '/geschenke-fuer-erzieherin/', '/julklapp/', '/wichtel-abschied/', '/wichtel-generator-vergleich/', '/geburtstagswichteln/', '/wichtel-ausmalbuch/', '/onni-verschenken/']
+    urls = ['/'] + [f'/wichtelgeschenke-unter-{b}-euro/' for b in GIFT_BUDGETS] + ['/wichtelgeschenke-fuer-kinder/', '/wichtelgeschenke-selber-machen/', '/wichteln-wuerfeln-regeln/', '/schrottwichteln/', '/wichteln-im-buero/', '/wichteln-per-whatsapp/', '/wichteln-schule-kita/', '/weihnachtsfeier-ideen/', '/wichtelgedichte/', '/woher-kommt-wichteln/', '/wie-funktioniert-wichteln/', '/was-ist-ein-wichtel/', '/wichteln-varianten/', '/wichteln-zu-dritt/', '/wichteln-per-post/', '/wichteltuer/', '/wichteln-einladung-vorlage/', '/wichtel-ausmalbilder/', '/wichtel-zubehoer/', '/wichtelgruss/', '/wunschzettel/', '/adventskalender-ideen/', '/adventskalender-befuellen/', '/geschenke-fuer-maenner/', '/geschenke-fuer-frauen/', '/onni-adventskalender/', '/nikolaus-geschenke/', '/geschenke-generator/', '/rubbellos/', '/black-friday-wichtelgeschenke/', '/wichtel-tassen/', '/wichteltuer-selber-bauen/', '/plaetzchen-backen-mit-kindern/', '/onnis-favoriten/', '/kuscheldecke-verschenken/', '/wichtelgeschenke-mit-buchstaben/', '/lustige-wichtelgeschenke/', '/last-minute-wichtelgeschenke/', '/wichtelgeschenke-fuer-kollegen/', '/geschenke-fuer-oma-und-opa/', '/wichtelgeschenke-fuer-teenager/', '/gesellschaftsspiele-verschenken/', '/geschenke-fuer-erzieherin/', '/julklapp/', '/wichtel-abschied/', '/wichtel-generator-vergleich/', '/geburtstagswichteln/', '/wichtel-ausmalbuch/', '/onni-verschenken/']
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         f'  <url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod></url>\n' for u in urls) + ''.join(
         f'  <url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod><priority>0.1</priority></url>\n'
@@ -4762,6 +4812,7 @@ LINKS_HAUPT = [
     ('☕', 'Onnis Tassen & Geschenke (Shop)', 'https://wichtellos.myspreadshop.de'),
     *([('💌', 'Persönlicher Brief von Onni (Video-Gruß)', GRUSS_URL)] if GRUSS_LIVE else []),
     ('🎁', 'Onnis Geschenkideen bei Amazon*', 'https://www.amazon.de/shop/wichtellos'),
+    ('❤️', 'Onnis Favoriten: schöne Fundstücke', '/onnis-favoriten/'),
     ('🔥', 'Das kaufen gerade viele: Amazon-Bestseller*', BESTSELLER_URL),
     ('💛', 'Onni unterstützen (Ko-fi)', 'https://ko-fi.com/wichtellos'),
 ]
@@ -5151,6 +5202,7 @@ def main():
     julklapp_page()
     abschied_page()
     links_page()
+    favoriten_page()
     invite_page()
     share_page()
     onni_geschenk_page()

@@ -52,6 +52,7 @@ const PAGES = [
   ['wichtel-tassen', 'merch/tassen/tasse-14.png', 'Wichtel-Tassen', 'Lustige Sprüche für die Bescherung'],
   ['wichteltuer-selber-bauen', 'onni/sticker-daumen.png', 'Wichteltür selber bauen', 'Werkzeug, Material & Anleitung – 28 Ideen'],
   ['plaetzchen-backen-mit-kindern', 'onni/sticker-herz.png', 'Plätzchen backen mit Kindern', 'Einfaches Rezept, Wichtel-Kekse & Zubehör'],
+  ['onnis-favoriten', 'onni/sticker-daumen.png', 'Onnis Favoriten', 'Schöne Fundstücke für Zuhause'],
   ['kuscheldecke-verschenken', 'onni/sticker-schlaeft.png', 'Kuscheldecke verschenken', 'Die gemütlichsten Decken – 13 Ideen'],
   ['lustige-wichtelgeschenke', 'onni/sticker-jubel.png', 'Lustige Wichtelgeschenke', '30 Ideen zum Lachen – auch fürs Büro'],
   ['last-minute-wichtelgeschenke', 'onni/sticker-geschenk.png', 'Last-Minute-Wichtelgeschenke', '27 Ideen für heute & morgen'],
