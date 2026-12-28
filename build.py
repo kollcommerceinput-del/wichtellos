@@ -14,9 +14,8 @@ from gifts import AGE_LABELS, BUDGETS, CAT_LABELS, DIY, IDEAS  # noqa: E402
 OUT = Path(sys.argv[1])
 # Aussehen der ganzen Seite: 'wald' (ganzjährig, Toni 28.12.) oder 'weihnachten' (Lichterkette, Tannen, Schnee)
 AUSSEHEN = 'wald'
-# Waldbild auf der Startseite, Menü „Onni & Kinder“, neue /onni/-Seite: ENTWURF, nur mit WALD_TEXTE=1 (Vorschau).
-# Nach Tonis Ja: WALD_TEXTE = AUSSEHEN == 'wald'
-WALD_TEXTE = os.environ.get('WALD_TEXTE') == '1'
+# Waldbild auf der Startseite, Menü „Onni & Kinder“, neue /onni/-Seite (Toni ja, 28.12.): geht mit dem Aussehen mit
+WALD_TEXTE = AUSSEHEN == 'wald'
 DOMAIN = 'https://wichtellos.de'  # bei anderer Domain hier ändern und neu bauen
 # IONOS-SSL am 30.10.2026 gekündigt (96 €/Jahr): bis HTTPS wieder steht, nicht auf https umleiten
 FORCE_HTTPS = False
@@ -3982,7 +3981,7 @@ ONNI_GESCHENK_CSS = '''<style>
 
 
 def onni_wald_page():
-    """/onni/ ganzjährig (Entwurf 28.12.): gleiche Kanäle wie im Advent, ohne Termin-Erinnerung und ohne Weihnachts-Texte."""
+    """/onni/ ganzjährig (28.12.): gleiche Kanäle wie im Advent, ohne Termin-Erinnerung und ohne Weihnachts-Texte."""
     neu = {'WhatsApp-Kanal': 'Neues von Onni aufs Handy', 'Spotify': 'Onnis Geschichten zum Hören', 'Amazon Music': 'Onnis Geschichten zum Hören',
            'Direkt hier ansehen': 'Alle 24 Geschichten, ohne App und ohne Anmeldung'}
     return [(s, t, neu.get(t, st), u) for s, t, st, u in ONNI_KANAELE if not u.endswith('.ics')], f'''<h1>🍄 Onni besucht dich aus dem Wichtelwald</h1>

@@ -277,4 +277,5 @@ Vollständige Notizen zu Seiten, Skripten, Marketing-Dateien und Abläufen. Kurz
 
 ## Aussehen der Website (28.12.)
 - `build.py`: `AUSSEHEN = 'wald'` (ganzjährig) oder `'weihnachten'` (Lichterkette, Tannen, Schnee). Beim Wald hängt `style_css()` die Datei `assets/aussehen-wald.css` an `style.css` an. Grafiken: `grafik/ranke.svg`, `wichtelwald.svg`, `seite-wald.svg`. Onni bleibt unverändert.
+- `WALD_TEXTE` (hängt an AUSSEHEN): Startbild `start-wald-*` + `assets/startbild-wald.css`, Menü „Onni & Kinder“, /onni/ über `onni_wald_page()`.
 - Zur Wichtelsaison zurück: Schalter auf `'weihnachten'`, bauen, prüfen, pushen (vorher Toni fragen).

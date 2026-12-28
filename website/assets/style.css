@@ -1210,3 +1210,15 @@ body::after { background-image: radial-gradient(circle at 20px 30px, rgba(242,18
   main::before { background-image: url(/fotos/onni/sticker-geschenk.webp), url(/grafik/seite-wald.svg); }
   main::after { background-image: url(/fotos/onni/sticker-winkt.webp), url(/grafik/seite-wald.svg); }
 }
+
+/* Startbild „Onni vor seinem Baumhaus“ (nur mit WALD_TEXTE): dunkelgrüner statt brauner Verlauf */
+.hero-3d .hero-bg { object-position: 100% 100%; }
+.hero-3d::before { background: linear-gradient(90deg, rgba(14,38,24,.94) 0%, rgba(14,38,24,.82) 38%, rgba(14,38,24,0) 54%); }
+.hero-3d .hero-text { max-width: 500px; }
+@media (min-width: 721px) and (max-width: 1000px) { .hero-3d .hero-text { max-width: 350px; padding: 34px 0 90px 30px; } .hero-3d h1 { font-size: 36px; } .hero-3d .lead { font-size: 16px; } .hero-3d::before { background: linear-gradient(90deg, rgba(14,38,24,.94) 0%, rgba(14,38,24,.8) 34%, rgba(14,38,24,0) 47%); } }
+@media (max-width: 720px) {
+  .hero-3d { background: #12301f; }
+  .hero-3d .hero-text { max-width: 560px; }
+  .hero-3d .hero-bg { height: 290px; object-position: 50% 50%; }
+  .hero-3d::before { top: 222px; height: 70px; background: linear-gradient(180deg, rgba(18,48,31,0), #12301f); }
+}
