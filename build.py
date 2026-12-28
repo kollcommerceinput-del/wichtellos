@@ -12,6 +12,11 @@ SRC = Path(__file__).parent
 sys.path.insert(0, str(SRC))
 from gifts import AGE_LABELS, BUDGETS, CAT_LABELS, DIY, IDEAS  # noqa: E402
 OUT = Path(sys.argv[1])
+# Aussehen der ganzen Seite: 'wald' (ganzjährig, Toni 28.12.) oder 'weihnachten' (Lichterkette, Tannen, Schnee)
+AUSSEHEN = 'wald'
+# Waldbild auf der Startseite, Menü „Onni & Kinder“, neue /onni/-Seite: ENTWURF, nur mit WALD_TEXTE=1 (Vorschau).
+# Nach Tonis Ja: WALD_TEXTE = AUSSEHEN == 'wald'
+WALD_TEXTE = os.environ.get('WALD_TEXTE') == '1'
 DOMAIN = 'https://wichtellos.de'  # bei anderer Domain hier ändern und neu bauen
 # IONOS-SSL am 30.10.2026 gekündigt (96 €/Jahr): bis HTTPS wieder steht, nicht auf https umleiten
 FORCE_HTTPS = False
@@ -509,14 +514,12 @@ def page(path, title, desc, body, extra='', noindex=False, crumb=None, mascot=No
     target.write_text(asset_v(html), encoding='utf-8')
 
 
-# Aussehen der ganzen Seite: 'wald' (ganzjährig, Toni 28.12.) oder 'weihnachten' (Lichterkette, Tannen, Schnee)
-AUSSEHEN = 'wald'
-
-
 def style_css():
     css = (SRC / 'assets' / 'style.css').read_text(encoding='utf-8')
     if AUSSEHEN == 'wald':
         css += '\n' + (SRC / 'assets' / 'aussehen-wald.css').read_text(encoding='utf-8')
+    if WALD_TEXTE:
+        css += '\n' + (SRC / 'assets' / 'startbild-wald.css').read_text(encoding='utf-8')
     return css
 
 
@@ -631,6 +634,16 @@ ASK_PANEL = '''<div id="ask-panel" class="search-panel ask-panel" hidden>
     <p class="ask-hint">Öffnet sich in ChatGPT. Lieber selbst stöbern? → <a href="/geschenke-generator/">Onnis Geschenkefinder</a></p>
   </div>
 </div>'''
+if WALD_TEXTE:  # ganzjährig: Onni zuerst, Advent nur noch als zweite Spalte
+    HEADER = HEADER.replace('🚪 Advent &amp; Kinder ▾', '🍄 Onni &amp; Kinder ▾').replace('<i>🚪</i>Advent<', '<i>🍄</i>Onni<')
+    FOOTER = FOOTER.replace('<summary>Kinder &amp; Advent</summary>', '<summary>Onni &amp; Kinder</summary>')
+    MENUE = [(pid, sp) if pid != 'dd-advent' else (pid, [
+        [('📖', 'Onnis 24 Geschichten', '/onni-adventskalender/'), ('🖍️', 'Wichtel-Ausmalbilder', '/wichtel-ausmalbilder/'),
+         ('📕', 'Wichtel-Ausmalbuch', '/wichtel-ausmalbuch/'), ('🚪', 'Wichteltür & 24 Streiche', '/wichteltuer/'),
+         ('🔨', 'Wichteltür selber bauen', '/wichteltuer-selber-bauen/'), ('✨', 'Wichtel-Zubehör', '/wichtel-zubehoer/')],
+        [('📅', 'Adventskalender-Ideen', '/adventskalender-ideen/'), ('🎒', 'Adventskalender befüllen', '/adventskalender-befuellen/'),
+         ('🥾', 'Nikolaus-Geschenke', '/nikolaus-geschenke/'), ('🍪', 'Plätzchen backen mit Kindern', '/plaetzchen-backen-mit-kindern/'),
+         ('👋', 'Wichtel-Abschied', '/wichtel-abschied/')]]) for pid, sp in MENUE]
 HEADER_KIND = HEADER.replace('<!--ASK-->', '').replace('</div></header>', '</div>' + menue_panels() + shop_panel(False) + '</header>')
 # Onni-Elternseiten (Toni 13.12.): OnniGPT-Knopf ja, Amazon weiter nein. Nur echte Kinderseiten ganz ohne Knopf.
 KINDER_OHNE_ASK = {'/wichtel-ausmalbilder/'}  # Adventskalender seit 13.12. mit Knopf (Toni: „nichts mit Kindern am Hut“)
@@ -3968,16 +3981,28 @@ ONNI_GESCHENK_CSS = '''<style>
 </style>'''
 
 
+def onni_wald_page():
+    """/onni/ ganzjährig (Entwurf 28.12.): gleiche Kanäle wie im Advent, ohne Termin-Erinnerung und ohne Weihnachts-Texte."""
+    neu = {'WhatsApp-Kanal': 'Neues von Onni aufs Handy', 'Spotify': 'Onnis Geschichten zum Hören', 'Amazon Music': 'Onnis Geschichten zum Hören',
+           'Direkt hier ansehen': 'Alle 24 Geschichten, ohne App und ohne Anmeldung'}
+    return [(s, t, neu.get(t, st), u) for s, t, st, u in ONNI_KANAELE if not u.endswith('.ics')], f'''<h1>🍄 Onni besucht dich aus dem Wichtelwald</h1>
+{ai_photo('onni-schreibt', 'Onni sitzt im Wald auf einem Pilz und schreibt in sein kleines Buch')}
+<p class="lead">Das ist <b>Onni</b>, ein kleiner Wichtel aus dem Wichtelwald. Im Dezember ist er hinter einer Wichteltür eingezogen und hat 24 Abenteuer erlebt. Du kannst sie alle ansehen und anhören, so oft du magst. <b>Kostenlos und ohne Anmeldung.</b></p>
+<p>Den Adventskalender gibt es nächstes Jahr wieder. Bis dahin meldet sich Onni immer wieder aus dem Wichtelwald. Dranbleiben lohnt sich! 💚</p>
+<h2>Wo möchtest du Onni sehen oder hören?</h2>'''
+
+
 def onni_geschenk_page():
     """/onni/ = Empfänger-Seite: kurze Adresse aus der Verschenk-Nachricht, nur Kanal wählen (noindex, keine Werbung)."""
     def sym(s):
         return ICONS[s] if s in ICONS else s
+    kanaele, kopf = onni_wald_page() if WALD_TEXTE else (ONNI_KANAELE, None)
     karten = '\n'.join(
         f'<a class="og-kanal{" og-erst" if i == 0 else ""}" href="{esc(u)}"'
         + ('' if u.startswith('/') else ' target="_blank" rel="noopener"')
         + (' download' if u.endswith('.mp3') else '')
         + f'><span class="og-sym">{sym(s)}</span><span><b>{esc(t)}</b><small>{esc(st)}</small></span></a>'
-        for i, (s, t, st, u) in enumerate(ONNI_KANAELE))
+        for i, (s, t, st, u) in enumerate(kanaele))
     body = f'''{ONNI_GESCHENK_CSS}<article>
 <h1>🎁 Ein kleines Adventsgeschenk für dich</h1>
 {ai_photo('wichtel3d-geschenk', 'Plüsch-Wichtel mit roter Mütze hält ein kleines Geschenk mit roter Schleife vor dem Weihnachtsbaum')}
@@ -3990,6 +4015,12 @@ def onni_geschenk_page():
 <p class="tip">🎄 Du kennst noch jemanden, der sich über Onni freut? <a href="/onni-verschenken/">Onni weiterverschenken →</a></p>
 <p class="hint">Video und Stimmen sind mit Hilfe von KI erstellt. Für zu Hause, Kita und Schule kostenlos.</p>
 </article>'''
+    if WALD_TEXTE:
+        body = re.sub(r'<h1>.*?<h2>.*?</h2>', lambda m: kopf, body, count=1, flags=re.S).replace('🎄 Du kennst', '🍄 Du kennst')
+        page('/onni/', 'Onni aus dem Wichtelwald: 24 Geschichten kostenlos',
+             'Der kleine Wichtel Onni hat 24 Abenteuer erlebt. Alle kostenlos zum Ansehen und Anhören. Wähle einfach, wo du Onni sehen oder hören möchtest.',
+             body, noindex=True)
+        return
     page('/onni/', 'Ein Adventsgeschenk für dich: Onnis Adventskalender',
          'Der kleine Wichtel Onni erlebt im Advent jeden Abend ein neues Abenteuer – kostenlos als Video und Gute-Nacht-Geschichte. Wähle einfach, wo du Onni sehen oder hören möchtest.',
          body, noindex=True)
@@ -4252,6 +4283,10 @@ def tool_page():
             'inLanguage': 'de-DE', 'publisher': ORG}
     extra = ld(app, faq, site, video_ld())
     html = (SRC / 'tool.html').read_text(encoding='utf-8')
+    if WALD_TEXTE:  # Onni vor seinem Baumhaus statt Winterwerkstatt; Handy bekommt einen eigenen Ausschnitt
+        html, n = re.subn(r'<img class="hero-bg"[^>]*>', '<picture><source media="(max-width: 720px)" srcset="/fotos/start-wald-handy-800.webp" width="800" height="595">'
+                          '<img class="hero-bg" src="/fotos/start-wald-1600.webp" width="1600" height="800" alt="" fetchpriority="high" decoding="async"></picture>', html)
+        assert n == 1, 'Startbild in tool.html nicht gefunden'
     # 16.11.: Startseite bei Google Ø Platz 49 – „Wichtelgenerator“ nach vorn (Bing: Platz 1–2 mit demselben Inhalt)
     html = html.replace('<!--HEAD-->', head('Wichtelgenerator: Wichteln online auslosen – kostenlos',
                                              'Kostenloser Wichtelgenerator: in 1 Minute auslosen, geheime Links per WhatsApp, Tipps für den Wichtel und Lose mit QR-Code zum Ausdrucken. Ohne Anmeldung.',
