@@ -169,6 +169,10 @@ def main():
             if e[2] and not e[10]:
                 mx = str(e[4]) if e[4] < 9999 else None
                 such.setdefault(schluessel(e[2], mx), (e[2], mx))
+    sys.path.insert(0, str(ROOT))
+    from berater_ideen import ideen as berater_ideen  # /was-schenke-ich/ (28.12.)
+    for i in berater_ideen():
+        such.setdefault(schluessel(i['q'], str(i['b'])), (i['q'], str(i['b'])))
     fest = ROOT / 'amazon-fest.json'  # feste ASINs je Suchbegriff (Marketing 08.12.)
     if fest.exists():
         asins |= {v for k, v in json.loads(fest.read_text(encoding='utf-8')).items() if not k.startswith('_')}

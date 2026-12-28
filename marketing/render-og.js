@@ -47,6 +47,7 @@ const PAGES = [
   ['nikolaus-geschenke', 'onni/sticker-geschenk.png', 'Nikolaus-Geschenke', '21 Ideen für den Stiefel'],
   ['wichtel-zubehoer', 'onni/sticker-geschenk.png', 'Wichtel-Zubehör', 'Tür, Möbel, Licht & Wichtel-Post – 38 Ideen'],
   ['geschenke-generator', 'onni/sticker-geschenk.png', 'Geschenke-Generator', '3 Fragen, 3 Ideen zum Freirubbeln – für jeden Anlass'],
+  ['was-schenke-ich', 'onni/sticker-geschenk.png', 'Was schenke ich wem?', 'Person, Anlass, Budget: 149 Ideen fürs ganze Jahr'],
   ['rubbellos', 'onni/sticker-psst.png', 'Geschenk als Rubbellos', 'Überraschung per WhatsApp zum Freirubbeln'],
   ['black-friday-wichtelgeschenke', 'onni/sticker-geschenk.png', 'Black Friday 2026', 'Wichtelgeschenke im Angebot – 36 Ideen'],
   ['wichtel-tassen', 'merch/tassen/tasse-14.png', 'Wichtel-Tassen', 'Lustige Sprüche für die Bescherung'],

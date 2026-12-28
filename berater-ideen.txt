@@ -1,0 +1,151 @@
+# Budget bis €|wer|anlass|Name|Amazon-Suche|Onni-Satz
+# Kürzel wer: W=frau mama oma, M=mann papa opa, E=W+M, X=E+kol+nach, K=k1+k2. Kürzel anlass: S=geb danke mutt vat absch
+10|X lehr|S bess ost|Handcreme in schöner Tube|Handcreme Geschenk|Hände tun den ganzen Tag was. Da dürfen sie auch mal verwöhnt werden.
+10|X lehr|S bess rente|Teemischung zum Probieren|Tee Probierset Geschenk|Ulla mag keinen Tee. Ich schon. Und der hier macht so schön warm.
+10|X lehr|S ost|Blumensamen im Tütchen|Blumensamen Geschenk Bienen|Klein wie Krümel, und dann wächst eine ganze Wiese daraus.
+10|X lehr|S einzug ost|Kleine Duftkerze|Duftkerze Glas Geschenk|Ein kleines Licht am Fenster, und schon ist es gemütlich.
+10|X lehr|S bess|Notizbuch mit schönem Einband|Notizbuch schön Geschenk|Ich schreib auch alles auf. Sonst vergess ich, was ich vergessen hab.
+10|X lehr teen|S bess val|Besondere Schokolade|Gourmet Schokolade Geschenk|Davon hab ich probiert. Nur ein Stück. Na gut, drei.
+10|E kol nach|S einzug|Gewürzmischung im Glas|Gewürzmischung Geschenk|Riecht wie ein ganzer Kräuterwald in einem Glas.
+10|kol lehr|danke absch geb|Stoffbeutel mit Spruch|Stoffbeutel Spruch Danke|Da passt alles rein, was am letzten Tag noch im Schrank liegt.
+10|lehr|danke absch|Schlüsselanhänger für Lehrerin oder Erzieherin|Schlüsselanhänger Lehrerin Erzieherin Danke|So ist die Gruppe immer dabei, sogar an der Haustür.
+10|lehr|danke absch|Pflanzschild „Danke fürs Wachsenlassen“|Danke Erzieherin Pflanze Geschenk|Kleine Leute wachsen auch. Man merkt es nur nicht jeden Tag.
+10|lehr|danke absch|Stempel mit Lob|Lehrer Stempel Lob Set|Ein Klopfer aufs Papier, und jemand freut sich. Das will ich auch.
+10|E teen|bess|Kuschelsocken|Kuschelsocken Damen Herren|Warme Füße sind die halbe Miete. Das weiß jeder Wichtel.
+10|X teen|bess|Rätselheft|Rätselheft großer Druck|Für alle, die liegen müssen und trotzdem was tun wollen.
+10|X teen|bess geb|Kirschkernkissen|Kirschkernkissen|Einmal warm machen und auf den Bauch legen. Hilft sogar gegen schlechte Laune.
+10|X|bess|Honig aus der Region oder besondere Sorte|Honig Geschenk|Ein Löffel davon, und der Hals kratzt nicht mehr so.
+10|K|bess|Pflaster mit Tieren|Kinderpflaster Tiere Set|Mit einem Fuchs drauf tut es gleich nur noch halb so weh.
+10|K|bess geb ost|Malbuch mit Stiften|Malbuch Kinder Stifte Set|Damit wird aus einem Tag im Bett ein ganzer Zoo.
+10|K|bess geb ost|Stickerheft|Stickerheft Kinder|Kleben geht auch im Liegen. Hab ich ausprobiert.
+10|K|geb ost|Straßenmalkreide|Straßenmalkreide Set|Ein ganzer Weg voller Bilder. Der Regen macht dann wieder Platz.
+10|K|geb ost|Seifenblasen|Seifenblasen Set Kinder|Ich hab eine gefangen! Glaub ich. Sie ist weg.
+10|K|geb ost bess|Vorlesebuch im Kleinformat|Pixi Bücher Set|Klein genug für Wichtelhände und groß genug für einen Abend.
+10|k1|geb schule ost|Radiergummis mit Tieren|Radiergummi Set Tiere|Die radieren meine Fehler weg. Ich brauch viele davon.
+10|k1|schule|Reflektoren für den Ranzen|Reflektoren Kinder Schulranzen Anhänger|Damit man kleine Leute auch im Dunkeln sieht. Sehr wichtig!
+10|k1|schule|Brotdose für die Schule|Brotdose Kinder Schule|Lernen macht hungrig. Da muss was Gutes rein.
+10|k1|schule|Bunte Schnürsenkel oder Schleifen-Übung|Schleife binden lernen Kinder|Zwei Schlaufen, einmal rum. Ich brauch immer noch drei Versuche.
+10|k1|schule|Stundenplan zum Abwischen|Stundenplan abwischbar Kinder|Da steht drauf, wann Pause ist. Das Wichtigste zuerst.
+10|k2 teen|komm geb|Kleines Tagebuch mit Schloss|Tagebuch mit Schloss|Für alles, was nicht mal Ulla wissen darf.
+10|k2 teen|komm|Karte mit Umschlag für Geldgeschenk|Geldgeschenk Verpackung Kommunion Konfirmation|Wer sich etwas Großes wünscht, freut sich über viele kleine Scheine.
+10|k2 teen|komm|Kerze mit Namen|Kerze Kommunion Konfirmation personalisiert|Die zündet man an, wenn man sich an den Tag erinnern will.
+10|k2 teen|komm geb|Armband mit kleinem Anhänger|Armband Schutzengel Kinder|Ein kleines Glück, das am Arm mitläuft.
+10|k2|geb ost bess|Kartenspiel für die ganze Familie|Kartenspiel Kinder Familie|Ich gewinne nie. Aber ich lache am lautesten.
+10|k2|geb ost|Experimentier-Tütchen|Experimente Kinder klein Set|Es hat gezischt. Meine Mütze ist noch dran.
+10|teen|geb ost val|Gesichtsmasken im Set|Tuchmasken Set|Man sieht aus wie ein Gespenst. Und danach ganz frisch.
+10|teen|geb ost bess|Verrückte Socken|Lustige Socken Teenager|Eine Socke darf anders sein als die andere. Bei mir ist das immer so.
+10|teen|geb ost|Handyhalter für den Schreibtisch|Handyhalter Schreibtisch|Das Leuchteding fällt dann nicht mehr um.
+10|babyk|baby geb taufe|Greifling aus Holz|Greifling Holz Baby|Passt genau in ganz kleine Hände. Fast in meine auch.
+10|babyk|baby geb|Badeente oder Badetiere|Badetiere Baby|Schwimmt oben. Ich hab es im Waschzuber getestet.
+10|babyk|baby taufe geb|Stoffbuch zum Knistern|Knisterbuch Baby|Ein Buch, in das man reinbeißen darf. Endlich!
+10|babyk|baby|Weiche Söckchen im Set|Babysocken Set|So klein! Die würden sogar mir fast passen.
+10|babyk|taufe|Taufkerze|Taufkerze|Ein kleines Licht für einen großen Tag.
+10|babyk|taufe|Schutzengel-Anhänger|Schutzengel Taufe Geschenk|Einer passt auf. Und Ulla schaut auch mal vorbei.
+10|paar|hoch einzug danke|Zwei schöne Geschirrtücher|Geschirrtücher schön Set|Eins zum Abwaschen, eins zum Winken.
+10|paar|hoch einzug danke|Brot und Salz als kleines Set|Brot und Salz Geschenk Einzug|So sagt man: Hier soll es euch immer gut gehen.
+10|paar|hoch danke|Karte mit Geldhalter|Geldgeschenk Hochzeit Verpackung|Schöner als ein Umschlag, und die beiden kaufen sich, was sie brauchen.
+10|paar|hoch|Holzherz mit Gravur|Holzherz Hochzeit personalisiert|Da stehen zwei Namen drauf. Und die bleiben zusammen.
+10|paar|hoch einzug danke ost|Stabkerzen in schönen Farben|Stabkerzen farbig Set|Zwei Kerzen, ein Tisch, und der Abend ist gerettet.
+10|X paar|einzug|Kleine Zimmerpflanze oder Samen|Zimmerpflanze klein pflegeleicht|Ein bisschen Wald gehört in jedes neue Zuhause.
+10|X|einzug|Untersetzer aus Kork oder Filz|Untersetzer Filz Kork Set|Dann gibt es keine Ringe auf dem neuen Tisch.
+10|E|val|Rubbelkarte mit Liebesbotschaft|Rubbelkarte Liebe|Man kratzt, und dann steht da was Schönes. Verflixt schlau!
+10|E|val|Kleine Zettel im Glas|Liebesbotschaften im Glas|Jeden Tag ein Zettelchen. Das ist wie Post von mir.
+10|E|rente|Kleines Schild für Ruheständler|Rentner Geschenk lustig Schild|Da steht drauf, dass keiner mehr wecken darf. Das häng ich mir auch auf.
+10|X|rente|Wochenkalender ohne Termine lustig|Rentner Geschenk lustig klein|Jetzt ist jeden Tag Zeit für einen zweiten Keks.
+10|kol|rente absch|Tasse mit Spruch zum Abschied|Tasse Abschied Kollegin Kollege|Damit der Kaffee auch zu Hause nach Pause schmeckt.
+10|X lehr paar|ost|Osterkerze oder Eierkerzen|Osterkerzen Eier|Sieht aus wie ein Ei, ist aber eins zum Leuchten.
+10|X paar|ost|Eierbecher|Eierbecher Set|Ein kleiner Sessel für ein Ei. Das hat es sich verdient.
+10|X paar teen|ost|Schoko-Eier in besonderer Sorte|Schokoladeneier Pralinen Ostern|Ich hab sie so gut versteckt, dass ich sie selbst nicht finde.
+10|K|ost|Samen für eigene Kresse-Köpfe|Kresse Kinder Anzuchtset|Man sät, und ein paar Tage später haben die Töpfe Haare.
+20|X lehr|S einzug|Große Tasse, in die etwas hineinpasst|Große Tasse Geschenk|Ich könnte darin baden. Für Menschen ist es wohl nur Kaffee.
+20|E kol nach|S rente|Feinkost-Paket für Neugierige|Feinkost Geschenkset|Viele kleine Gläschen, und jedes schmeckt anders.
+20|E kol nach|S ost einzug|Kräutergarten für die Fensterbank|Kräuter Anzuchtset Fensterbank|Ein Garten, für den man nicht mal rausgehen muss.
+20|E|S rente|Gartenhandschuhe und kleine Schaufel|Gartenset Handschuhe Schaufel Geschenk|Damit gräbt man schöner. Ich nehm sonst einen Löffel.
+20|W kol lehr|S bess val|Badezusatz im Set|Badezusatz Geschenkset|Einmal ganz unter den Schaum, nur die Nase guckt raus.
+20|W|S val|Seidig weiches Halstuch|Halstuch Damen Geschenk|Weht so schön, wenn man schnell läuft.
+20|W|S val mutt|Schmuckschale aus Keramik|Schmuckschale Keramik|Damit die kleinen Glitzerdinge nicht mehr weglaufen.
+20|M|S rente|Taschenlampe, klein und stark|Taschenlampe klein stark|Damit findet man alles wieder. Sogar mich.
+20|M|S|Grillgewürze im Set|Grillgewürze Geschenkset|Es riecht so gut, dass Ulla vom Dach gekommen ist.
+20|M|S rente|Flaschenöffner aus Holz mit Magnet|Flaschenöffner Holz Magnet Wand|Plopp, und der Deckel bleibt einfach dran hängen. Zauberei!
+20|M|S val|Bartpflege-Set|Bartpflege Set Geschenk|Von Bärten versteh ich was. Der hier wird wunderbar weich.
+20|E kol nach|S rente|Quizspiel für einen lustigen Abend|Quizspiel Erwachsene|Ich wusste zwei Antworten. Eine war sogar richtig.
+20|E teen|S bess rente|Puzzle mit 1000 Teilen|Puzzle 1000 Teile schönes Motiv|Ein Teil fehlt immer. Meistens sitze ich drauf.
+20|oma opa|S rente|Erzähl mal: Erinnerungsbuch|Oma Opa erzähl mal Buch|Da schreibt man rein, wie früher alles war. Das liest später die ganze Familie.
+20|oma opa|S bess|Fotorahmen für mehrere Bilder|Bilderrahmen mehrere Fotos|Alle Enkel auf einmal, und keiner zappelt.
+20|oma opa mama papa|S rente|Vogelfutterstation|Vogelfutterstation|Da kommt Besuch, der keinen Kuchen will. Nur Körner.
+20|mama papa|S mutt vat|Eltern erzähl mal: Buch zum Ausfüllen|Mama Papa erzähl mal Buch|So viele Fragen, die man sonst nie stellt.
+20|kol|S rente|Schreibtischpflanze im hübschen Topf|Schreibtisch Pflanze Topf klein|Ein Stück Grün zwischen all dem Papier.
+20|kol|absch rente|Freundebuch fürs ganze Team|Abschied Kollegen Buch zum Ausfüllen|Jeder schreibt etwas rein, und dann nimmt man alle mit nach Hause.
+20|lehr|danke absch|Erinnerungsbuch der Gruppe|Erzieherin Abschied Buch Kinder gestalten|Jedes Kind bekommt eine Seite. Auch die mit Klecksen.
+20|lehr|danke absch|Thermobecher für die Pause|Thermobecher Geschenk Lehrerin|Bleibt warm, auch wenn mal wieder keiner die Schuhe findet.
+20|X paar|einzug|Fußmatte mit freundlichem Spruch|Fußmatte Spruch Willkommen|Meine ist ein Blatt. Eure darf ruhig größer sein.
+20|X paar|einzug|Schlüsselbrett für den Flur|Schlüsselbrett Holz|Dann ist Schluss mit Suchen. Schade eigentlich, ich hab gern geholfen.
+20|paar|hoch|Gästebuch mit Fragen|Gästebuch Hochzeit Fragen|Alle schreiben was rein, und die beiden lachen noch in zehn Jahren.
+20|paar|hoch danke|Zwei schöne Gläser|Gläser Paar Hochzeit Geschenk|Damit macht es so schön Pling!
+20|paar|danke ost einzug|Backmischung für zwei|Backmischung im Glas Geschenk|Einer rührt, einer nascht. Gute Aufteilung.
+20|k1|geb ost|Knete mit Förmchen|Knete Set Kinder|Ich wollte Ulla kneten. Es ist eine Kartoffel geworden.
+20|k1|geb ost|Holzpuzzle|Holzpuzzle Kinder|Große Teile für kleine Hände. Und nichts pikst.
+20|k1|geb bess ost|Handpuppe|Handpuppe Kinder|Die redet, wenn man die Hand reinsteckt. Ich hab mich ganz schön erschrocken.
+20|k1|geb|Lupe und Becher für Entdecker|Becherlupe Kinder Set|Ein Käfer, so groß wie ein Bär! Ach nein, das war die Lupe.
+20|k1|schule|Buch zum ersten Schultag|Buch Einschulung Geschenk|Für den Abend vorher, wenn es im Bauch so kribbelt.
+20|k1|schule|Trinkflasche mit Motiv|Trinkflasche Kinder Schule|Läuft nicht aus. Das haben die Hefte gern.
+20|k1|schule|Stifteetui zum Aufrollen|Stifterolle Kinder|Jeder Stift hat ein eigenes Bett.
+20|k2|geb ost|Bausteine zum Tüfteln|Bausteine Set Kinder|Ich hab ein Haus gebaut. Die Tür ist auf dem Dach.
+20|k2|geb ost|Armbänder zum Selberknüpfen|Armbänder selber machen Kinder|Eins behält man, eins schenkt man weiter. So läuft das.
+20|k2|geb ost bess|Detektiv- oder Rätselbuch|Rätselbuch Kinder ab 8|Spuren lesen kann ich. Meistens sind es meine eigenen.
+20|k2|geb komm|Schatzdose aus Holz|Schatzkiste Holz Kinder|Für Steine, Federn und Geheimnisse.
+20|k2 teen|komm|Buch mit guten Gedanken|Buch Kommunion Konfirmation Geschenk|Eins, in dem man immer wieder blättert.
+20|teen|geb|Lichterkette für das Zimmer|Lichterkette Zimmer Teenager|Wie Glühwürmchen, die drinnen wohnen.
+20|teen|geb ost|Partyspiel für Freunde|Partyspiel Jugendliche|Einer lacht, dann lachen alle. Regeln sind nicht so wichtig.
+20|teen|geb komm|Trinkflasche aus Edelstahl|Trinkflasche Edelstahl|Fällt runter, macht Bumm, und hält trotzdem.
+20|babyk|baby taufe|Schmusetuch mit Namen|Schmusetuch Baby personalisiert|Das wird bestimmt überallhin mitgenommen. Auch in den Matsch.
+20|babyk|baby geb|Baby-Tagebuch fürs erste Jahr|Baby Tagebuch erstes Jahr|Der erste Zahn, das erste Lachen, der erste Brei an der Wand.
+20|babyk|geb|Stapelbecher oder Steckspiel|Stapelspiel Baby 1 Jahr|Aufbauen, umwerfen, lachen. Noch mal!
+20|babyk|taufe geb|Spardose|Spardose Kinder Taufe|Klimpert schön, und irgendwann passt ein Fahrrad raus.
+30|E kol nach|S rente einzug|Weiche Decke fürs Sofa|Kuscheldecke Sofa|Ich bin einmal druntergekrochen und erst am Morgen wieder raus.
+30|W|S bess|Wärmflasche mit Strickbezug|Wärmflasche Strickbezug|Hat einen Pullover an. Genau wie ich.
+30|W kol|S einzug|Vase in besonderer Form|Vase modern Geschenk|Auch eine einzelne Blume sieht darin nach was aus.
+30|M|S rente|Werkzeug für unterwegs|Multitool Geschenk|Da klappt immer noch was raus. Ich hab bis zwölf gezählt.
+30|M|S|Grillzange und Besteck im Set|Grillbesteck Set|Lang genug, dass der Bart nicht ankokelt.
+30|M kol|S rente|Kaffee aus kleiner Rösterei im Probierset|Kaffee Probierset ganze Bohnen|Riecht so gut, dass man davon schon wach wird.
+30|E|S val|Hängematte für den Balkon klein|Hängesessel Hängematte|Schaukelt wie ein Ast im Wind, nur weicher.
+30|E|S rente|Picknick-Rucksack oder Picknickdecke|Picknickdecke wasserdicht|Der Wald ist der schönste Speisesaal.
+30|E kol nach|S rente|Gesellschaftsspiel für vier|Gesellschaftsspiel Erwachsene Familie|Ulla schummelt. Sie sieht von oben alle Karten.
+30|E|val|Massageöl und Kerzen-Set|Massageöl Kerzen Set|Für einen Abend, an dem keiner aufs Leuchteding guckt.
+30|E|val|Buch zum gemeinsamen Ausfüllen|Paar Buch zum Ausfüllen|Fragen, über die man sich krumm lacht. Und ein paar, bei denen es warm ums Herz wird.
+30|oma opa|S|Tierstimmen- oder Vogelbuch|Vogelstimmen Buch|Wer singt denn da? Jetzt weiß man es. Ich dachte immer, das wäre Ulla.
+30|paar|hoch einzug|Schneidebrett mit Gravur|Schneidebrett personalisiert Hochzeit|Für viele Brote zu zweit.
+30|paar|hoch|Fotoalbum zum Selbergestalten|Fotoalbum Hochzeit|Bilder gehören in ein Buch. Da kann man sie streicheln.
+30|paar|danke einzug ost|Fondue oder Raclette für zwei klein|Raclette für 2|Jeder kocht sein eigenes Pfännchen. Keiner streitet.
+30|X paar|einzug|Werkzeugkasten für den Anfang|Werkzeugset Haushalt|Irgendwas wackelt immer. Dann ist man froh.
+30|k1|geb|Kinderwerkbank oder Werkzeug klein|Kinderwerkzeug Set|Endlich Hämmer in der richtigen Größe!
+30|k1|geb ost|Magnetbausteine|Magnetbausteine Kinder|Klick, klick, klick. Hält ohne Kleben!
+30|k1|geb ost|Balancierbrett oder Balanciersteine|Balanciersteine Kinder|Der Boden ist ein Bach. Nicht reinfallen!
+30|k1|schule|Wecker für Schulkinder|Kinderwecker Junge Mädchen|Ulla weckt mich immer. Wer keine Eule hat, braucht den hier.
+30|k2|geb|Experimentierkasten|Experimentierkasten Kinder ab 8|Es hat Bumm gemacht. Aber ein kleines, liebes Bumm.
+30|k2|geb ost|Familienspiel des Jahres suchen|Kinderspiel des Jahres|Eins, bei dem auch die Großen nicht heimlich gähnen.
+30|k2|geb komm|Fernglas für Kinder|Fernglas Kinder|Damit sieht man, was Ulla da oben treibt.
+30|k2 teen|geb komm|Schreibset mit gutem Füller|Füller Set Geschenk|Damit werden Briefe gleich viel schöner. Ich muss es wissen.
+30|teen|geb komm|Kleiner Bluetooth-Lautsprecher|Bluetooth Lautsprecher klein|So klein und so laut. Fast wie ich.
+30|teen|geb|Kreativset: Malen auf Leinwand|Acrylfarben Set Leinwand|Man kann nichts falsch machen. Ich hab es versucht.
+30|babyk|baby geb taufe|Kuscheltier mit Spieluhr|Spieluhr Baby Kuscheltier|Einmal ziehen, und schon fallen die Augen zu. Meine auch.
+30|babyk|baby|Babydecke aus Baumwolle|Babydecke Baumwolle|So weich wie Moos. Und viel sauberer.
+50|E|S rente|Wanderrucksack für Tagestouren|Wanderrucksack 20 Liter|Da passt ein Butterbrot rein, eine Jacke und zur Not ein Wichtel.
+50|E|S rente bess|Digitaler Bilderrahmen|Digitaler Bilderrahmen WLAN|Die Bilder wechseln von allein! Ich hab dahinter nachgesehen, da ist keiner.
+50|W|S val|Feiner Schmuck mit Buchstabe|Kette Buchstabe Silber|Ein kleiner Buchstabe, und jeder weiß, wer gemeint ist.
+50|W|S|Nackenmassage-Gerät|Nackenmassagegerät|Es brummt wie eine dicke Hummel. Aber eine liebe.
+50|M|S rente|Gutes Taschenmesser|Taschenmesser Geschenk|Schnitzt, schneidet und hält ein Leben lang, wenn man es nicht verliert.
+50|M|S|Akkuschrauber klein|Akkuschrauber klein|Dreht ganz allein. Ich hab mich mitgedreht.
+50|E kol|S rente|Gemeinsam schenken: Gutschein für ein Erlebnis|Erlebnis Gutschein Geschenk|Etwas, das nicht im Schrank steht, sondern im Kopf bleibt.
+50|paar|hoch einzug|Waffeleisen|Waffeleisen|Sonntag, Puderzucker, fertig. Der Bart wird weiß, aber das kenn ich schon.
+50|paar|hoch einzug danke|Schöne Tischdecke oder Servietten aus Leinen|Leinen Tischdecke|Für alle Feste, die noch kommen.
+50|k1|geb ost|Laufrad oder Roller-Zubehör|Roller Kinder|Hui! Bitte mit Helm. Meine Mütze zählt leider nicht.
+50|k1 k2|geb|Zelt fürs Kinderzimmer|Spielzelt Kinder|Ein Haus im Haus. Genau mein Geschmack.
+50|k2|geb komm|Teleskop oder Mikroskop für Einsteiger|Mikroskop Kinder|Ganz kleine Dinge, ganz groß. Mich bitte nicht drunterlegen.
+50|k2 teen|komm geb|Armbanduhr|Armbanduhr Jugendliche|Damit man weiß, wann es Abendbrot gibt.
+50|teen|geb komm|Kopfhörer|Kopfhörer Jugendliche|Musik nur für einen. Die anderen haben Ruhe. Alle froh!
+50|teen|geb komm|Sofortbildkamera|Sofortbildkamera|Klick, und unten kommt das Bild raus. Ich hab zweimal nachgesehen, wer da drin malt.
+50|babyk|baby geb taufe|Kindergeschirr oder Besteck mit Namen|Kinderbesteck mit Gravur|Eigener Löffel, eigener Brei. Ordnung muss sein.
+50|babyk|baby|Krabbeldecke mit Spielbogen|Krabbeldecke Spielbogen|Unten weich, oben baumelt was. Da würd ich auch liegen bleiben.
+20|M paar|geb danke rente|Bierprobierset (ab 18)|Bier Geschenkset|Nur für Große! Ich bleib bei Kakao.
+30|frau mann paar|geb danke einzug|Gin-Probierset (ab 18)|Gin Tasting Set|Nur für Große! Riecht nach Wacholder, wie hinter meinem Baum.

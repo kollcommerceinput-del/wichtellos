@@ -1,0 +1,20 @@
+/* /was-schenke-ich/ (28.12.) */
+.gb-wahl{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.gb-wahl button{display:flex;align-items:center;gap:10px;text-align:left;font:600 18px/1.2 Fredoka,system-ui,sans-serif;color:inherit;background:#fff;border:2px solid var(--field);border-radius:var(--radius);padding:12px;min-height:60px;cursor:pointer}
+.gb-wahl button span{font-size:26px;line-height:1}
+.gb-wahl button[aria-pressed=true]{background:var(--green);border-color:var(--green);color:#fff}
+.gb-wahl button:focus-visible,.gb-karte a:focus-visible,.gb-mehr:focus-visible{outline:4px solid var(--gold);outline-offset:2px}
+.gb-wahl.zu button[aria-pressed=false]{display:none}
+.gb-wahl.zu button{grid-column:1/-1}
+.gb-wahl.zu button::after{content:"ändern";margin-left:auto;font-size:16px;text-decoration:underline}
+.gb h2{margin:22px 0 10px}.gb h2[tabindex]{scroll-margin-top:80px;outline:none}
+.gb-werbung{background:var(--soft);border-radius:12px;padding:10px 14px;font-size:15px}
+.gb-liste{display:grid;gap:14px}
+.gb-karte{background:#fff;border:1px solid var(--border);border-radius:16px;padding:16px;display:flex;flex-direction:column}
+.gb-karte h3{margin:0 0 6px;font-size:21px}.gb-karte p{margin:0 0 10px;font-size:17px}
+.gb-foto{display:block;height:190px;margin-bottom:12px}.gb-foto img{width:100%;height:100%;object-fit:contain}
+.gb-karte .gb-titel,.gb-karte .gb-stand{font-size:14px;line-height:1.4;color:var(--muted)}
+.gb-karte .gb-preis{font:600 22px/1.2 Fredoka,system-ui,sans-serif;margin:0}
+.gb-knopf{margin-top:auto;text-align:center;text-decoration:none;background:var(--primary);color:#fff;border-radius:12px;padding:13px;font:600 18px/1.2 Fredoka,system-ui,sans-serif}
+.gb-mehr{display:block;width:100%;max-width:340px;margin:16px auto;padding:13px;border:2px solid var(--field);border-radius:12px;background:#fff;color:inherit;font:600 18px/1.2 Fredoka,system-ui,sans-serif;cursor:pointer}
+@media(min-width:620px){.gb-liste{grid-template-columns:repeat(2,1fr)}.gb-wahl{grid-template-columns:repeat(3,1fr)}}
