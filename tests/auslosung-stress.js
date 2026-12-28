@@ -16,7 +16,7 @@ const { chromium } = require('playwright');
   }
   const banned = new Set(['Anna>Ben', 'Ben>Anna', 'Clara>David', 'David>Clara', 'Emil>Frida', 'Frida>Emil']);
   let bad = 0; const pairCount = {};
-  const RUNS = 300;
+  const RUNS = +process.env.RUNS || 300;  // RUNS=150 zweimal gleichzeitig = schneller
   for (let run = 0; run < RUNS; run++) {
     if (run === 0) await p.click('button[type=submit]');
     else { await p.click('#redraw'); await p.click('#redraw-yes'); } // „Neu auslosen“ fragt seit 03.11. nach

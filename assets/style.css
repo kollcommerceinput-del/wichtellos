@@ -1124,7 +1124,7 @@ table.vergleich tbody th { font-weight: 700; }
 .ol-cta:hover { background: #b82424; }
 .ol-vorteile { display: flex; gap: 8px; flex-wrap: wrap; margin: 14px 0 4px; }
 .ol-vorteile span { background: #fff; border: 1px solid #eadccd; border-radius: 999px; padding: 5px 13px; font-size: .88em; }
-.ol-radio { position: absolute; opacity: 0; pointer-events: none; }
+.ol-radio { position: absolute; left: 0; width: 1px; height: 1px; margin: 0; opacity: 0; pointer-events: none; }
 .ol-tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 16px 0 12px; }
 .ol-tab { cursor: pointer; font-weight: 700; border: 2px solid #1f6b4f; background: #fff; color: #1f6b4f; border-radius: 999px; padding: 6px 15px; }
 .ol-r-alle:checked ~ .ol-tabs .ol-t-alle, .ol-r-tassen:checked ~ .ol-tabs .ol-t-tassen,

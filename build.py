@@ -509,12 +509,24 @@ def page(path, title, desc, body, extra='', noindex=False, crumb=None, mascot=No
     target.write_text(asset_v(html), encoding='utf-8')
 
 
+# Aussehen der ganzen Seite: 'wald' (ganzjährig, Toni 28.12.) oder 'weihnachten' (Lichterkette, Tannen, Schnee)
+AUSSEHEN = 'wald'
+
+
+def style_css():
+    css = (SRC / 'assets' / 'style.css').read_text(encoding='utf-8')
+    if AUSSEHEN == 'wald':
+        css += '\n' + (SRC / 'assets' / 'aussehen-wald.css').read_text(encoding='utf-8')
+    return css
+
+
 def asset_v(html):
     """Versionsnummer an /assets/*.css|js (13.11.: Browser hielt alte style.css bis zu 10 Min.) – Hash des Quelltexts."""
     import hashlib
     def rep(m):
         f = SRC / 'assets' / m.group(1)
-        v = hashlib.md5(f.read_bytes()).hexdigest()[:8] if f.exists() else ''
+        inhalt = style_css().encode() if f.name == 'style.css' else f.read_bytes() if f.exists() else b''
+        v = hashlib.md5(inhalt).hexdigest()[:8] if inhalt else ''
         return f'/assets/{m.group(1)}?v={v}"' if v else m.group(0)
     return re.sub(r'/assets/([\w.-]+\.(?:css|js))"', rep, html)
 
@@ -5270,6 +5282,7 @@ def main():
     for f in ('style.css', 'finder.js', 'qrcode.js', 'gruss.js', 'wunsch.js', 'rubbel.js', 'generator.js', 'rubbellos.js',
               'onni-finder.css', 'onni-finder.js', 'berater.css', 'berater.js'):  # onni-finder.* = Testseite Geschenkefinder (10.12.)
         shutil.copy(SRC / 'assets' / f, OUT / 'assets' / f)
+    (OUT / 'assets' / 'style.css').write_text(style_css(), encoding='utf-8')
     site_js = (SRC / 'assets' / 'site.js').read_text(encoding='utf-8')
     site_js = site_js.replace("const AMAZON_TAG = '';", f"const AMAZON_TAG = '{AMAZON_TAG}';")
     (OUT / 'assets' / 'site.js').write_text(site_js, encoding='utf-8')

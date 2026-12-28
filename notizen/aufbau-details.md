@@ -274,3 +274,7 @@ Vollständige Notizen zu Seiten, Skripten, Marketing-Dateien und Abläufen. Kurz
 - `/was-schenke-ich/` (28.12.): Onnis Geschenk-Berater, Person + Anlass + Budget. `berater_page()` in build.py, Ideen in `berater-ideen.txt`, Regeln/Aussortiertes (`WEG`) in `berater_ideen.py`, `assets/berater.js|css`. Produkte aus amazon-daten.json, Direktlinks `#oma-geb-20`. Wochensuche nimmt die Ideen mit.
 
 - `/geschenk-zum-60-geburtstag/`, `/geschenk-zum-50-geburtstag/`, `/geschenk-fuer-oma-zum-geburtstag/` (28.12.): Texte und Ideen in `geburtstag_ideen.py`, `geburtstag_pages()` in build.py, Bilder `fotos/onni-moos|mandarinen|giesst`. Weitere Seite = Eintrag in SEITEN + Sitemap-Liste + NEU_AM + Fuß-Link + og-Bild.
+
+## Aussehen der Website (28.12.)
+- `build.py`: `AUSSEHEN = 'wald'` (ganzjährig) oder `'weihnachten'` (Lichterkette, Tannen, Schnee). Beim Wald hängt `style_css()` die Datei `assets/aussehen-wald.css` an `style.css` an. Grafiken: `grafik/ranke.svg`, `wichtelwald.svg`, `seite-wald.svg`. Onni bleibt unverändert.
+- Zur Wichtelsaison zurück: Schalter auf `'weihnachten'`, bauen, prüfen, pushen (vorher Toni fragen).

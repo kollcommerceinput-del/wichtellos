@@ -1,0 +1,10 @@
+/* Aussehen „Wichtelwald“ (ohne Weihnachten, Toni 28.12.): build.py hängt das bei AUSSEHEN = 'wald' an style.css an. */
+.top::before { background: linear-gradient(90deg, #1f6f4a 0 33.3%, #f2b705 33.3% 66.6%, #6aa84f 66.6%); }
+.top::after { background-image: url(/grafik/ranke.svg); }
+footer { background: #edf4e3; color: #54483f; } footer a { color: #54483f; }
+footer::before { background-image: url(/grafik/wichtelwald.svg); }
+body::after { background-image: radial-gradient(circle at 20px 30px, rgba(242,183,5,.55) 0 1.6px, transparent 2.4px), radial-gradient(circle at 130px 90px, rgba(106,168,79,.35) 0 1.6px, transparent 2.4px), radial-gradient(circle at 200px 170px, rgba(242,183,5,.45) 0 1.8px, transparent 2.6px), radial-gradient(circle at 80px 210px, rgba(31,111,74,.22) 0 1.4px, transparent 2.2px); animation-direction: reverse; animation-duration: 60s; }
+@media (min-width: 1180px) {
+  main::before { background-image: url(/fotos/onni/sticker-geschenk.webp), url(/grafik/seite-wald.svg); }
+  main::after { background-image: url(/fotos/onni/sticker-winkt.webp), url(/grafik/seite-wald.svg); }
+}
