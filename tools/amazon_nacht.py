@@ -15,7 +15,10 @@ from pathlib import Path
 REPO = Path(__file__).resolve().parent.parent
 WT = REPO.parent / 'wichtellos-amazon-nacht'
 LOG = REPO.parent / 'wichtellos-amazon-nacht.log'
-PY = sys.executable
+# Die Aufgabe läuft seit 29.12. mit pythonw.exe (kein Fenster, das jemand schließen kann, Toni: ja).
+# Unterprogramme laufen mit python.exe und OHNE_FENSTER, sonst blitzt für jeden git-Aufruf ein Fenster auf.
+PY = str(Path(sys.executable).with_name('python.exe'))
+OHNE_FENSTER = subprocess.CREATE_NO_WINDOW
 
 
 def log(t):
@@ -24,7 +27,8 @@ def log(t):
 
 
 def run(cmd, cwd, ok_fehler=False):
-    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding='utf-8', errors='replace')
+    r = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, encoding='utf-8', errors='replace',
+                       creationflags=OHNE_FENSTER)
     if r.returncode and not ok_fehler:
         raise RuntimeError(f'{" ".join(map(str, cmd))} → {r.returncode}\n{r.stdout[-1500:]}\n{r.stderr[-1500:]}')
     return r
