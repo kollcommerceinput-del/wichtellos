@@ -23,7 +23,12 @@ for p,(s,h) in zip(pages,geladen):
 s,css=get(B+'/assets/style.css')
 for u in re.findall(r'url\((/[^)]+)\)',css.decode()): res.add(B+u); refs.setdefault(B+u,'style.css')
 print(len(pages),'Seiten,',len(res),'Adressen')
-def chk(u): return u,get(u)[0]
+def kopf(u):  # nur den Status holen, sonst lädt jede Prüfung alle Videos und PDFs komplett herunter
+    try: return urllib.request.urlopen(urllib.request.Request(u,method='HEAD',headers={'User-Agent':'Mozilla/5.0 wichtellos-check'}),timeout=20).status
+    except urllib.error.HTTPError as e: return e.code
+    except Exception as e: return str(e)
+def chk(u):
+    s=kopf(u); return u,(s if s==200 else kopf(u))
 bad=[]
 with cf.ThreadPoolExecutor(12) as ex:
     for u,s in ex.map(chk,sorted(res)):
