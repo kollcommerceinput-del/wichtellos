@@ -9,16 +9,19 @@
 <main>
   <!-- Ansicht 1: Gruppe anlegen -->
   <section id="view-create">
-    <div class="hero hero-3d">
-      <img class="hero-bg" src="/fotos/wichtel3d-werkstatt-1152.webp" srcset="/fotos/wichtel3d-werkstatt-800.webp 800w, /fotos/wichtel3d-werkstatt-1152.webp 1152w" sizes="(max-width: 1112px) 100vw, 1080px" width="1152" height="768" alt="" fetchpriority="high" decoding="async">
-      <div class="hero-text">
+    <!-- Zu Besuch bei Onni (Toni 30.12.: mehr Onni, virtueller; Onni und Ulla nach vorn) -->
+    <section class="ow" id="wichtelwald"><div id="ow-hinter"></div><div class="ow-innen">
+      <div class="ow-text"><h2>Zu Besuch bei Onni im Wichtelwald</h2><p>Klopf an, wärm dich am Kamin, blättere in Onnis Buch oder flieg mit Ulla über den Wald. Und irgendwo hat Onni heute einen Keks versteckt.</p></div>
+      <div id="ow-buehne" role="region" aria-label="Zu Besuch bei Onni"><img id="ow-start" src="/fotos/besuch/wald.webp" alt="Onnis Baumhaus im verschneiten Wichtelwald, Ulla die Schneeeule sitzt auf dem Balkon" width="768" height="1376" fetchpriority="high"><canvas id="ow-bild"></canvas><canvas id="ow-luft"></canvas><div id="ow-punkte"></div>
+<div id="ow-oben"><div id="ow-leiste"><b>Onnis Wichtelwald</b><div><button id="ow-kekse" type="button">🍪 Keks suchen</button><button id="ow-ton" aria-label="Geräusche an oder aus">🔊</button></div></div><p id="ow-blase" aria-live="polite"></p></div>
+<button id="ow-zurueck" hidden>← Zurück</button><nav id="ow-unten"><a href="#wer">🎲 Wichteln auslosen</a><a href="/geschenke-generator/">🎁 Geschenke finden</a></nav><div id="ow-ki">Bilder: KI-generiert</div><div id="ow-schwarz"></div><div id="ow-buch"><div id="ow-seite"></div></div></div>
+    </div></section>
+    <div class="start-text">
         <h1>Wichteln online auslosen</h1>
         <p class="lead">Der kostenlose Wichtelgenerator: ohne Anmeldung, in 1 Minute. Jeder bekommt seinen eigenen geheimen Link – per WhatsApp, E-Mail oder zum Kopieren. Auch wer auslost, sieht nicht, wer wen gezogen hat.</p>
         <p class="hero-btns"><a class="btn-primary" href="#wer" id="start-btn">🎲 Los geht’s</a> <a class="btn-ghost" href="#so-gehts">▶ So geht’s in 25 s</a></p>
         <p id="last-wrap" class="last-wrap" hidden><button type="button" id="show-last" class="btn-ghost">↩ Deine letzte Auslosung<span id="last-name"></span> – Links wieder anzeigen</button></p>
       </div>
-      <span class="hero-ki">Bild: KI-generiert</span>
-    </div>
 
     <ul class="usp">
       <li><img src="/fotos/onni/sticker-lupe-128.webp" alt="" width="512" height="512" loading="lazy"> <span><b>Tipp für den Wichtel</b> – verrate heimlich, was jemand mag</span></li>
@@ -26,8 +29,6 @@
       <li><img src="/fotos/onni/sticker-psst-128.webp" alt="" width="512" height="512" loading="lazy"> <span><b>Eure Namen bleiben bei euch</b> – nichts landet auf einem Server</span></li>
     </ul>
 
-    <!-- Black-Friday-Woche (Toni 13.11.): auch auf der Startseite, unter dem Kopf, damit das Auslosen oben frei bleibt -->
-    <a class="bf-banner" href="/black-friday-wichtelgeschenke/" data-zeit-von="2026-11-16" data-zeit-bis="2026-11-30" hidden>🏷️ <b>Black-Friday-Woche 19.–30.11.:</b> Wichtelgeschenke im Angebot <span aria-hidden="true">→</span></a>
 
     <!-- Onnis Adventskalender (Toni 07.11.): Zahl/Türchen setzt site.js, nach dem 24.12. ausgeblendet -->
     <a class="ak-teaser" href="/onni-adventskalender/" data-ak-jahr="2026">
@@ -40,7 +41,7 @@
       <div class="card">
         <img class="step-onni" src="/fotos/onni/sticker-herz-128.webp" alt="" width="512" height="512" loading="lazy"><h2>1. Eure Gruppe</h2>
         <label>Name der Gruppe <span class="opt">(optional)</span>
-          <input id="group" maxlength="60" placeholder="z. B. Büro-Weihnachten 2026">
+          <input id="group" maxlength="60" placeholder="z. B. Familie Müller">
         </label>
         <div class="row2">
           <label>Budget pro Geschenk <span class="opt">(optional)</span>
@@ -51,7 +52,7 @@
           </label>
         </div>
         <label>Nachricht an alle <span class="opt">(optional)</span>
-          <textarea id="msg" maxlength="200" placeholder="z. B. Bescherung beim Weihnachtsessen am Freitag!"></textarea>
+          <textarea id="msg" maxlength="200" placeholder="z. B. Wir packen am Freitag beim Essen aus!"></textarea>
         </label>
       </div>
 
@@ -85,7 +86,7 @@
     <div class="gift-teaser">
       <img src="/fotos/onni/sticker-geschenk-128.webp" alt="" width="512" height="512" loading="lazy">
       <div>
-        <p class="gt-title">Schon alle Weihnachtsgeschenke zusammen? 🎄</p>
+        <p class="gt-title">Suchst du ein Geschenk? 🎁</p>
         <p>Für Mama, Kollegen oder das Patenkind: Onnis Geschenkefinder kennt fast 1.800 Ideen mit Bild und Preis und über 400 Hobbys.</p>
         <a class="btn-primary" href="/geschenke-generator/">Jetzt Ideen entdecken →</a>
       </div>
@@ -117,9 +118,9 @@
       <img src="/fotos/onni/sticker-geschenk-128.webp" alt="" width="512" height="512" loading="lazy">
       <div>
         <p class="gt-title">Onni hilft dir beim Geschenk 🎁</p>
-        <p>Fürs Wichteln, für Weihnachten oder den nächsten Geburtstag: Onnis Geschenke-Generator kennt über 5.500 Ideen nach Anlass, Person und Budget.</p>
+        <p>Fürs Wichteln, für Weihnachten oder den nächsten Geburtstag: Onnis Geschenkefinder kennt fast 1.800 Ideen mit Bild und Preis.</p>
         <a class="btn-primary" href="/geschenke-generator/">Jetzt Ideen finden →</a>
-        <p class="gt-shop" data-zeit-von="2026-01-01" data-zeit-bis="2026-12-20"><a href="https://wichtellos.myspreadshop.de/all?utm_source=losgenerator&amp;utm_medium=website&amp;utm_campaign=ergebnis" target="_blank" rel="noopener">☕ Onnis Shop: Tassen &amp; Shirts – bestellbar bis 20.12. →</a></p>
+        <p class="gt-shop"><a href="https://wichtellos.myspreadshop.de/all?utm_source=losgenerator&amp;utm_medium=website&amp;utm_campaign=ergebnis" target="_blank" rel="noopener">☕ Onnis Shop: Tassen &amp; Shirts ansehen →</a></p>
       </div>
     </div>
     <div class="card print-card">
@@ -170,7 +171,6 @@
 
     <div class="card gift-card">
       <h2>🎁 Was schenkst du <span id="ideas-for"></span>? <span id="ideas-budget" class="opt"></span></h2>
-      <a class="bf-banner" href="/black-friday-wichtelgeschenke/" data-zeit-von="2026-11-16" data-zeit-bis="2026-11-30" hidden>🏷️ <b>Black-Friday-Woche 19.–30.11.:</b> Wichtelgeschenke im Angebot <span aria-hidden="true">→</span></a>
       <div id="tip-ideas-wrap" hidden>
         <h3>Passend zum Tipp 💡</h3>
         <div id="tip-ideas" class="ideas"></div>
@@ -183,7 +183,7 @@
     </div>
     <a class="card shop-hint" href="/wichtel-tassen/">
       <img src="/fotos/merch/shop/31-3283492984258d6f.webp" alt="Wichtel-Tasse „Wichtel-Champion“ aus dem WichtelLos-Shop" width="400" height="400" loading="lazy" decoding="async">
-      <span><b>Noch kein Geschenk? ☕</b> Wichtel-Tassen, T-Shirts &amp; Teddys mit Spruch – aus unserem eigenen Shop. <u>Motive ansehen →</u><small class="shop-hint-bis" data-zeit-von="2026-01-01" data-zeit-bis="2026-12-20">🚚 Weihnachtsbestellungen bis 20. Dezember</small></span>
+      <span><b>Noch kein Geschenk? ☕</b> Wichtel-Tassen, T-Shirts &amp; Teddys mit Spruch – aus unserem eigenen Shop. <u>Motive ansehen →</u></span>
     </a>
     <!--VERPACKEN-->
     <a id="ideas-finder" class="more-link" href="/geschenke-generator/">🔍 In Onnis Geschenkefinder weitersuchen →</a>
@@ -806,5 +806,6 @@
   init();
 })();
 </script>
+<script src="/assets/besuch.js" defer></script>
 </body>
 </html>

@@ -104,6 +104,7 @@
   const sektionen = ['#of-frage', '#of-auspacken', '#of-ergebnis', '#of-sack'];
   const zeige = (sel) => {
     sektionen.forEach((s) => { $(s).hidden = s !== sel; });
+    const goenn = document.querySelector('.of-goenn'); if (goenn) goenn.hidden = sel !== '#of-ergebnis';  // keine Werbung während der Fragen
     $('#of-fortschritt').style.visibility = sel === '#of-frage' ? '' : 'hidden';
   };
   const fokus = (sel) => { const h = $(sel + ' h2'); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } };
@@ -117,7 +118,21 @@
   const mehrzahl = () => !!(st.p && st.p[5]);
   let alleAnlaesse = false;
 
-  const HAEUFIG = ['weih', 'wicht', 'geb', 'niko', 'val', 'mutt', 'vat', 'danke'];
+  // Häufige Anlässe je Jahreszeit (30.12.): Weihnachten nur von Oktober bis 24.12., Valentin im Winter, Mutter- und Vatertag im Frühling
+  const HAEUFIG = ['geb', 'danke', ...(mon >= 10 && !(mon === 12 && tag > 24) ? ['weih', 'wicht', 'niko'] : []), ...(mon <= 2 || (mon === 12 && tag > 24) ? ['val'] : []),
+    ...(mon >= 3 && mon <= 6 ? ['mutt', 'vat'] : []), ...C.anlaesse.map((a) => a[0]).filter((a) => ['bess', 'gast', 'hoch', 'einzug', 'ruhe'].includes(a))];
+  // Interessen: erst die zwölf typischen je Person, der Rest hinter „mehr“ (30.12.: 35 auf einmal waren zu viel)
+  const MAG_FUER = {
+    frau: 'gemuetlich garten lesen kochen kaffee kreativ beauty deko lustig spiele reisen suess', mann: 'technik grillen heimwerken kaffee lustig spiele draussen fahrzeug fan musik tv suess',
+    oma: 'garten gemuetlich lesen kochen kaffee kreativ spiele tiere suess deko schlaf reisen', opa: 'garten heimwerken lesen kaffee spiele draussen tiere fan technik grillen suess reisen',
+    kollege: 'kaffee buero lustig suess garten kochen reisen technik lesen fitness gemuetlich spiele', teen: 'gaming musik handy lustig kreativ mode fitness tv technik suess spiele fan',
+    kind: 'spiele kreativ tiere lesen draussen musik lustig fan technik sterne kochen gaming', paar: 'kochen gemuetlich spiele reisen deko kaffee tv garten camping erlebnis grillen genuss' };
+  const MAG_GRUPPE = { oma: 'oma', mama: 'frau', partnerin: 'frau', freundin: 'frau', opa: 'opa', papa: 'mann', partner: 'mann', freund: 'mann', kollegin: 'kollege', kollege: 'kollege', teen: 'teen', kind: 'kind', paar: 'paar', gastgeber: 'paar' };
+  let alleMag = false;
+  const magListe = () => {
+    const typisch = MAG_FUER[MAG_GRUPPE[st.p?.[0]] || 'kollege'].split(' ');
+    return alleMag ? C.mag : [...C.mag.filter(([k]) => typisch.includes(k) || st.mag.has(k))].sort((a, b) => (typisch.indexOf(a[0]) + 99) % 99 - (typisch.indexOf(b[0]) + 99) % 99);
+  };
   const direkt = () => {
     const opt = (v, t, an) => `<option value="${esc(v)}"${an ? ' selected' : ''}>${esc(t)}</option>`;
     $('#of-frage').innerHTML = '<h2>Direkt suchen</h2>'
@@ -146,25 +161,22 @@
         + `<h3>Wie viel darf es kosten?</h3><div class="of-karten" data-k="budget">`
         + C.stufen.map((b) => (b >= 9999 ? karte(b, '💎', 'Darf mehr kosten', st.budget === b, true) : karte(b, '', `bis ${b} €`, st.budget === b))).join('')
         + '</div>';
-    } else if (schritt === 2) {
-      h = `<h2>Was ${mehrzahl() ? 'mögen' : 'mag'} ${esc(st.p ? st.p[3].replace(/^dein(e|en)? /, '') : 'die Person')}? <span class="of-klein">(mehrere möglich)</span></h2>`
-        + `<div class="of-chips" data-k="mag" data-multi>${C.mag.map(([k, t]) => chip(k, t, st.mag.has(k))).join('')}</div>`;
     } else {
-      h = `<h2>Was für ein Geschenk?</h2><div class="of-karten" data-k="art" data-multi>`
-        + C.arten.map(([k, e, t]) => karte(k, e, t, st.art.has(k), k === 'schnell')).join('') + '</div>'
+      h = `<h2>Was ${mehrzahl() ? 'mögen' : 'mag'} ${esc(st.p ? st.p[3] : 'die Person')}? <span class="of-klein">(mehrere möglich)</span></h2>`
+        + `<div class="of-chips" data-k="mag" data-multi>${magListe().map(([k, t]) => chip(k, t, st.mag.has(k))).join('')}`
+        + `${alleMag ? '' : '<button type="button" class="of-link" data-mehrmag>mehr Interessen …</button>'}</div>`
         + '<button type="button" class="of-btn of-btn-rot" data-los>🎁 Onni, pack aus!</button>';
     }
-    const weiter = schritt > 0 && schritt < 3 ? '<button type="button" class="of-btn of-btn-rot" data-weiter>Weiter</button>' : '';
+    const weiter = schritt === 1 ? '<button type="button" class="of-btn of-btn-rot" data-weiter>Weiter</button>' : '';
     h += weiter + `<div class="of-unten">${schritt > 0 ? '<button type="button" class="of-link" data-zurueck>← Zurück</button>' : '<span></span>'}`
-      + (schritt < 3 ? '<button type="button" class="of-link" data-ueberspringen>Überspringen →</button>' : '<span class="of-klein">Jede Frage kann man überspringen.</span>') + '</div>';
+      + (schritt < 2 ? '<button type="button" class="of-link" data-ueberspringen>Überspringen →</button>' : '<span class="of-klein">Jede Frage kann man überspringen.</span>') + '</div>';
     f.innerHTML = h;
     $('#of-fortschritt').querySelectorAll('i').forEach((i, n) => i.classList.toggle('an', n <= schritt));
     zeige('#of-frage');
   };
   const gehe = (n) => {
-    schritt = Math.max(0, Math.min(3, n));
-    if (schritt === 2) sag(`Erzähl mir ein bisschen über ${fuerName()}. Mehrere Antworten sind erlaubt.`);
-    if (schritt === 3) sag('Fast geschafft! Was für ein Geschenk soll es sein?');
+    schritt = Math.max(0, Math.min(2, n));
+    if (schritt === 2) sag(`Fast geschafft! Erzähl mir ein bisschen über ${fuerName()}.`);
     if (schritt === 1 && !st.p) sag('Kein Problem, dann suche ich für alle. Zu welchem Anlass?');
     zeigeOnni(schritt === 0 ? 'hallo' : 'gruebelt');
     frage(); nachOben(); fokus('#of-frage');
@@ -173,6 +185,7 @@
     const b = e.target.closest('button');
     if (!b) return;
     if (b.hasAttribute('data-mehr')) { alleAnlaesse = true; frage(); return; }
+    if (b.hasAttribute('data-mehrmag')) { alleMag = true; frage(); return; }
     if (b.hasAttribute('data-weiter') || b.hasAttribute('data-ueberspringen')) { gehe(schritt + 1); return; }
     if (b.hasAttribute('data-zurueck')) { gehe(schritt - 1); return; }
     if (b.hasAttribute('data-los')) { if (modus === 'direkt') st.q = $('#of-q').value.trim(); auspacken(); return; }
@@ -181,7 +194,7 @@
     if (!grp || !b.dataset.v) return;
     const k = grp.dataset.k, v = b.dataset.v;
     if (k === 'p') {
-      st.p = PERS[v];
+      st.p = PERS[v]; alleMag = false;
       if (v === 'wichtel') st.anlass = 'wicht';
       if (v === 'gastgeber') st.anlass = 'gast';
       sag(st.p[7]); zeigeOnni('daumen'); wackel(figur);
@@ -215,7 +228,7 @@
     $('#of-fortschritt').hidden = modus === 'direkt';
     if (modus === 'schritt') st.q = '';
     if (modus === 'direkt') sag('Du weißt schon, was du suchst? Tipp es einfach ein, zum Beispiel „Oma backt gerne“.');
-    else sag('Ein paar Fragen, dann packe ich dir passende Ideen aus.');
+    else sag('Drei Fragen, dann packe ich aus.');
     gehe(modus === 'direkt' ? schritt : 0);
   }));
 
@@ -272,6 +285,7 @@
   };
 
   // ---------- Auswahl der Ideen ----------
+  const SPEZIAL = new Set(['gaming', 'musik', 'fan', 'heimwerken', 'foto', 'fahrzeug', 'pc', 'yoga', 'sterne', 'fitness']);
   const KINDLICH = ['kind', 'teen', 'kollege'];
   const passend = () => {
     const P = st.p ? st.p[6].split(' ') : null;
@@ -298,6 +312,8 @@
     const mag = i.m.filter((m) => st.mag.has(m)).length;
     s += Math.min(mag, 2) * 4;
     if (st.mag.size && !mag) s -= 5;
+    // Fremdes Spezial-Hobby (z. B. Klavier-Socken oder Gamer-Tasse bei „Lustig“): nur zeigen, wenn es auch angetippt wurde
+    if (!st.q) s -= 6 * i.m.filter((m) => SPEZIAL.has(m) && !st.mag.has(m)).length;
     const art = i.r.filter((r) => st.art.has(r)).length;
     s += Math.min(art, 2) * 3;
     if (st.art.size && !art) s -= 2;
@@ -322,7 +338,15 @@
     pool = pool.filter((i) => !gesehen.has(i.n)).map((i) => [punkte(i), i]).sort((x, y) => y[0] - x[0]).map((x) => x[1]);
     const out = [], themen = new Set();
     const vielfalt = !suchBonus.length && !suchStaemme.length && !suchHobbys.length;  // bei Stichwort-Suche lieber genau als bunt
-    for (const i of pool) { if (out.length >= anzahl || !vielfalt) break; if (!themen.has(i.m[0] || i.n)) { out.push(i); themen.add(i.m[0] || i.n); } }
+    // Interesse angetippt (30.12.): nur passende Ideen, nichts fast Gleiches; vorher kam nur eine Idee je Thema (Oma + Garten = zwei Schals)
+    const worte = (i) => i.n.toLowerCase().split(/[^\p{L}]+/u).filter((w) => w.length > 4).map((w) => w.slice(0, 6));
+    if (st.mag.size && vielfalt) {
+      for (const i of pool) {
+        if (out.length >= anzahl) break;
+        if (i.m.some((m) => st.mag.has(m)) && !out.some((o) => worte(o).some((w) => worte(i).includes(w)))) out.push(i);
+      }
+    }
+    for (const i of pool) { if (out.length >= anzahl || !vielfalt || st.mag.size) break; if (!themen.has(i.m[0] || i.n)) { out.push(i); themen.add(i.m[0] || i.n); } }
     for (const i of pool) { if (out.length >= anzahl) break; if (!out.includes(i)) out.push(i); }
     out.forEach((i) => gesehen.add(i.n));
     return out;
@@ -335,8 +359,8 @@
     if (mag && st.p) teile.push(`${st.p[3]} ${C.magSatz[mag][mehrzahl() ? 1 : 0]}`);
     const art = i.r.find((r) => st.art.has(r));
     if (art) teile.push(ART[art][3]);
-    if (st.anlass && i.a.includes(st.anlass) && teile.length < 2) teile.push(`es gut zu ${ANL[st.anlass][1].split(',')[0]} passt`);
-    if (st.budget && st.budget < 9999) teile.push(`es höchstens ${st.budget} € kostet`);
+    if (st.anlass && i.a.includes(st.anlass) && !teile.length) teile.push(`es gut zu ${ANL[st.anlass][1].split(',')[0]} passt`);
+    if (st.budget && st.budget < 9999 && !produkt(i)) teile.push(`es höchstens ${st.budget} € kostet`);
     if (!teile.length) return '';
     const satz = teile.length > 1 ? `${teile.slice(0, -1).join(', ')} und ${teile[teile.length - 1]}` : teile[0];
     return `💚 Weil ${satz}.`;
@@ -399,10 +423,10 @@
   };
   const ideeHtml = (i, neu) => `<article class="of-idee${neu ? ' of-neu' : ''}${!i.u && produkt(i) ? ' mit-bild' : ''}" data-n="${esc(i.n)}">${bildHtml(i)}${herz(i)}
     <h3>${esc(i.n)}</h3><p>${esc(i.t)}</p>${weil(i) ? `<p class="of-weil">${esc(weil(i))}</p>` : ''}${knopf(i)}
-    <div class="of-passt"><span>Passt nicht, weil …</span><div class="of-chips">
+    <details class="of-passt"><summary>Passt nicht?</summary><div class="of-chips">
       <button type="button" class="of-chip" data-nein="teuer">💸 zu teuer</button>
       <button type="button" class="of-chip" data-nein="schon">📦 gibt es schon</button>
-      <button type="button" class="of-chip" data-nein="langweilig">😴 zu langweilig</button></div></div></article>`;
+      <button type="button" class="of-chip" data-nein="langweilig">😴 zu langweilig</button></div></details></article>`;
   const zusammenfassung = () => [st.p ? `für ${st.p[4]}` : '', st.anlass ? ANL[st.anlass][1].split(',')[0] : '', st.budget ? euro(st.budget) : '']
     .filter(Boolean).join(', ');
 

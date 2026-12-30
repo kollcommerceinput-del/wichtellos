@@ -240,10 +240,10 @@ NEU = [
 
 # Gönn dir selbst was (Toni 10.12.): eigene Probeabos des Besuchers, nur über die offiziellen Aktionsseiten
 GOENN = [
-    ('📦', 'Prime kostenlos testen', 'Schneller Versand und Filme, ideal in der Geschenkezeit.', 'https://www.amazon.de/primegratistesten'),
+    ('📦', 'Prime kostenlos testen', 'Schneller Versand und Filme, praktisch, wenn ein Geschenk schnell da sein soll.', 'https://www.amazon.de/primegratistesten'),
     ('🎧', 'Audible kostenlos testen', 'Hörbücher für Spaziergang, Küche und Sofa.', 'https://www.amazon.de/dp/B00NTQ6K7E'),
     ('📚', 'Kindle Unlimited testen', 'Viele E-Books zum Ausprobieren, auch auf dem Handy.', 'https://www.amazon.de/kindleunlimited'),
-    ('🎵', 'Music Unlimited testen', 'Lieblingsmusik ohne Werbung, auch für die Weihnachtsplaylist.', 'https://www.amazon.de/AmazonMusicUnlimited'),
+    ('🎵', 'Music Unlimited testen', 'Lieblingsmusik ohne Werbung, auch für gemütliche Abende.', 'https://www.amazon.de/AmazonMusicUnlimited'),
 ]
 
 

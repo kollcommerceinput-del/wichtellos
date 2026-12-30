@@ -163,3 +163,13 @@
 .of-vo-preis small { font-weight: 400; font-size: .65em; color: #6b5a50; }
 .of-vo-knopf { color: #c62828; font-weight: 700; }
 @media (max-width: 480px) { .of-vononni { grid-template-columns: 100px 1fr; gap: 12px; } .of-vononni img { width: 100px; height: 100px; } }
+
+/* 30.12.: Frage sofort sichtbar, weniger drumherum */
+@media (max-width: 600px) {
+  .top nav { display: none; }
+  .of-onni-figur { width: 72px; height: 72px; } .of-onni { margin-bottom: 8px; } .of-blase { padding: 8px 12px; }
+  .of-tabs { margin-bottom: 8px; } .of-tabs button { min-height: 44px; }
+}
+
+.of-passt summary { cursor: pointer; min-height: 44px; display: flex; align-items: center; color: #6b5d52; }
+.of-goenn[hidden] { display: none; }
