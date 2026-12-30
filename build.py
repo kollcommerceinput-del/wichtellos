@@ -20,7 +20,7 @@ DOMAIN = 'https://wichtellos.de'  # bei anderer Domain hier ändern und neu baue
 # IONOS-SSL am 30.10.2026 gekündigt (96 €/Jahr): bis HTTPS wieder steht, nicht auf https umleiten
 FORCE_HTTPS = False
 TODAY = '2026-10-31'
-NEU_AM = dict.fromkeys(['/was-schenke-ich/', '/geschenk-zum-60-geburtstag/', '/geschenk-zum-50-geburtstag/', '/geschenk-fuer-oma-zum-geburtstag/'], '2026-12-28')  # Sitemap-Datum neuer Seiten
+NEU_AM = dict.fromkeys(['/was-schenke-ich/', '/geschenk-zum-60-geburtstag/', '/geschenk-zum-50-geburtstag/', '/geschenk-fuer-oma-zum-geburtstag/'], '2026-12-28') | {'/paeckchen-verschicken/': '2026-12-30'}  # Sitemap-Datum neuer Seiten
 
 GIFT_BUDGETS = [5, 10, 15, 20, 30]
 # Amazon-Partner-ID – nur hier ändern; landet beim Bauen in allen Links und in site.js
@@ -117,7 +117,7 @@ HEADER = '''<header class="top"><div class="bar">
 FOOTER = '''<footer>
   <p class="kofi"><a class="kofi-btn" href="https://ko-fi.com/wichtellos" rel="noopener" target="_blank">💛 WichtelLos unterstützen</a><br><span class="kofi-sub">Freiwillig – hilft, WichtelLos kostenlos zu halten.</span></p>
   <nav class="footer-groups" aria-label="Alle Seiten">
-    <details class="fgroup"><summary>Wichteln organisieren</summary><ul><li><a href="/">Wichteln auslosen</a></li><li><a href="/wichteln-per-whatsapp/">Wichteln per WhatsApp</a></li><li><a href="/wichteln-einladung-vorlage/">Einladung zum Aushängen</a></li><li><a href="/wunschzettel/">Wunschzettel</a></li><li><a href="/wichtelgruss/">Wichtelgruß verschicken</a></li><li><a href="/wichtelgedichte/">Wichtelgedichte</a></li></ul></details>
+    <details class="fgroup"><summary>Wichteln organisieren</summary><ul><li><a href="/">Wichteln auslosen</a></li><li><a href="/wichteln-per-whatsapp/">Wichteln per WhatsApp</a></li><li><a href="/wichteln-einladung-vorlage/">Einladung zum Aushängen</a></li><li><a href="/wunschzettel/">Wunschzettel</a></li><li><a href="/wichtelgruss/">Wichtelgruß verschicken</a></li><li><a href="/paeckchen-verschicken/">Päckchen verschicken</a></li><li><a href="/wichtelgedichte/">Wichtelgedichte</a></li></ul></details>
     <details class="fgroup"><summary>Geschenkideen</summary><ul><li><a href="/onnis-favoriten/">Onnis Favoriten</a></li><li><a href="/geschenke-generator/">Geschenke-Generator</a></li><li><a href="/was-schenke-ich/">Was schenke ich wem?</a></li><li><a href="/geschenk-zum-50-geburtstag/">Zum 50. Geburtstag</a></li><li><a href="/geschenk-zum-60-geburtstag/">Zum 60. Geburtstag</a></li><li><a href="/geschenk-fuer-oma-zum-geburtstag/">Oma zum Geburtstag</a></li><li><a href="/black-friday-wichtelgeschenke/">Black Friday</a></li><li><a href="/wichtelgeschenke-unter-10-euro/">Wichtelgeschenke</a></li><li><a href="/wichtelgeschenke-mit-buchstaben/">Geschenke von A bis Z</a></li><li><a href="/lustige-wichtelgeschenke/">Lustige Wichtelgeschenke</a></li><li><a href="/last-minute-wichtelgeschenke/">Last-Minute-Geschenke</a></li><li><a href="/wichtelgeschenke-fuer-kollegen/">Für Kollegen</a></li><li><a href="/geschenke-fuer-oma-und-opa/">Für Oma &amp; Opa</a></li><li><a href="/wichtelgeschenke-fuer-teenager/">Für Teenager</a></li><li><a href="/geschenke-fuer-erzieherin/">Für Erzieherinnen</a></li><li><a href="/gesellschaftsspiele-verschenken/">Gesellschaftsspiele</a></li><li><a href="/wichtelgeschenke-fuer-kinder/">Für Kinder</a></li><li><a href="/wichtelgeschenke-selber-machen/">Selbst gemacht</a></li><li><a href="/geschenke-fuer-maenner/">Für Männer</a></li><li><a href="/geschenke-fuer-frauen/">Für Frauen</a></li><li><a href="/rubbellos/">Rubbellos verschicken</a></li><li><a href="/wichtel-tassen/">Wichtel-Tassen</a></li><li><a href="/kuscheldecke-verschenken/">Kuscheldecken</a></li></ul></details>
     <details class="fgroup"><summary>Spiele &amp; Anlässe</summary><ul><li><a href="/wichteln-wuerfeln-regeln/">Wichteln mit Würfeln</a></li><li><a href="/schrottwichteln/">Schrottwichteln</a></li><li><a href="/julklapp/">Julklapp</a></li><li><a href="/wichteln-im-buero/">Wichteln im Büro</a></li><li><a href="/wichteln-schule-kita/">Schule &amp; Kita</a></li><li><a href="/weihnachtsfeier-ideen/">Weihnachtsfeier-Ideen</a></li><li><a href="/woher-kommt-wichteln/">Woher kommt Wichteln?</a></li><li><a href="/wie-funktioniert-wichteln/">Wie funktioniert Wichteln?</a></li><li><a href="/wichtel-generator-vergleich/">Wichtel-Generatoren im Vergleich</a></li><li><a href="/was-ist-ein-wichtel/">Was ist ein Wichtel?</a></li><li><a href="/wichteln-varianten/">Wichtel-Varianten</a></li><li><a href="/wichteln-zu-dritt/">Wichteln zu dritt</a></li><li><a href="/wichteln-per-post/">Wichteln per Post</a></li><li><a href="/geburtstagswichteln/">Geburtstagswichteln</a></li></ul></details>
     <details class="fgroup"><summary>Kinder &amp; Advent</summary><ul><li><a href="/wichteltuer/">Wichteltür</a></li><li><a href="/onni-adventskalender/">Onnis Adventskalender</a></li><li><a href="/wichtel-ausmalbilder/">Ausmalbilder</a></li><li><a href="/wichtel-ausmalbuch/">Ausmalbuch</a></li><li><a href="/wichtel-zubehoer/">Wichtel-Zubehör</a></li><li><a href="/wichteltuer-selber-bauen/">Wichteltür selber bauen</a></li><li><a href="/wichtel-abschied/">Wichtel-Abschied</a></li><li><a href="/plaetzchen-backen-mit-kindern/">Plätzchen backen</a></li><li><a href="/adventskalender-ideen/">Adventskalender-Ideen</a></li><li><a href="/adventskalender-befuellen/">Adventskalender befüllen</a></li><li><a href="/nikolaus-geschenke/">Nikolaus-Geschenke</a></li></ul></details>
@@ -4138,7 +4138,7 @@ def legal_pages():
 
 <h2>4. Die Wichtel-Auslosung</h2>
 <p>Namen, Tipps zu einzelnen Personen, Gruppenname, Budget, Datum und Nachricht, die du in das Formular einträgst, werden ausschließlich in deinem Browser verarbeitet. Die Zuteilung wird codiert in den persönlichen Links gespeichert, und zwar im Teil nach dem #-Zeichen. Diesen Teil überträgt der Browser beim Aufruf nicht an unseren Server – wir erhalten von den Namen und Zuteilungen keine Kenntnis.</p>
-<p>Genauso funktionieren der Wichtelgruß (/wichtelgruss/), der Wunschzettel (/wunschzettel/) und das Rubbellos (/rubbellos/): Texte, Namen und Wünsche stecken nur im Link nach dem #-Zeichen, die Grußkarte als Bild entsteht in deinem Browser. Auch die Kalenderdatei zur Bescherung erzeugt dein Browser selbst. Nichts davon wird an uns übertragen oder bei uns gespeichert.</p>
+<p>Genauso funktionieren der Wichtelgruß (/wichtelgruss/), das Päckchen (/paeckchen-verschicken/), der Wunschzettel (/wunschzettel/) und das Rubbellos (/rubbellos/): Texte, Namen und Wünsche stecken nur im Link nach dem #-Zeichen, die Grußkarte als Bild entsteht in deinem Browser. Auch die Kalenderdatei zur Bescherung erzeugt dein Browser selbst. Nichts davon wird an uns übertragen oder bei uns gespeichert.</p>
 <p>Wenn du Links per WhatsApp oder E-Mail verschickst, gelten dafür die Datenschutzbestimmungen des jeweiligen Dienstes.</p>
 
 <h2>5. Speicherung im Browser (Local Storage)</h2>
@@ -4306,7 +4306,7 @@ def extras():
          noindex=True)
     shutil.move(OUT / '404' / 'index.html', OUT / '404.html')
     (OUT / '404').rmdir()
-    urls = ['/'] + [f'/wichtelgeschenke-unter-{b}-euro/' for b in GIFT_BUDGETS] + ['/wichtelgeschenke-fuer-kinder/', '/wichtelgeschenke-selber-machen/', '/wichteln-wuerfeln-regeln/', '/schrottwichteln/', '/wichteln-im-buero/', '/wichteln-per-whatsapp/', '/wichteln-schule-kita/', '/weihnachtsfeier-ideen/', '/wichtelgedichte/', '/woher-kommt-wichteln/', '/wie-funktioniert-wichteln/', '/was-ist-ein-wichtel/', '/wichteln-varianten/', '/wichteln-zu-dritt/', '/wichteln-per-post/', '/wichteltuer/', '/wichteln-einladung-vorlage/', '/wichtel-ausmalbilder/', '/wichtel-zubehoer/', '/wichtelgruss/', '/wunschzettel/', '/adventskalender-ideen/', '/adventskalender-befuellen/', '/geschenke-fuer-maenner/', '/geschenke-fuer-frauen/', '/onni-adventskalender/', '/nikolaus-geschenke/', '/geschenke-generator/', '/rubbellos/', '/black-friday-wichtelgeschenke/', '/wichtel-tassen/', '/wichteltuer-selber-bauen/', '/plaetzchen-backen-mit-kindern/', '/onnis-favoriten/', '/kuscheldecke-verschenken/', '/wichtelgeschenke-mit-buchstaben/', '/lustige-wichtelgeschenke/', '/last-minute-wichtelgeschenke/', '/wichtelgeschenke-fuer-kollegen/', '/geschenke-fuer-oma-und-opa/', '/wichtelgeschenke-fuer-teenager/', '/gesellschaftsspiele-verschenken/', '/geschenke-fuer-erzieherin/', '/julklapp/', '/wichtel-abschied/', '/wichtel-generator-vergleich/', '/geburtstagswichteln/', '/wichtel-ausmalbuch/', '/onni-verschenken/', '/was-schenke-ich/', '/geschenk-zum-60-geburtstag/', '/geschenk-zum-50-geburtstag/', '/geschenk-fuer-oma-zum-geburtstag/']
+    urls = ['/'] + [f'/wichtelgeschenke-unter-{b}-euro/' for b in GIFT_BUDGETS] + ['/wichtelgeschenke-fuer-kinder/', '/wichtelgeschenke-selber-machen/', '/wichteln-wuerfeln-regeln/', '/schrottwichteln/', '/wichteln-im-buero/', '/wichteln-per-whatsapp/', '/wichteln-schule-kita/', '/weihnachtsfeier-ideen/', '/wichtelgedichte/', '/woher-kommt-wichteln/', '/wie-funktioniert-wichteln/', '/was-ist-ein-wichtel/', '/wichteln-varianten/', '/wichteln-zu-dritt/', '/wichteln-per-post/', '/wichteltuer/', '/wichteln-einladung-vorlage/', '/wichtel-ausmalbilder/', '/wichtel-zubehoer/', '/wichtelgruss/', '/wunschzettel/', '/adventskalender-ideen/', '/adventskalender-befuellen/', '/geschenke-fuer-maenner/', '/geschenke-fuer-frauen/', '/onni-adventskalender/', '/nikolaus-geschenke/', '/geschenke-generator/', '/rubbellos/', '/black-friday-wichtelgeschenke/', '/wichtel-tassen/', '/wichteltuer-selber-bauen/', '/plaetzchen-backen-mit-kindern/', '/onnis-favoriten/', '/kuscheldecke-verschenken/', '/wichtelgeschenke-mit-buchstaben/', '/lustige-wichtelgeschenke/', '/last-minute-wichtelgeschenke/', '/wichtelgeschenke-fuer-kollegen/', '/geschenke-fuer-oma-und-opa/', '/wichtelgeschenke-fuer-teenager/', '/gesellschaftsspiele-verschenken/', '/geschenke-fuer-erzieherin/', '/julklapp/', '/wichtel-abschied/', '/wichtel-generator-vergleich/', '/geburtstagswichteln/', '/wichtel-ausmalbuch/', '/onni-verschenken/', '/was-schenke-ich/', '/geschenk-zum-60-geburtstag/', '/geschenk-zum-50-geburtstag/', '/geschenk-fuer-oma-zum-geburtstag/', '/paeckchen-verschicken/']
     sitemap = '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + ''.join(
         f'  <url><loc>{DOMAIN}{u}</loc><lastmod>{NEU_AM.get(u, TODAY)}</lastmod></url>\n' for u in urls) + ''.join(
         f'  <url><loc>{DOMAIN}{u}</loc><lastmod>{TODAY}</lastmod><priority>0.1</priority></url>\n'
@@ -4855,6 +4855,7 @@ def abschied_page():
 # noindex, nicht in Sitemap/Fuß. Oben LINKS_AKTUELL = Seiten zu den aktuellen Videos (bei neuen Reels hier ergänzen).
 # Die 4 Haupt-Knöpfe ganz oben (Toni 06.12.: „wir brauchen Geld“ – ein Wegweiser statt vieler Links)
 LINKS_HAUPT = [
+    ('📦', 'Päckchen mit Gruß verschicken, kostenlos', '/paeckchen-verschicken/'),
     ('🎄', 'Alle Türchen kostenlos ansehen', '/onni-adventskalender/'),
     ('☕', 'Onnis Tassen & Geschenke (Shop)', 'https://wichtellos.myspreadshop.de'),
     *([('💌', 'Persönlicher Brief von Onni (Video-Gruß)', GRUSS_URL)] if GRUSS_LIVE else []),
@@ -4890,14 +4891,15 @@ def links_page():
     haupt = '\n'.join(hbtn(*x) for x in LINKS_HAUPT)
     akt = '\n'.join(btn(*x) for x in LINKS_AKTUELL)
     fest = '\n'.join(btn(*x) for x in LINKS_FEST)
-    body = f"""<article class="links-seite">
-<div class="lb-kopf">
+    kopf = paeckchen_szene() or f"""<div class="lb-kopf">
 {onni_img('winkt', 'Onni, der WichtelLos-Wichtel, winkt', 128, 'links-onni')}
 <div class="lb-blase">
 <h1>Hallo, ich bin Onni! 👋</h1>
 <p>Schön, dass du hier bist!</p>
 </div>
-</div>
+</div>"""
+    body = f"""<article class="links-seite">
+{kopf}
 <div class="lb-liste">
 {haupt}
 </div>
@@ -4913,7 +4915,129 @@ def links_page():
 <p class="social">Folge uns: {social_links()}</p>
 </article>"""
     page('/links/', 'WichtelLos – alle Links', 'Alle Links von WichtelLos: Geschenkideen aus den Videos, Wichteln auslosen, Wichteltür und Shop.',
-         body, noindex=True)
+         body, noindex=True, extra=PK_CSS if 'pk-daten' in kopf else '')
+
+# 3D-Päckchen (Toni 30.12.: „wir müssen uns abheben vom Rest“, online nach „ja mach“): assets/paeckchen.css|js, ohne Bibliothek.
+# Oben auf /links/: 6 Päckchen je Anlass, darin Ideen aus berater-ideen.txt mit Produkt aus amazon-daten.json; jeden Tag liegt ein anderes zuerst drin.
+PK_CSS = '\n<link rel="stylesheet" href="/assets/paeckchen.css">'
+PK_RAUS = ('ab 18', 'Massageöl')  # Onni ist auch für Kinder da
+PK_ANLAESSE = [
+    ('geb', 'Geburtstag', [('oma', 'Oma'), ('mama', 'Mama'), ('opa', 'Opa'), ('frau', 'Freundin'), ('mann', 'Freund'), ('k1', 'Kind')]),
+    ('danke', 'Danke', [('nach', 'Nachbarn'), ('kol', 'Kollegin'), ('lehr', 'Lehrerin'), ('mama', 'Mama'), ('oma', 'Oma'), ('papa', 'Papa')]),
+    ('bess', 'Gute Besserung', [('oma', 'Oma'), ('frau', 'Freundin'), ('opa', 'Opa'), ('mama', 'Mama'), ('kol', 'Kollegin'), ('k2', 'Kind')]),
+]
+
+
+def pk_bild(name):
+    return f'<img class="onni" id="pk-onni" src="/fotos/onni-finder/{name}.webp" width="226" height="226" alt="Wichtel Onni mit roter Mütze">'
+
+
+def paeckchen_szene():
+    """Szene mit 6 Päckchen für /links/; '' wenn keine frischen Amazon-Daten (höchstens 72 Std.) da sind, dann bleibt der alte Kopf."""
+    from datetime import datetime, timedelta, timezone
+    import berater_ideen as bi
+    if not AMAZON_DATEN.exists():
+        return ''
+    d = json.loads(AMAZON_DATEN.read_text(encoding='utf-8'))
+    zeit = datetime.fromisoformat(d['stand'])
+    if datetime.now(timezone.utc) - zeit > timedelta(hours=72):
+        return ''
+    ideen = [(i, bi.produkt(d, i)) for i in bi.ideen() if not any(r in i['n'] for r in PK_RAUS)]
+    ideen = [(i, p) for i, p in ideen if p]
+    aus = []
+    for a, an, wer in PK_ANLAESSE:
+        liste, start = [], set()
+        for w, wn in wer:
+            t = [x for x in ideen if w in x[0]['w'] and a in x[0]['a']]
+            if not t:
+                print('!!! 3D-Päckchen: keine Produkte für', an, wn, '– /links/ bekommt den alten Kopf')
+                return ''
+            t.sort(key=lambda x: (x[0]['n'] in start, len(x[0]['a']) + len(x[0]['w'])))  # jedes Päckchen beginnt mit etwas anderem
+            start.add(t[0][0]['n'])
+            liste.append({'n': wn, 'g': [{'n': i['n'], 't': i['t'], 'url': p['url'], 'img': p['img'], 'preis': p['preis']} for i, p in t[:8]]})
+        aus.append({'k': a, 'n': an, 'wer': liste})
+    print('3D-Päckchen:', sum(len(w['g']) for a in aus for w in a['wer']), 'Geschenke')
+    js = json.dumps({'stand': d['stand'], 'text': _berlin(zeit).strftime('%d.%m.%Y, %H:%M'), 'anlaesse': aus}, ensure_ascii=False, separators=(',', ':')).replace('</', '<\\/')
+    return f"""<div class="pk">
+<div class="wald" id="pk-wald">
+<div class="hinten"></div><div class="boden"></div>
+<div class="oben"><h1>Mach ein Geschenk auf!</h1><div class="anlass" id="pk-anlass" role="group" aria-label="Anlass"></div></div>
+<div class="licht"></div>
+<div class="buehne" id="pk-buehne" aria-hidden="true"></div>
+<div id="pk-tasten"></div>
+{pk_bild('onni-hallo')}
+<p class="onnisagt" id="pk-sagt">Tipp auf ein Päckchen! Jeden Tag ist was anderes drin.</p>
+<div id="pk-karte" aria-live="polite"></div>
+</div>
+<script type="application/json" id="pk-daten">{js}</script>
+<script src="/assets/paeckchen.js" defer></script>
+</div>
+<h2>Mehr von Onni</h2>"""
+
+
+PAECKCHEN_FAQ = [
+    ('Kostet das Verschicken etwas?', 'Nein. Das Päckchen ist kostenlos, ohne Anmeldung und ohne App.'),
+    ('Kann jemand anderes meinen Gruß lesen?', 'Nur, wer den Link hat. Namen und Text stecken im Link selbst, wir speichern sie nicht.'),
+    ('Geht das auch ohne WhatsApp?', 'Ja. Tipp auf „Link kopieren“ und füge den Link ein, wo du magst, zum Beispiel in eine E-Mail oder SMS.'),
+    ('Ist da ein echtes Geschenk drin?', 'Nein, im Päckchen steckt dein Gruß. Wenn du etwas zum Auspacken suchst, hilft dir Onni auf der Seite <a href="/was-schenke-ich/">Was schenke ich wem?</a>'),
+]
+
+
+def paeckchen_page():
+    path = '/paeckchen-verschicken/'
+    faq = '\n'.join(f'<h3>{esc(q)}</h3>\n<p>{a}</p>' for q, a in PAECKCHEN_FAQ)
+    faq_ld = {'@context': 'https://schema.org', '@type': 'FAQPage', 'mainEntity': [
+        {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': a.replace('href="/', f'href="{DOMAIN}/')}} for q, a in PAECKCHEN_FAQ]}
+    body = f"""<article>
+<div class="pk">
+<div class="wald klein" id="pk-wald">
+<div class="hinten"></div><div class="boden"></div>
+<div class="oben"><h1 id="pk-titel">Verschick ein Päckchen!</h1></div>
+<div class="licht"></div>
+<div class="buehne" id="pk-buehne" aria-hidden="true"></div>
+<div class="anh" id="pk-anh"></div>
+{pk_bild('onni-hallo')}
+<div id="pk-drin" aria-live="polite"></div>
+</div>
+<noscript><p>Zum Verschicken und Aufmachen braucht das Päckchen JavaScript.</p></noscript>
+<form class="form" id="pk-form">
+<div class="zwei">
+<div><label for="pk-fuer">Für wen?</label><input id="pk-fuer" maxlength="24" placeholder="Oma" autocomplete="off"></div>
+<div><label for="pk-von">Von wem?</label><input id="pk-von" maxlength="24" placeholder="dein Name" autocomplete="off"></div>
+</div>
+<fieldset><legend>Wozu?</legend><div class="wahl" id="pk-wozu"></div></fieldset>
+<fieldset><legend>Welches Papier?</legend><div class="wahl farbe" id="pk-farbe"></div></fieldset>
+<label for="pk-text">Das steht drin</label>
+<textarea id="pk-text" maxlength="220"></textarea>
+<button class="neu" type="button" id="pk-neu">Anderer Spruch von Onni</button>
+<a class="los" id="pk-wa" href="https://wa.me/" target="_blank" rel="noopener">Per WhatsApp verschicken</a>
+<button class="los hell" type="button" id="pk-probe">Erst selbst aufmachen</button>
+<button class="los hell" type="button" id="pk-kopie">Link kopieren</button>
+<p class="klein2">Kostenlos und ohne Anmeldung. Namen und Text stecken nur im Link, wir speichern sie nicht.</p>
+</form>
+<div class="danach" id="pk-danach" hidden>
+<a class="los" id="pk-selbst" href="{path}">Selbst ein Päckchen verschicken</a>
+<a class="los hell" href="/links/">Ein echtes Geschenk aussuchen</a>
+</div>
+</div>
+<div id="pk-info">
+<h2>Virtuelles Geschenk zum Auspacken</h2>
+<p>Schreib einen Gruß, such das Papier aus und schick den Link. Wer ihn öffnet, tippt auf das Päckchen, der Deckel fliegt weg und dein Gruß kommt heraus. Das geht zum neuen Jahr, zum Geburtstag, als Danke, als Gute Besserung oder einfach so.</p>
+<h2 id="fragen">Häufige Fragen</h2>
+{faq}
+</div>
+</article>
+<script src="/assets/paeckchen.js" defer></script>"""
+    page(path, 'Virtuelles Geschenk verschicken: Päckchen zum Auspacken, kostenlos',
+         'Schick jemandem ein Päckchen zum Aufmachen: Gruß schreiben, Papier aussuchen, per WhatsApp verschicken. Kostenlos und ohne Anmeldung.',
+         body, extra=PK_CSS + ld(faq_ld))
+    # Vorschau in WhatsApp: spricht die Person an, die das Päckchen bekommt
+    f = OUT / path.strip('/') / 'index.html'
+    html = f.read_text(encoding='utf-8')
+    html = re.sub(r'(<meta property="og:title" content=")[^"]*', r'\1Ein Päckchen für dich!', html)
+    html = re.sub(r'(<meta property="og:description" content=")[^"]*', r'\1Tipp drauf und mach es auf.', html)
+    html = html.replace('/og-image.png">', '/og/paeckchen-verschicken.jpg">', 1)  # jpg: als png zu groß für WhatsApp
+    f.write_text(html, encoding='utf-8')
 
 
 # ---------- Onnis Geschenkefinder (Toni 10.12.: „soll live gehn“) ----------
@@ -5314,7 +5438,7 @@ def main():
             shutil.rmtree(p) if p.is_dir() else p.unlink()
     (OUT / 'assets').mkdir(parents=True)
     for f in ('style.css', 'finder.js', 'qrcode.js', 'gruss.js', 'wunsch.js', 'rubbel.js', 'generator.js', 'rubbellos.js',
-              'onni-finder.css', 'onni-finder.js', 'berater.css', 'berater.js'):  # onni-finder.* = Testseite Geschenkefinder (10.12.)
+              'onni-finder.css', 'onni-finder.js', 'berater.css', 'berater.js', 'paeckchen.css', 'paeckchen.js'):  # onni-finder.* = Testseite Geschenkefinder (10.12.)
         shutil.copy(SRC / 'assets' / f, OUT / 'assets' / f)
     (OUT / 'assets' / 'style.css').write_text(style_css(), encoding='utf-8')
     site_js = (SRC / 'assets' / 'site.js').read_text(encoding='utf-8')
@@ -5370,6 +5494,7 @@ def main():
     julklapp_page()
     abschied_page()
     links_page()
+    paeckchen_page()
     favoriten_page()
     invite_page()
     share_page()

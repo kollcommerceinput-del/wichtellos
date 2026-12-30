@@ -1,0 +1,116 @@
+/* 3D-Päckchen (30.12.2026, Toni ja): /links/ „Mach ein Geschenk auf!“ und /paeckchen-verschicken/. Alles unter .pk, damit nichts anderes betroffen ist. */
+.pk{color:#2b1b17;font:17px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+.pk *{box-sizing:border-box}
+.pk [hidden]{display:none!important}
+.pk button{font:inherit;color:inherit;cursor:pointer}
+.pk :focus-visible{outline:3px solid #f2b705;outline-offset:3px}
+.pk h1,.pk .onnisagt,.pk .schild,.pk .kauf,.pk .k h2{font-family:Fredoka,system-ui,sans-serif;font-weight:600}
+.pk .wald{position:relative;height:max(660px,min(100svh,900px));max-width:560px;margin:0 auto;overflow:hidden;isolation:isolate;touch-action:pan-y}
+.pk .hinten{position:absolute;inset:-14px -24px 34%;background:url(/fotos/onni-finder/wald-tuer.webp) 50% 30%/cover no-repeat;transform:translate3d(calc(var(--ry,0)*-.9px),0,0);z-index:-3}
+.pk .hinten::after{content:"";position:absolute;inset:0;background:linear-gradient(#17210fe0 0,#17210f8c 28%,#17210f00 50%,#2c3b1f00 74%,#3b4d25 100%)}
+.pk .boden{position:absolute;left:-30%;right:-30%;top:46%;bottom:-10%;z-index:-2;background:radial-gradient(60% 46% at 50% 26%,#7d9448 0,#5c7434 45%,#3b4d25 78%,#2f3d20 100%);-webkit-mask:linear-gradient(#0000,#000 16%);mask:linear-gradient(#0000,#000 16%)}
+.pk .oben{padding:16px 16px 0;text-align:center;color:#fff}
+.pk h1{margin:0 0 10px;font-size:27px;line-height:1.15;text-wrap:balance;text-shadow:0 2px 8px #0009}
+.pk .anlass{display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.pk .anlass button{min-height:44px;padding:6px 14px;border:0;border-radius:22px;background:#fffdf8;color:#2b1b17;font-size:16px;font-weight:600}
+.pk .anlass button[aria-pressed=true]{background:#c62828;color:#fff}
+.pk .buehne{position:absolute;inset:0;perspective:900px;perspective-origin:50% 22%;pointer-events:none}
+.pk .platz{position:absolute;left:var(--x);top:var(--y);width:0;height:0;transform-style:preserve-3d;transition:transform .7s cubic-bezier(.3,.9,.3,1),opacity .35s}
+.pk .dreh{position:absolute;transform-style:preserve-3d;transform:scale(var(--s,1)) rotateX(-20deg) rotateY(calc(var(--d) + var(--ry,0)*1deg))}
+.pk .schatten{position:absolute;left:-74px;top:-20px;width:148px;height:52px;border-radius:50%;background:radial-gradient(#0f170bb3,#0f170b00 68%)}
+/* Päckchen: echte Quader, Breite w, Höhe h */
+.pk .q{position:absolute;left:0;top:0;transform-style:preserve-3d}
+.pk .f{position:absolute;backface-visibility:hidden;background-color:var(--p);background-image:var(--m);background-size:var(--mg,22px 22px)}
+.pk .f::before{content:"";position:absolute;inset:0;background:linear-gradient(90deg,#0000 41%,var(--b) 41% 59%,#0000 59%)}
+.pk .f::after{content:"";position:absolute;inset:0;background:#1a0d00;opacity:var(--dunkel,0)}
+.pk .f.top::before{background:linear-gradient(90deg,#0000 41%,var(--b) 41% 59%,#0000 59%),linear-gradient(#0000 41%,var(--b) 41% 59%,#0000 59%)}
+.pk .innen{position:absolute;background:#3d2414}
+.pk .deckel{transform-style:preserve-3d;transition:transform .8s cubic-bezier(.3,1.3,.5,1)}
+.pk .deckel .f{filter:brightness(1.06)}
+.pk .s{position:absolute;width:32px;height:24px;border:7px solid var(--b);border-radius:60% 60% 50% 12%;background:#0002}
+.pk .s2{border-radius:60% 60% 12% 50%}
+.pk .kn{position:absolute;width:15px;height:15px;border-radius:50%;background:var(--b);box-shadow:inset -3px -3px 4px #0003}
+.pk .warte .deckel{animation:pk-lupf 5s ease-in-out infinite;animation-delay:var(--w)}
+@keyframes pk-lupf{0%,86%,100%{transform:none}89%{transform:translateY(-9px) rotateZ(5deg)}93%{transform:translateY(-3px) rotateZ(-4deg)}}
+.pk .taste{position:absolute;left:var(--x);top:var(--y);transform:translate(-50%,-104px);width:112px;height:146px;border:0;background:none;padding:0;display:flex;align-items:flex-end;justify-content:center;border-radius:16px;z-index:2}
+.pk .schild{background:#fffdf8;border-radius:10px;padding:5px 11px;font-size:18px;line-height:1.2;box-shadow:0 3px 8px #0006;white-space:nowrap}
+.pk .onni{position:absolute;left:-26px;bottom:-4px;width:226px;height:226px;z-index:3;pointer-events:none;filter:drop-shadow(0 8px 8px #0007)}
+.pk .onnisagt{position:absolute;left:172px;right:14px;bottom:86px;z-index:3;margin:0;background:#fffdf8;border-radius:18px;padding:12px 15px;font-size:18px;line-height:1.3;box-shadow:0 6px 18px #0005}
+.pk .onnisagt::before{content:"";position:absolute;left:-9px;bottom:22px;border:10px solid #0000;border-right-color:#fffdf8;border-left:0}
+/* geöffnet */
+.pk .offen .taste,.pk .offen .onnisagt,.pk .offen .oben{visibility:hidden}
+.pk .offen .platz{opacity:0}
+.pk .offen .platz.auf{opacity:1;transform:translate3d(calc(var(--mx) - var(--x0)),calc(var(--my) - var(--y0)),60px)}
+.pk .auf .deckel{animation:none;transform:translate3d(74px,-6px,-40px) rotateZ(58deg)}
+.pk .licht{position:absolute;left:50%;bottom:0;width:560px;height:560px;margin-left:-280px;background:radial-gradient(#ffe9a6cc,#ffe9a600 62%);opacity:0;transition:opacity .6s;pointer-events:none;z-index:-1}
+.pk .offen .licht{opacity:1}
+.pk .offen .onni{left:4px;bottom:calc(100% - var(--my) - 16px);transform:scale(.68);transform-origin:0 100%}
+.pk .licht{bottom:auto!important;top:calc(var(--my,600px) - 330px)}
+.pk .k{position:absolute;left:50%;top:14px;width:min(350px,calc(100% - 28px));transform:translateX(-50%);background:#fff;border-radius:20px;padding:14px 16px 12px;text-align:center;box-shadow:0 16px 40px #0008;z-index:4;animation:pk-raus .75s cubic-bezier(.25,1.15,.4,1)}
+@keyframes pk-raus{from{transform:translate(-50%,330px) perspective(700px) rotateX(-70deg) scale(.25);opacity:0}}
+.pk .k a.bild{display:block}
+.pk .k img{display:block;width:100%;height:172px;object-fit:contain}
+.pk .k h2{margin:8px 0 4px;font-size:22px;line-height:1.2;text-wrap:balance}
+.pk .k .satz{margin:0 0 6px}
+.pk .k .preis{margin:0;font-size:24px;font-weight:700}
+.pk .k .stand{margin:0 0 8px;font-size:12px;color:#6d5d57}
+.pk .kauf{display:flex;align-items:center;justify-content:center;min-height:54px;border-radius:27px;background:#c62828;color:#fff;text-decoration:none;font-size:20px}
+.pk .kauf:hover{background:#9f1f1f}
+.pk .k .werb{margin:7px 0 0;font-size:12.5px;line-height:1.35;color:#6d5d57}
+.pk .nav{position:absolute;left:50%;transform:translateX(-50%);width:min(350px,calc(100% - 28px));top:calc(var(--my) + 58px);display:grid;grid-template-columns:1fr 1.4fr;gap:10px;z-index:5}
+.pk .nav button{min-height:50px;border:0;border-radius:25px;font-weight:600;background:#fffdf8;box-shadow:0 4px 12px #0005}
+@media (max-width:389px){.pk .anlass{gap:6px}.pk .anlass button{padding:6px 11px;font-size:15px}}
+@media (max-height:760px){.pk .onni{width:172px;height:172px;left:-14px}.pk .onnisagt{left:134px;bottom:56px;font-size:17px;padding:10px 13px}.pk .offen .onni{transform:scale(.72)}}
+@media (prefers-reduced-motion:reduce){.pk .warte .deckel,.pk .k{animation:none}.pk .platz,.pk .deckel,.pk .licht{transition:none}}
+/* Verschicken */
+.pk .wald.klein{height:330px}
+.pk .wald.klein .onni{width:150px;height:150px;left:6px;bottom:2px}
+.pk .wald.klein h1{font-size:25px}
+.pk .anh{position:absolute;left:50%;transform:translateX(-50%);z-index:3;background:#fffdf8;border-radius:12px;padding:7px 15px;text-align:center;font:600 19px/1.25 Fredoka,system-ui,sans-serif;box-shadow:0 4px 12px #0006;max-width:calc(100% - 32px);overflow-wrap:anywhere}
+.pk .klein .anh{left:63%;max-width:62%}
+.pk .anh small{display:block;font-size:15px;color:#6d5d57}
+.pk .wald.gross{height:max(600px,min(100svh,900px))}
+.pk .tipp{position:absolute;left:0;right:0;top:0;bottom:0;width:100%;border:0;background:none;z-index:4}
+.pk .gruss{position:absolute;left:50%;top:26px;width:min(350px,calc(100% - 28px));transform:translateX(-50%);background:#fff;border-radius:22px;padding:24px 22px;text-align:center;box-shadow:0 16px 40px #0008;z-index:5;animation:pk-raus .75s cubic-bezier(.25,1.15,.4,1)}
+.pk .gruss h2{font:600 25px/1.2 Fredoka,system-ui,sans-serif;margin:0 0 12px;overflow-wrap:anywhere}
+.pk .gruss p{font-size:20px;line-height:1.42;margin:0 0 14px;white-space:pre-line;overflow-wrap:anywhere}
+.pk .gruss .von{font-size:17px;color:#6d5d57;margin:0}
+.pk .form{max-width:560px;margin:0 auto;padding:20px 16px 30px;background:#fff8f0}
+.pk .form label,.pk .form legend{display:block;font-weight:600;margin:0 0 6px;padding:0}
+.pk .form fieldset{border:0;padding:0;margin:0 0 18px;min-width:0}
+.pk .zwei{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:18px}
+.pk .form input,.pk .form textarea{width:100%;min-height:50px;padding:11px 14px;border:1.5px solid #998479;border-radius:12px;font:inherit;background:#fff;color:inherit}
+.pk .form textarea{min-height:128px;resize:vertical;display:block}
+.pk .wahl{display:flex;flex-wrap:wrap;gap:8px}
+.pk .wahl button{min-height:46px;padding:8px 15px;border:1.5px solid #ecdcd0;border-radius:23px;background:#fff;font-weight:600}
+.pk .wahl button[aria-pressed=true]{background:#1f6f4a;border-color:#1f6f4a;color:#fff}
+.pk .farbe button{width:46px;height:46px;padding:0;background:var(--p);box-shadow:inset 0 0 0 9px var(--p),inset 0 0 0 23px var(--b)}
+.pk .farbe button[aria-pressed=true]{background:var(--p);border:3px solid #2b1b17}
+.pk .neu{min-height:44px;border:0;background:none;color:#1f6f4a;font-weight:600;text-decoration:underline;padding:0}
+.pk .los{display:flex;align-items:center;justify-content:center;width:100%;min-height:58px;border:0;border-radius:29px;background:#1f6f4a;color:#fff;font:600 21px Fredoka,system-ui,sans-serif;text-decoration:none;margin-bottom:10px}
+.pk .los.hell{background:#fff;color:#2b1b17;border:1.5px solid #998479;font-size:18px;min-height:52px}
+.pk .klein2{font-size:14px;color:#6d5d57;margin:10px 0 0}
+.pk .danach{max-width:560px;margin:0 auto;padding:20px 16px 34px;background:#fff8f0}
+/* Anpassung an die Website */
+/* ohne den wandernden Punkte-Hintergrund: zwei Dauer-Animationen zugleich machen schwache Geräte langsam */
+body::after{display:none}
+.pk{max-width:560px;margin:0 auto}
+.pk .wald{border-radius:24px;height:max(660px,min(calc(100svh - 96px),860px));scroll-margin-top:0}
+.pk .wald.klein{height:330px}
+.pk .wald.gross{height:max(600px,min(calc(100svh - 96px),860px))}
+.pk h1{color:#fff;font-size:27px;margin:0 0 10px}
+.pk h1::after{display:none}
+.pk p{font-size:inherit}
+.pk .satz{font-size:17px}.pk .preis{font-size:24px}.pk .stand{font-size:12px}.pk .werb{font-size:12.5px}.pk .onnisagt{font-size:18px}
+.pk .gruss p{font-size:20px}.pk .gruss .von{font-size:17px}.pk .klein2{font-size:14px}
+.pk .form,.pk .danach{padding:20px 0 10px;background:none}
+.pk .form label,.pk .form legend{font-size:17px;margin:0 0 6px}
+.pk .kauf,.pk .kauf:hover,.pk .los,.pk .los:hover{color:#fff}
+.pk .los.hell{color:#2b1b17}
+.pk noscript p{background:#fffdf8;border-radius:14px;padding:12px 16px}
+@media (max-width:600px){.pk .wald{border-radius:0;margin:0 -16px}.links-seite .pk{margin-top:-18px}}
+@media (max-width:600px){.top nav{display:none}} /* diese zwei Seiten am Handy ohne Menü-Zeilen: das Päckchen soll sofort zu sehen sein */
+.links-seite .pk h2{color:#2b1b17;font-size:22px;letter-spacing:0;text-transform:none;margin:8px 0 4px}
+.pk .gruss p{margin:0 0 14px}.pk .gruss .von{margin:0}
+@media (max-height:860px){.pk .onni{width:172px;height:172px;left:-14px}.pk .onnisagt{left:134px;bottom:56px;font-size:17px;padding:10px 13px}.pk .offen .onni{transform:scale(.72)}}
+.pk .wald.klein .onni{width:150px;height:150px;left:6px;bottom:2px}
