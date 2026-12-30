@@ -120,7 +120,9 @@ def nur_preise(web, ziel):
             daten['asin'][a] = neu[a]
     # Nachfüllen (Marketing 18.12., Toni: „muss automatischer laufen“): nur die Suchen neu, die heute ein Produkt verloren haben
     # (ausverkauft/weg), statt 3 Std. alles. Höchstens 1.500 Suchen (~30 Min.), Rest beim nächsten Mal/Wochensuche.
-    luecken = [k for k, v in alt['suche'].items() if len(daten['suche'].get(k, [])) < len(v)][:1500]
+    # 30.12.: zuerst Suchen, die gar kein Produkt mehr haben (sonst fehlt dort Bild und Preis)
+    luecken = [k for k, v in alt['suche'].items() if len(daten['suche'].get(k, [])) < len(v)]
+    luecken = sorted(luecken, key=lambda k: bool(daten['suche'].get(k)))[:1500]
     nf = nf_fehler = 0
     for k in luecken:
         if time.time() - tok_zeit > 3000:
@@ -142,18 +144,29 @@ def nur_preise(web, ziel):
           f'nachgefüllt {nf} von {len(luecken)} Suchen')
 
 
+def spanne(mx):
+    """„50“ → (0, 50), „200-500“ → (200, 500), „500-“ → (500, None), leer → (0, None). Preisspannen seit 30.12. (Geschenkefinder)."""
+    von, strich, bis = (mx or '').rpartition('-')
+    return (int(von or 0), int(bis) if bis else None)
+
+
 def suchen(tok, q, mx):
-    """Eine Suche (wie in der Wochensuche): Top 3, nur lieferbar, Höchstpreis, sortiert nach Verkaufsrang. None bei Fehler."""
-    d = {'marketplace': ca.MARKT, 'partnerTag': ca.TAG, 'resources': RES, 'keywords': q, 'itemCount': 3}
+    """Eine Suche: Top 3 (Preisspanne: Top 5), nur lieferbar, Preisgrenzen, sortiert nach Verkaufsrang. None bei Fehler."""
+    mn, mx = spanne(mx)
+    d = {'marketplace': ca.MARKT, 'partnerTag': ca.TAG, 'resources': RES, 'keywords': q, 'itemCount': 5 if mn else 3}
     if mx:
-        d['maxPrice'] = int(mx) * 100
+        d['maxPrice'] = mx * 100
+    if mn:
+        d['minPrice'] = mn * 100
     code, r = ca.post(ca.BASIS + 'searchItems', d, {'Authorization': f'Bearer {tok}', 'Content-Type': 'application/json',
                                                      'x-marketplace': ca.MARKT})
     if code != 200:
         return None
     kand = [p for p in map(produkt, (r.get('searchResult') or {}).get('items', [])) if p]
     if mx:
-        kand = [p for p in kand if p['betrag'] is None or p['betrag'] <= int(mx)]
+        kand = [p for p in kand if p['betrag'] is None or p['betrag'] <= mx]
+    if mn:
+        kand = [p for p in kand if p['betrag'] and p['betrag'] >= mn]
     return sorted(kand, key=lambda p: p['rang'])
 
 
@@ -163,10 +176,18 @@ def main():
     if '--preise' in sys.argv:
         return nur_preise(web, ziel)
     such, asins = sammeln(web)
+    sys.path.insert(0, str(ROOT))
+    from finder_teuer import SPANNEN
     # Onnis Geschenkefinder (10.12.): alle Ideen mit Suchbegriff, Höchstpreis = „bis … €“ der Idee
     for ij in Path(web).glob('*/ideen.json'):
         for e in json.loads(ij.read_text(encoding='utf-8')):
             if e[2] and not e[10]:
+                for bis in (e[12] if len(e) > 12 else []):  # große Budgets: eigene Suche je Preisspanne (30.12.)
+                    if bis in SPANNEN:
+                        sp = f'{SPANNEN[bis]}-{bis if bis < 9999 else ""}'
+                        such.setdefault(schluessel(e[2], sp), (e[2], sp))
+                if e[4] in SPANNEN and len(e) > 12:
+                    continue
                 mx = str(e[4]) if e[4] < 9999 else None
                 such.setdefault(schluessel(e[2], mx), (e[2], mx))
     sys.path.insert(0, str(ROOT))
@@ -196,18 +217,11 @@ def main():
     for i, (k, (q, mx)) in enumerate(sorted(such.items()), 1):
         if time.time() - tok_zeit > 3000:
             tok, tok_zeit = ca.token(), time.time()
-        d = {'marketplace': ca.MARKT, 'partnerTag': ca.TAG, 'resources': RES, 'keywords': q, 'itemCount': 3}
-        if mx:
-            d['maxPrice'] = int(mx) * 100
-        code, r = ca.post(ca.BASIS + 'searchItems', d, kopf())
-        if code != 200:
+        kand = suchen(tok, q, mx)  # Relevanz behalten (nur Top 3), darunter nach Verkaufsrang
+        if kand is None:
             fehler += 1
         else:
-            kand = [p for p in map(produkt, (r.get('searchResult') or {}).get('items', [])) if p]
-            if mx:
-                kand = [p for p in kand if p['betrag'] is None or p['betrag'] <= int(mx)]
-            # Relevanz behalten (nur Top 3), darunter nach Verkaufsrang
-            daten['suche'][k] = sorted(kand, key=lambda p: p['rang'])
+            daten['suche'][k] = kand
         if i % 50 == 0:
             print(f'  {i}/{len(such)}')
         time.sleep(1.1)

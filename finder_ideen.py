@@ -4,7 +4,7 @@ Grundlage: alle Ideen des Geschenke-Generators (geschenke.ALLE_IDEEN, schon ohne
 Wichtel-Ideen aus gifts.py). Hier kommen dazu:
   - doppelte Amazon-Suchen raus,
   - je Idee: Geschenk-Art (art), Saison (s), vermutete Amazon-Kategorie (k) mit Provisionssatz (p, nur zum Gleichstand-Sortieren),
-  - neue Ideen für höhere Budgets (200 €, 500 €, „darf mehr kosten“) und „selbst gemacht“-Ideen.
+  - neue Ideen für höhere Budgets (200 €, 500 €, „über 500 €“) und „selbst gemacht“-Ideen.
 Die Hobby-Kombinationen (hobbys.py) kommen bewusst NICHT in den Finder: Qualität vor Menge, jede Idee braucht ein echtes „weil“.
 
 Textregel Toni 10.12.: keine Gedankenstriche, stattdessen Kommas (export() ersetzt „ – “ automatisch).
@@ -12,8 +12,9 @@ Provisionssätze: Toni 10.12., „nicht offiziell“, nur Gleichstand-Entscheide
 """
 import re
 from geschenke import ALLE_IDEEN, ANLAESSE, MAG
+from finder_teuer import TEUER, NICHT_KOLLEGE, baender
 
-# Budget-Stufen des Finders; 9999 = „darf mehr kosten“
+# Budget-Stufen des Finders; 9999 = „über 500 €“
 STUFEN = [5, 10, 20, 30, 50, 100, 200, 500, 9999]
 
 ER = 'frau mann freund partner'
@@ -323,12 +324,18 @@ def ideen():
     out, gesehen = [], set()
     roh = [  # NEU zuerst: bei gleicher Amazon-Suche gewinnt die neue Fassung mit Geschenk-Art
         dict(n=n, t=t, q=q, w=sorted(set(w.split())), b=b, m=m.split(), a=sorted(set(a.split())), art=art)
-        for n, t, q, w, b, m, a, art in NEU] + [dict(i) for i in ALLE_IDEEN]
+        for n, t, q, w, b, m, a, art in NEU] + [
+        dict(n=n, t=t, q=q, w=sorted(set(w.split())), b=bd[0], bd=list(bd), m=m.split(), a=sorted(set(a.split())), art=art)
+        for n, t, q, w, bd, m, a, art in TEUER] + [dict(i) for i in ALLE_IDEEN]
+    namen = set()  # gleicher Name nur einmal (30.12.), sonst stünden zwei gleiche Karten nebeneinander
     for i in roh:
         key = re.sub(r'\W+', ' ', (i.get('q') or i['n']).lower()).strip()
-        if key in gesehen:  # doppelte Amazon-Suche
+        if key in gesehen or i['n'].lower() in namen:  # doppelte Amazon-Suche oder doppelter Name
             continue
         gesehen.add(key)
+        namen.add(i['n'].lower())
+        if i['n'] in NICHT_KOLLEGE:
+            i['w'] = [w for w in i['w'] if w != 'kollege']
         txt = (i['n'] + ' ' + (i.get('q') or '')).lower()
         i['m'] = list(i['m']) + [k for k, r in _EXTRA_RE if k not in i['m'] and r.search(txt)]
         for k, weg in (('sterne', 'wanderstöcke'), ('camping', 'spielzelt'), ('camping', 'kamera-rucksack')):
@@ -337,7 +344,8 @@ def ideen():
         if 'wein' in i['m'] and not re.search(r'ab 18|glas|gläser|zubehör|korken|kühler|steine|shaker', txt):
             i['m'].remove('wein')  # Getränk ohne „(ab 18)“ im Namen: lieber nicht unter Drinks
         k, p = _rate(i['n'], i.get('q', ''), i['m'])
-        d = dict(n=i['n'], t=i['t'], q=i.get('q', ''), w=i['w'], b=i['b'], m=i['m'], a=i['a'], r=_art(i), s=_saison(i), k=k, p=p)
+        d = dict(n=i['n'], t=i['t'], q=i.get('q', ''), w=i['w'], b=i['b'], m=i['m'], a=i['a'], r=_art(i), s=_saison(i), k=k, p=p,
+                 bd=i.get('bd') or baender(i['n'], i['b']))
         if i.get('u'):
             d['u'] = i['u']
         out.append(d)
@@ -350,9 +358,10 @@ def ohne_striche(s):
 
 
 def export():
-    """Kompakte Liste für den Browser: [Name, Text, Suche, wer, bis €, mag, anlass, art, saison, prov, shop-url]."""
+    """Kompakte Liste für den Browser: [Name, Text, Suche, wer, bis €, mag, anlass, art, saison, prov, shop-url,
+    Produkt (setzt build.py), Preisspannen]."""
     return [[ohne_striche(i['n']), ohne_striche(i['t']), i['q'], ' '.join(i['w']), i['b'], ' '.join(i['m']), ' '.join(i['a']),
-             ' '.join(i['r']), i['s'], i['p'], i.get('u', '')] for i in ideen()]
+             ' '.join(i['r']), i['s'], i['p'], i.get('u', ''), None, i['bd']] for i in ideen()]
 
 
 if __name__ == '__main__':

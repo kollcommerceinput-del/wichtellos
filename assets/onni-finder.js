@@ -14,7 +14,9 @@
   const MAGN = Object.fromEntries(C.mag);
   const ART = Object.fromEntries(C.arten.map((a) => [a[0], a]));
   const PERS = Object.fromEntries(C.personen.map((p) => [p[0], p]));
-  const euro = (b) => (b >= 9999 ? 'darf mehr kosten' : `bis ${b} €`);
+  // Ab 50 € feste Preisspannen (30.12.: bei „darf mehr kosten“ kamen Geschenke unter 20 €): Obergrenze → Untergrenze
+  const AB = (b) => C.spannen[b] || 0;
+  const euro = (b) => (b >= 9999 ? `über ${AB(b)} €` : AB(b) ? `${AB(b)} bis ${b} €` : `bis ${b} €`);
 
   // ---------- Onni-Bilder/-Videos (fehlt eine Datei: gestrichelter Platzhalter mit Namen) ----------
   const media = (key) => {
@@ -53,8 +55,9 @@
   // ---------- Daten laden ----------
   let IDEEN;
   try {
-    IDEEN = (await (await fetch(C.src)).json()).map(([n, t, q, w, b, m, a, r, s, p, u, pr]) => ({
-      n, t, q, w: w.split(' '), b, m: m ? m.split(' ') : [], a: a ? a.split(' ') : [], r: r ? r.split(' ') : [], s, p, u, pr }));
+    IDEEN = (await (await fetch(C.src)).json()).map(([n, t, q, w, b, m, a, r, s, p, u, pr, bd, prs]) => ({
+      n, t, q, w: w.split(' '), b, m: m ? m.split(' ') : [], a: a ? a.split(' ') : [], r: r ? r.split(' ') : [], s, p, u, pr,
+      bd: bd || [b], prs: prs || {} }));
   } catch {
     $('#of-frage').innerHTML = '<p>Onnis Ideen konnten nicht geladen werden. Bitte lade die Seite neu.</p>';
     return;
@@ -68,7 +71,7 @@
     for (const [n, t, q, b, kindOk] of C.bausteine[typ] || C.bausteine.a) {
       const w = ALLE_PERS.filter((x) => !(x === 'kind' && !(fl === 'k' && kindOk)) && !(fl === '18' && ['teen', 'kollege'].includes(x)));
       const i = { n: n.replace(/\{L\}/g, L).replace(/\{K\}/g, K), t: t.replace(/\{L\}/g, L).replace(/\{K\}/g, K), q: q.replace(/\{L\}/g, L),
-        w, b, m: [mag], a: [], r: [], s: '', p: 1, u: '', hob: L.toLowerCase() };
+        w, b, bd: [b], prs: {}, m: [mag], a: [], r: [], s: '', p: 1, u: '', hob: L.toLowerCase() };
       Object.defineProperty(i, 'pr', { get() { return HOBPR && HOBPR[this.q]; } });
       HOB.push(i);
     }
@@ -141,7 +144,7 @@
       + '<div class="of-felder">'
       + `<label class="of-feld"><b>Für wen?</b><select data-sel="p">${opt('', 'Alle', !st.p)}${C.personen.map((p) => opt(p[0], p[1], st.p && st.p[0] === p[0])).join('')}</select></label>`
       + `<label class="of-feld"><b>Anlass</b><select data-sel="anlass">${opt('', 'Egal', !st.anlass)}${C.anlaesse.map((a) => opt(a[0], a[1], st.anlass === a[0])).join('')}</select></label>`
-      + `<label class="of-feld"><b>Budget</b><select data-sel="budget">${opt('', 'Egal', !st.budget)}${C.stufen.map((b) => opt(b, b >= 9999 ? 'Darf mehr kosten' : `bis ${b} €`, st.budget === b)).join('')}</select></label>`
+      + `<label class="of-feld"><b>Budget</b><select data-sel="budget">${opt('', 'Egal', !st.budget)}${C.stufen.map((b) => opt(b, euro(b), st.budget === b)).join('')}</select></label>`
       + '</div><h3>Interessen <span class="of-klein">(mehrere möglich)</span></h3>'
       + `<div class="of-chips" data-k="mag" data-multi>${C.mag.map(([k, t]) => chip(k, t, st.mag.has(k))).join('')}</div>`
       + '<button type="button" class="of-btn of-btn-rot" data-los>🎁 Ideen zeigen</button>'
@@ -159,7 +162,7 @@
       h = `<h2>Zu welchem Anlass?</h2><div class="of-chips" data-k="anlass">${liste.map((a) => chip(a, `${ANL[a][2]} ${ANL[a][1]}`, st.anlass === a)).join('')}`
         + `${alleAnlaesse ? '' : '<button type="button" class="of-link" data-mehr>mehr Anlässe …</button>'}</div>`
         + `<h3>Wie viel darf es kosten?</h3><div class="of-karten" data-k="budget">`
-        + C.stufen.map((b) => (b >= 9999 ? karte(b, '💎', 'Darf mehr kosten', st.budget === b, true) : karte(b, '', `bis ${b} €`, st.budget === b))).join('')
+        + C.stufen.map((b) => (b >= 9999 ? karte(b, '💎', euro(b), st.budget === b, true) : karte(b, '', euro(b), st.budget === b))).join('')
         + '</div>';
     } else {
       h = `<h2>Was ${mehrzahl() ? 'mögen' : 'mag'} ${esc(st.p ? st.p[3] : 'die Person')}? <span class="of-klein">(mehrere möglich)</span></h2>`
@@ -287,16 +290,20 @@
   // ---------- Auswahl der Ideen ----------
   const SPEZIAL = new Set(['gaming', 'musik', 'fan', 'heimwerken', 'foto', 'fahrzeug', 'pc', 'yoga', 'sterne', 'fitness']);
   const KINDLICH = ['kind', 'teen', 'kollege'];
-  const passend = () => {
+  const deckel = () => (maxB && (!st.budget || maxB < st.budget) ? maxB : st.budget);  // gewähltes Budget, nach „zu teuer“ eine Stufe tiefer
+  // In welcher Preisspanne wird die Idee gerade gezeigt?
+  const stufe = (i) => { const d = deckel(); return AB(d) && i.bd?.includes(d) ? d : i.b; };
+  // locker: 0 = alles passt, 1 = Anlass darf abweichen (nur große Budgets). Der Preis wird NIE gelockert.
+  const passend = (locker = 0) => {
+    const bud = deckel();
     const P = st.p ? st.p[6].split(' ') : null;
     const winterOk = ['weih', 'niko', 'wicht'].includes(st.anlass) || mon >= 11 || (mon === 1 && tag <= 6);
     const hob = suchHobbys.length ? HOB.filter((i) => suchHobbys.includes(i.hob)) : [];
     return [...hob, ...IDEEN].filter((i) => {
       if (gesperrt.has(i.n)) return false;
       if (P && !P.some((x) => i.w.includes(x))) return false;
-      if (st.budget && st.budget < 9999 && i.b > st.budget) return false;
-      if (maxB && i.b > maxB) return false;
-      if (st.anlass && HART.has(st.anlass) && !i.a.includes(st.anlass)) return false;
+      if (AB(bud) ? !i.bd.includes(bud) || i.u : bud && i.b > bud) return false;
+      if (!locker && st.anlass && HART.has(st.anlass) && !i.a.includes(st.anlass)) return false;
       if (i.s === 'winter' && !winterOk) return false;
       if (i.s === 'ostern' && st.anlass !== 'ost') return false;
       if (/ab 18/i.test(i.n) && P && P.some((x) => KINDLICH.includes(x))) return false;
@@ -327,15 +334,24 @@
     return s + i.p * 0.15 + Math.random() * 1.5;
   };
   const stufeVon = (b) => C.stufen.findIndex((x) => b <= x);
-  const abstand = (i) => (st.budget ? C.stufen.indexOf(st.budget) - stufeVon(Math.min(i.b, maxB || i.b)) : null);
+  const abstand = (i) => (deckel() ? C.stufen.indexOf(deckel()) - stufeVon(stufe(i)) : null);
+  let hinweis = '';  // ehrlicher Satz, wenn zum Hobby in dieser Preisklasse zu wenig da ist
   const waehle = (anzahl, ohne) => {
     let pool = passend().filter((i) => !ohne.has(i.n));
-    if (st.budget >= 100) {  // bei großem Budget keine Kleinigkeiten, solange genug Größeres da ist
-      const gross = pool.filter((i) => abstand(i) <= 2);
-      if (gross.length >= anzahl) pool = gross;
+    if (AB(deckel()) && pool.length < anzahl) pool = [...pool, ...passend(1).filter((i) => !ohne.has(i.n) && !pool.includes(i))];
+    for (const weit of [1, 2]) {  // „bis 20/30/50 €“: keine 5-Euro-Kleinigkeiten, solange genug in der Nähe des Budgets da ist
+      if (AB(deckel()) || deckel() < 20) break;
+      const nah = pool.filter((i) => abstand(i) <= weit && (!st.mag.size || i.m.some((m) => st.mag.has(m))));
+      if (nah.length >= anzahl * 2) { pool = nah; break; }
     }
-    if (pool.filter((i) => !gesehen.has(i.n)).length < anzahl) gesehen.clear();
+    // Dasselbe Amazon-Produkt nie zweimal nebeneinander (z. B. zwei Kaffeevollautomat-Ideen)
+    const einmal = (liste) => {
+      const da = new Set([...ohne].map((n) => produkt(NACH_NAME.get(n) || {})?.url).filter(Boolean));
+      return liste.filter((i) => { const u = produkt(i)?.url; if (!u) return true; if (da.has(u)) return false; da.add(u); return true; });
+    };
+    if (einmal(pool.filter((i) => !gesehen.has(i.n))).length < anzahl) gesehen.clear();
     pool = pool.filter((i) => !gesehen.has(i.n)).map((i) => [punkte(i), i]).sort((x, y) => y[0] - x[0]).map((x) => x[1]);
+    pool = einmal(pool);
     const out = [], themen = new Set();
     const vielfalt = !suchBonus.length && !suchStaemme.length && !suchHobbys.length;  // bei Stichwort-Suche lieber genau als bunt
     // Interesse angetippt (30.12.): nur passende Ideen, nichts fast Gleiches; vorher kam nur eine Idee je Thema (Oma + Garten = zwei Schals)
@@ -349,6 +365,13 @@
     for (const i of pool) { if (out.length >= anzahl || !vielfalt || st.mag.size) break; if (!themen.has(i.m[0] || i.n)) { out.push(i); themen.add(i.m[0] || i.n); } }
     for (const i of pool) { if (out.length >= anzahl) break; if (!out.includes(i)) out.push(i); }
     out.forEach((i) => gesehen.add(i.n));
+    if (anzahl > 1) {
+      const treffer = st.mag.size ? out.filter((i) => i.m.some((m) => st.mag.has(m))).length : out.length;
+      const was = [...st.mag].map((m) => MAGN[m]).join(', ');
+      hinweis = !deckel() || treffer === out.length ? ''
+        : treffer ? `Zu „${was}“ habe ich ${euro(deckel())} nur ${treffer === 1 ? 'eine Idee' : treffer + ' Ideen'}. Die anderen passen auch gut ins Budget.`
+          : `Zu „${was}“ habe ich ${euro(deckel())} leider nichts. Diese Ideen passen aber ins Budget.`;
+    }
     return out;
   };
 
@@ -360,7 +383,7 @@
     const art = i.r.find((r) => st.art.has(r));
     if (art) teile.push(ART[art][3]);
     if (st.anlass && i.a.includes(st.anlass) && !teile.length) teile.push(`es gut zu ${ANL[st.anlass][1].split(',')[0]} passt`);
-    if (st.budget && st.budget < 9999 && !produkt(i)) teile.push(`es höchstens ${st.budget} € kostet`);
+    if (deckel() && !AB(deckel()) && !produkt(i)) teile.push(`es höchstens ${deckel()} € kostet`);
     if (!teile.length) return '';
     const satz = teile.length > 1 ? `${teile.slice(0, -1).join(', ')} und ${teile[teile.length - 1]}` : teile[0];
     return `💚 Weil ${satz}.`;
@@ -369,8 +392,10 @@
   // ---------- Amazon-Produkt aus der Schnittstelle (Bild + Preis, höchstens 24 Std. alt) ----------
   const STAND_OK = C.stand && Date.now() - Date.parse(C.stand) < 24 * 3600 * 1000;
   const produkt = (i) => {
-    if (!STAND_OK || !i.pr) return null;
-    const max = Math.min(st.budget && st.budget < 9999 ? st.budget : Infinity, maxB || Infinity);
+    if (!STAND_OK || !i.prs) return null;
+    if (AB(stufe(i))) return i.prs[stufe(i)] || null;  // Produkt liegt selbst in der Preisspanne (build.py)
+    if (!i.pr) return null;
+    const max = deckel() && deckel() < 9999 ? deckel() : Infinity;
     return i.pr.betrag && i.pr.betrag <= max ? i.pr : (Number.isFinite(max) ? null : i.pr);
   };
 
@@ -378,8 +403,9 @@
   const amazon = (i) => {
     const u = new URL('https://www.amazon.de/s');
     u.searchParams.set('k', i.q || i.n);
-    const max = Math.min(st.budget && st.budget < 9999 ? st.budget : Infinity, maxB || Infinity);
-    if (Number.isFinite(max)) u.searchParams.set('rh', `p_36:-${max * 100}`);
+    const s = i.bd ? stufe(i) : deckel();
+    const [von, bis] = AB(s) ? [AB(s), s] : [0, deckel()];
+    if (von || (bis && bis < 9999)) u.searchParams.set('rh', `p_36:${von ? von * 100 : ''}-${bis && bis < 9999 ? bis * 100 : ''}`);
     if (C.tag) u.searchParams.set('tag', C.tag);
     return u.toString();
   };
@@ -394,7 +420,7 @@
         + `<a class="of-btn of-amazon" href="${esc(pr.url)}" target="_blank" rel="sponsored nofollow noopener">Bei Amazon ansehen* →</a>`
         + `<p class="of-werbung"><a href="${esc(amazon(i))}" target="_blank" rel="sponsored nofollow noopener">Weitere Modelle ansehen*</a></p>`;
     }
-    return `<p class="of-preis"><b>${esc(euro(Math.min(i.b, maxB || i.b)))}</b> <small>Aktuellen Preis bei Amazon prüfen</small></p>`
+    return `<p class="of-preis"><b>${esc(euro(stufe(i)))}</b> <small>Aktuellen Preis bei Amazon prüfen</small></p>`
       + `<a class="of-btn of-amazon" href="${esc(amazon(i))}" target="_blank" rel="sponsored nofollow noopener">Bei Amazon ansehen* →</a>`;
   };
   const suchLink = () => {
@@ -448,6 +474,7 @@
     const tippGut = passend().filter((i) => (i.r.includes('erlebnis') || i.m.includes('erlebnis')) && !gezeigt.includes(i));
     const geheim = tippGut.length ? tippGut[Math.floor(Math.random() * tippGut.length)] : null;
     e.innerHTML = `<h2>${gezeigt.length} Ideen ${st.p ? 'für ' + esc(st.p[4]) : 'für dich'}</h2>`
+      + (hinweis ? `<p class="of-hinweis">${esc(hinweis)}</p>` : '')
       + '<p class="of-transparenz">Als Amazon-Partner verdienen wir an qualifizierten Verkäufen. Für dich bleibt der Preis gleich. Links mit * führen zu Amazon.</p>'
       + `<div class="of-ideen">${gezeigt.map((i) => ideeHtml(i, neu)).join('')}</div>`
       + onniKarte()
@@ -473,7 +500,7 @@
     const vorn = kind ? wahl.filter((o) => o[6]) : wahl;
     const [n, typ, preis, , img, url] = (vorn.length ? vorn : wahl)[Math.floor(Math.random() * (vorn.length || wahl.length))];
     return `<a class="of-vononni" href="${esc(url)}" target="_blank" rel="noopener"><img src="${esc(img)}" alt="${esc(typ)} „${esc(n)}“" width="400" height="400" loading="lazy">`
-      + `<span><span class="of-vo-etikett">🎁 Von Onni</span><b>${esc(n)}, ${esc(typ)}</b>`
+      + `<span><span class="of-vo-etikett">${AB(deckel()) ? '🎁 Kleine Beigabe von Onni' : '🎁 Von Onni'}</span><b>${esc(n)}, ${esc(typ)}</b>`
       + `<span>Aus unserem eigenen WichtelLos-Shop. Mit Onni aus dem Adventskalender.</span>`
       + `<span class="of-vo-preis">${esc(preis)} <small>inkl. MwSt., zzgl. Versand</small></span>`
       + `<span class="of-vo-knopf">Im Onni-Shop ansehen →</span></span></a>`;
@@ -506,8 +533,8 @@
     const i = NACH_NAME.get(karteEl.dataset.n);
     if (grund === 'schon') { gesperrt.add(i.n); sag('Alles klar, die streiche ich.'); }
     if (grund === 'teuer') {
-      maxB = C.stufen.filter((s) => s < i.b).pop() || 5;
-      sag(`Verstanden, ab jetzt höchstens ${maxB} €.`);
+      maxB = C.stufen.filter((s) => s < stufe(i)).pop() || 5;
+      sag(`Verstanden, ab jetzt ${euro(maxB)}.`);
     }
     if (grund === 'langweilig') { gesperrt.add(i.n); if (i.m[0]) langweilig.add(i.m[0]); sag('Langweilig? Dann wird es jetzt spannender!'); }
     const ersatz = waehle(1, new Set(gezeigt.map((x) => x.n)))[0];
@@ -530,7 +557,7 @@
     if (!i) return;
     if (imSack(i.n)) sack = sack.filter((s) => s.n !== i.n);
     else {
-      sack.push({ n: i.n, f: st.p ? st.p[1] : '', b: st.budget || maxB || 0 });
+      sack.push({ n: i.n, f: st.p ? st.p[1] : '', b: deckel() || 0 });
       sag(`${i.n} ist in meinem Sack!`);
     }
     speichereSack();

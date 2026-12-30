@@ -5140,8 +5140,15 @@ def weiterleitung(alt, neu):
 
 def _finder_produkt(ad, q, bis):
     """Erstes passendes Amazon-Produkt (Bild + Preis) zur Suche; Produktname muss ein Suchwort enthalten."""
+    from finder_teuer import SPANNEN, FALSCH, PFLICHT
     mx = str(bis) if bis < 9999 else ''
-    treffer = [x for x in ad['suche'].get(f'{q}|{mx}', []) or ad['suche'].get(q + '|', []) if x.get('img') and x.get('preis')]
+    treffer = ad['suche'].get(f'{q}|{mx}', []) or ad['suche'].get(q + '|', [])
+    von = SPANNEN.get(bis, 0)
+    if von:  # große Budgets (30.12.): Produkt muss in der Preisspanne liegen, Zubehör und Ersatzteile raus
+        treffer = [x for x in ad['suche'].get(f'{q}|{von}-{mx}', []) + treffer
+                   if von <= (x.get('betrag') or 0) <= bis and not FALSCH.search(x['titel'])
+                   and re.search(PFLICHT.get(q, ''), x['titel'], re.I)]
+    treffer = [x for x in treffer if x.get('img') and x.get('preis')]
     woerter = [w[:max(4, len(w) - 2)] for w in re.findall(r'\w{4,}', q.lower())]
     treffer = [x for x in treffer if any(w in x['titel'].lower() for w in woerter)]
     if not treffer:
@@ -5222,6 +5229,7 @@ def produkt_feed():
 
 def finder_neu_page():
     from finder_ideen import export as finder_export, STUFEN, GOENN, FINDER_MAG
+    from finder_teuer import SPANNEN
     from geschenke import ANLAESSE, ANL_HART
     import hashlib
     roh = finder_export()
@@ -5234,10 +5242,13 @@ def finder_neu_page():
         if datetime.now(timezone.utc) - zeit <= timedelta(hours=72):
             stand_iso, stand_text = ad['stand'], _berlin(zeit).strftime('%d.%m.%Y, %H:%M')
             for e in roh:
-                pr = None if e[10] or re.search(r'gutschein|erlebnis', e[0].lower()) else _finder_produkt(ad, e[2], e[4])
-                if pr:
-                    e.append(pr)
-                    n_prod += 1
+                if e[10] or re.search(r'gutschein|erlebnis', e[0].lower()):
+                    continue
+                prs = {b: p for b in e[12] if b in SPANNEN and (p := _finder_produkt(ad, e[2], b))}
+                e[11] = prs.get(e[4]) if e[4] in SPANNEN else _finder_produkt(ad, e[2], e[4])
+                if prs:
+                    e.append(prs)
+                n_prod += bool(prs or e[11])
     print(f'Geschenkefinder: {len(roh)} Ideen, {n_prod} mit Produktbild/Preis')
     # Hobby-Ideen (10.12.: 425 Hobbys × Vorlagen wie im alten Generator) – Ideen entstehen im Browser,
     # Produkte dazu kommen aus hobby-produkte.json (wird erst bei einem Hobby-Treffer geladen)
@@ -5263,7 +5274,7 @@ def finder_neu_page():
         'src': FINDER_TEST_PFAD + 'ideen.json?v=' + hashlib.md5(daten.encode('utf-8')).hexdigest()[:8],
         'hobbys': HOBBYS, 'bausteine': BAUSTEINE,
         'hobbySrc': FINDER_TEST_PFAD + 'hobby-produkte.json?v=' + hashlib.md5(hob_daten.encode('utf-8')).hexdigest()[:8],
-        'tag': FINDER_TAG or AMAZON_TAG, 'stufen': STUFEN, 'hart': ANL_HART,
+        'tag': FINDER_TAG or AMAZON_TAG, 'stufen': STUFEN, 'spannen': SPANNEN, 'hart': ANL_HART,
         'anlaesse': ANLAESSE, 'mag': FINDER_MAG, 'magSatz': FINDER_MAG_SATZ, 'arten': FINDER_ARTEN,
         'personen': FINDER_PERSONEN,
         'onni': _onni_finder(),
@@ -5308,7 +5319,7 @@ def finder_neu_page():
   <p class="of-werbung">Anzeige · Affiliate-Links. Es gelten die Bedingungen von Amazon.</p>
 </section>
 <h2>So funktioniert Onnis Geschenkefinder</h2>
-<p>Onni kennt {n_ideen // 100 * 100:,} handverlesene Geschenkideen für alle Anlässe, von „bis 5 €“ bis „darf mehr kosten“. Er zeigt dir nur Ideen, die zu deinen Antworten passen, und erklärt jede in einem Satz. Passt etwas nicht, sag es ihm: zu teuer, hat sie schon oder zu langweilig. Dann werden die nächsten Vorschläge besser.</p>
+<p>Onni kennt {n_ideen // 100 * 100:,} handverlesene Geschenkideen für alle Anlässe, von „bis 5 €“ bis „über 500 €“. Er zeigt dir nur Ideen, die zu deinen Antworten passen, und erklärt jede in einem Satz. Passt etwas nicht, sag es ihm: zu teuer, hat sie schon oder zu langweilig. Dann werden die nächsten Vorschläge besser.</p>
 <h2>Häufige Fragen</h2>
 {faq}
 <p class="of-werbung">Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>

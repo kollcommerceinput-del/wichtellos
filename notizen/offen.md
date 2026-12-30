@@ -3,6 +3,13 @@
 Alle offenen und erledigten Punkte mit Verlauf. Kurzliste steht in der CLAUDE.md.
 
 
+## Geschenkefinder: große Budgets repariert (30.12. abends, PC)
+
+Toni: „mehr als 500 gibt nur Geschenke unter 20 €“. Ursache: Preis hatte nur eine Obergrenze, zu wenige teure Ideen, Auffüllen mit Billigem.
+- Jetzt echte Spannen: 50 bis 100, 100 bis 200, 200 bis 500, über 500 €. Passt zu wenig zum Hobby, wird das Hobby gelockert (mit Hinweis), nie der Preis.
+- 76 neue Ideen in `finder_teuer.py` (auch PFLICHT-Wörter, NICHT_KOLLEGE). Fehlende Preise holen: `tools/finder_preise.py`.
+- Test: `node tests/finder-budget.js http://127.0.0.1:8766 1/8` (bis 8/8, je 4 gleichzeitig, braucht keinen Server).
+
 ## Neuer Anfang (Haken) F18 bis F23 getauscht (17.12. abends, PC)
 
 Toni: „o fang an“ (T18) + „-23 kannst du es ändern“. Neue Fassungen „… – mit Anfang und Schluss.mp4“ (video-bauen) überall eingeplant, alte gelöscht.
